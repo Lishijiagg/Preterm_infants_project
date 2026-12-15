@@ -1,76 +1,109 @@
-# Personalized in silico gut microbiome metabolic modelling of preterm infants
+# Personalized community metabolic modelling of the preterm infant gut
 
-Code and data accompanying the manuscript by Li et al.
+Code, inputs and simulation output for the study *Personalized community metabolic modelling localizes metabolic
+bottlenecks and tests substrate-strain matching in the preterm infant gut*.
 
-Personalized genome-scale metabolic communities were built for 51 infants from 16S rRNA gene
-sequencing data, simulated under a breast milk and a formula medium with BacArena, and used to test
-three interventions in the 40 preterm communities.
+Personalized communities were assembled for 51 infants (11 Term, 20 S-Preterm, 20 N-Preterm) from 16S amplicon
+profiles, mapped onto 191 genome-scale metabolic models covering 54 genera, and simulated in BacArena on a
+100 x 100 grid for 12 hours under two nutrient conditions, a breast milk medium and a formula medium with and
+without human milk oligosaccharides. Fluxes were solved by plain flux balance analysis. Downstream analysis covers
+fermentation products, HMO utilization, two intervention strategies and six sensitivity analyses.
 
 ## Layout
 
-    GEMs-BacArena_analysis.R    all analyses and figures, in the order of the manuscript
-    simulation/                 cluster job scripts and the R scripts they call
-    extraction/                 reduction of BacArena output to the per-infant tables
-    data/                       input tables and extracted simulation output, see data/README.md
-    extras/                     analyses explored but not reported
-    sessionInfo.txt             package versions
+```
+data/           inputs
+  features/       ASV abundance tables and taxonomy
+  metadata/       per-infant metadata used by the analysis
+  mapping/        ASV to model assignment
+  media/          the three nutrient media as flux bound tables
+  id_lists/       subject and model identifier lists
+  derived/        raw and medium-constrained model libraries, supplement metabolite objects
+scripts/        code
+  simulation/     BacArena simulations
+  extraction/     extraction of fluxes and abundances from the simulation output
+  analysis/       all downstream analysis, figures and main tables
+  sensitivity/    the six sensitivity analyses
+  tables/         assembly of the sensitivity and flux envelope tables
+  superseded/     earlier versions, kept for the record and not used
+results/        output
+  extracted/        per-subject extracted simulation output, 60 directories
+  supplement_pred/  predicted supplementation profiles
+  intermediate/     tables that later analysis steps read
+  supplementary/    the supplementary table text files
+  sensitivity/      sensitivity analysis output
+assemble_workdir.sh
+sessionInfo.txt
+```
+
+## Running the code
+
+The repository is arranged by purpose. The scripts address their inputs by bare file name in a single working
+directory, as they did on the cluster, so a flat working directory has to be assembled first:
+
+```
+bash assemble_workdir.sh workdir
+cd workdir
+```
+
+Input tables and scripts are copied, so re-running a script writes its output into the working directory and never
+back into the repository. The per-subject extracted output and the large model libraries are symlinked, because
+together they are 85 MB and are only ever read.
+
+Two things have to be supplied locally:
+
+1. The AGORA2 model library and the HMO-extended library of Shaaban et al. The repository carries the assembled and
+   constrained model objects in `data/derived/`, which is enough for every downstream step, but not the original
+   libraries.
+2. The three model directories in the path block at the head of `scripts/analysis/major_script_revised.R`. That
+   block also sets `setwd()` and `.libPaths()` to the paths of the cluster on which the study was run.
+
+`sessionInfo.txt` records the R version and the versions of the 20 packages the analysis loads, BacArena 1.8.2 among
+them.
 
 ## Pipeline
 
-The simulations are not reproduced by the analysis script. The pipeline has three stages.
+The work runs in three stages.
 
-**Simulation.** simulation/ holds the SLURM array scripts and the R scripts they call. Each task
-builds the arena for one infant under one medium and one intervention arm and writes a BacArena Eval
-object. A single Eval object exceeds 100 GB, so these are not distributed.
+**Simulation.** `scripts/simulation/` builds an `Arena` for each infant from the inoculum table and the constrained
+model objects and calls `simEnv`. Each run writes a per-subject directory of raw BacArena objects. Those directories
+are several gigabytes and are not in the repository.
 
-**Extraction.** extraction/extract_eval.R reduces each Eval object to the per-infant tables the
-analysis uses: end-point abundances, metabolite concentrations, and the exchange flux of every
-organism at every time step. These tables are in data/extracted/ and are the direct input to the
-analysis.
+**Extraction.** `scripts/extraction/` reads the raw objects and writes per-subject tables of population size, flux
+and substrate depletion into `results/extracted/`. These are in the repository, so every downstream step can be
+re-run without repeating the simulations.
 
-**Analysis.** GEMs-BacArena_analysis.R runs top to bottom from the repository root and produces every
-number, table and figure in the manuscript. Set the four model directories in the path block of
-Part 0 first. Parts 0 and 1 must be run before the rest; after that each part depends only on the
-parts above it.
+**Analysis.** `scripts/analysis/major_script_revised.R` carries the whole downstream analysis in nine parts, from
+the extracted output through the figures and the main supplementary tables. `scripts/sensitivity/` and
+`scripts/tables/` produce the sensitivity analyses and assemble their tables.
 
-## Script structure
+The three stages are sequential and the first one cannot be reproduced from the repository alone. Starting at the
+extraction stage requires the raw simulation output; starting at the analysis stage requires only what is here.
 
-| Part | Contents | Manuscript |
-|---|---|---|
-| 0 | Environment, parameters, helper functions | setup |
-| 1 | Input data, GEM library, media, arena construction | Methods |
-| 2 | Fidelity of the simulated communities | Results 1 |
-| 3 | Blood-culture isolates and gut abundance | Results 1 |
-| 4 | Baseline fermentation product production | Results 2 |
-| 5 | Nutritional conditions and HMO utilisation | Results 3 |
-| 6 | Probiotic intervention | Results 4 |
-| 7 | Determinacy of the flux attribution | Results 2, closing paragraph |
-| 8 | Personalised nutrient supplementation | Results 5 |
-| 9 | Combined probiotic and nutrient intervention | Results 5 |
-| 10 | Prebiotic and synbiotic intervention on formula | Results 6 |
-| 11 | Robustness of the lactate results | Results 6 |
-| 12 | Supplement composition and cross-arm comparison | Results 5, supporting |
+## Known discrepancies between the output files and the published tables
 
-Part 7 is the one departure from manuscript order. The sensitivity analyses report on both the
-resident models and the seven introduced strains, so they need the probiotic models already
-constrained to each medium by Part 6.
+Five points where a file in `results/` does not match the corresponding table of the Supplementary Tables workbook.
+The workbook is the reported version in each case.
 
-## Metabolic models
+1. The fraction columns of the `Table_S31` output file hold one ten-thousandth of the value reported in the
+   workbook, the grid holding 10,000 positions.
+2. Table S27 in the workbook is a hand-rebuilt version with one row per ASV and alternative model pair, 30 rows in
+   all. The script regenerates the earlier 6-row form.
+3. `Supplementary_Table_S22.txt` and `Supplementary_Table_S22b.txt` are left over from an earlier run that solved
+   for minimal total flux. The simulations reported in the manuscript solve plain flux balance analysis, so these
+   two files cannot be used, as `scripts/tables/rebuild_envelope_tables.R` records in its header.
+4. The output file names carry the table numbers of an earlier draft. The supplementary tables were renumbered
+   while the manuscript was revised, so a file name and the final table number do not always agree.
+5. The blood culture pairing analysis in the analysis script is exploratory and is not a reported result.
 
-The 191 genome-scale metabolic models and the seven probiotic models are too large for this
-repository and are archived at Zenodo: https://doi.org/10.5281/zenodo.23090424
+## Two notes on the contents
 
-They originate from AGORA2 (Heinken et al., Nat Biotechnol 2023, https://www.vmh.life) and from the
-HMO-extended reconstructions of Shaaban et al. (Commun Med 2024), the latter covering 119 of the 191
-strains. data/mapping/ASV_GEM_map_with_genus.txt gives the strain and model file assigned to every
-ASV; the same information is in Supplementary Table S3.
+The constrained model objects for the formula milk medium date from August and those for the breast milk medium from
+October. The oligosaccharide exemption changed only the breast milk and the formula plus HMO media, so the plain
+formula medium and the objects constrained to it were not rebuilt. Both objects hold the same 191 models with the
+same reaction content, and their bounds match the media files in the repository.
 
-## Requirements
-
-R 4.3.2 with BacArena 1.8.2, sybil, glpkAPI, R.matlab, tidyverse, vegan, rstatix and patchwork.
-Exact versions are in sessionInfo.txt.
-
-## Licence
-
-Code is released under the MIT Licence. The metabolic models are distributed under the terms of
-their original sources and are not covered by this licence.
+`scripts/superseded/` holds script versions that were replaced during the study. They are kept so that the history
+of the analysis can be followed and are left out of the assembled working directory. One of them applied a seed
+offset to two subjects, which breaks the correspondence between the seed and the subject described in the Methods.
+The current versions in the five active script directories are the ones that produced the reported results.

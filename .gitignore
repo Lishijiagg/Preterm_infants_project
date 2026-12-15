@@ -77,3 +77,6 @@ Rplots.pdf
 # ---- OS --------------------------------------------------------------------------------------------------------
 .DS_Store
 Thumbs.db
+
+# Flat working directory assembled by assemble_workdir.sh
+workdir/

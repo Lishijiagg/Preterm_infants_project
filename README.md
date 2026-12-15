@@ -95,7 +95,7 @@ The workbook is the reported version in each case.
    all. The script regenerates the earlier 6-row form.
 3. `Supplementary_Table_S22.txt` and `Supplementary_Table_S22b.txt` are left over from an earlier run that solved
    for minimal total flux. The simulations reported in the manuscript solve plain flux balance analysis, so these
-   two files cannot be used, as `scripts/tables/rebuild_envelope_tables.R` records in its header.
+   two files cannot be used, as `scripts/sensitivity/rebuild_envelope_tables.R` records in its header.
 4. The output file names carry the table numbers of an earlier draft. The supplementary tables were renumbered
    while the manuscript was revised, so a file name and the final table number do not always agree.
 5. The blood culture pairing analysis in the analysis script is exploratory and is not a reported result.

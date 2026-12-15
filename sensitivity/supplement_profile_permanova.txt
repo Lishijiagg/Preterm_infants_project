@@ -1,0 +1,3 @@
+Medium	n	n_substrates	n_distinct_profiles	R2	p	betadisper_p
+Breast	40	82	30	0.0234184769457524	0.415	0.27
+Formula	40	199	37	0.430861093080083	0.001	0.001

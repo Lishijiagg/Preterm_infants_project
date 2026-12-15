@@ -1,0 +1,78 @@
+Contrast	Medium	Fermentation product	Cohort median effect under the initialization used throughout, mmol per L	Smallest cohort median effect over the five initializations, mmol per L	Largest cohort median effect over the five initializations, mmol per L	Interval over the initializations excludes zero	Effect zero under every initialization	Initializations in which the cohort median keeps its sign	Initializations tested	Within-infant range of the paired effect over the within-infant range of the arm levels	Median within-infant range of the paired effect, mmol per L	Median within-infant range of the arm levels, mmol per L	Smallest p over the initializations	Largest p over the initializations	Verdict
+HMO	formula	Succinate	0.1722	0.001987	0.1722	TRUE	FALSE	5	5	0.8795	0.1781	0.3391	0.01906	0.4148	stable and non-zero
+HMO	formula	Acetate	0.04994	0.04994	0.4137	TRUE	FALSE	5	5	0.766	0.939	0.9226	0.005922	0.2213	stable and non-zero
+HMO	formula	Propionate	0.03227	0.02041	0.03235	TRUE	FALSE	5	5	0.969	0.03398	0.03759	0.01443	0.05279	stable and non-zero
+HMO	formula	Formate	-0.0129	-0.0129	0.2931	FALSE	FALSE	1	5	0.8039	0.8301	1.004	0.05279	0.8385	interval straddles zero
+HMO	formula	(S)-Lactate	0.00114	0.000765	0.004267	TRUE	FALSE	5	5	0.94	0.01195	0.01413	0.02493	0.2622	stable and non-zero
+HMO	formula	(R)-Lactate	4.718e-05	4.718e-05	0.002537	TRUE	FALSE	5	5	0.9956	0.002839	0.006067	0.01083	0.1851	stable and non-zero
+HMO	formula	Butyrate	0	0	0	FALSE	TRUE	5	5	1.119	0	0	0.2012	1	no effect in any replicate
+HMO and strain	formula	Acetate	1.185	0.7172	1.353	TRUE	FALSE	5	5	1.161	2.528	2.316	0.008045	0.06655	stable and non-zero
+HMO and strain	formula	Succinate	0.3238	0.02599	0.3238	TRUE	FALSE	5	5	1.084	0.651	0.5459	0.005922	0.359	stable and non-zero
+HMO and strain	formula	(S)-Lactate	0.1037	0.04524	0.1037	TRUE	FALSE	5	5	0.9974	0.1285	0.1259	0.005922	0.005922	stable and non-zero
+HMO and strain	formula	Formate	0.04113	0.04113	0.5441	TRUE	FALSE	5	5	1.189	3.349	2.568	0.005922	0.5408	stable and non-zero
+HMO and strain	formula	Propionate	0.03115	0.01613	0.03309	TRUE	FALSE	5	5	1.016	0.03547	0.03519	0.02493	0.08313	stable and non-zero
+HMO and strain	formula	Butyrate	0.02453	0.02453	0.07826	TRUE	FALSE	5	5	1	0.1191	0.1169	0.008045	0.05279	stable and non-zero
+HMO and strain	formula	(R)-Lactate	0.004565	0.000794	0.02797	TRUE	FALSE	5	5	1.001	0.06871	0.06421	0.005922	0.03231	stable and non-zero
+nutrient	breast	Acetate	3.921	3.921	6.88	TRUE	FALSE	5	5	1.084	5.345	4.597	0.005922	0.01443	stable and non-zero
+nutrient	breast	Formate	1.549	0.7323	2.086	TRUE	FALSE	5	5	0.9744	5.602	5.439	0.005922	0.4755	stable and non-zero
+nutrient	breast	Succinate	0.9159	0.1935	1.024	TRUE	FALSE	5	5	1.001	2.182	1.902	0.01443	0.2622	stable and non-zero
+nutrient	breast	Propionate	0.1213	0.02594	0.2525	TRUE	FALSE	5	5	0.9844	0.3773	0.3976	0.1536	0.1851	stable and non-zero
+nutrient	breast	(S)-Lactate	0.02943	0.001926	0.03773	TRUE	FALSE	5	5	1.038	0.1009	0.0811	0.03231	0.8385	stable and non-zero
+nutrient	breast	(R)-Lactate	0.002817	0.001682	0.01135	TRUE	FALSE	5	5	1	3.87	3.326	0.3081	0.7598	stable and non-zero
+nutrient	breast	Butyrate	0	0	0	FALSE	TRUE	5	5	1.01	0	0	0.2012	0.3613	no effect in any replicate
+nutrient	formula	Acetate	6.804	4.934	7.87	TRUE	FALSE	5	5	0.9966	2.244	2.509	0.005922	0.01083	stable and non-zero
+nutrient	formula	Succinate	1.928	0.6738	1.928	TRUE	FALSE	5	5	1.019	3.651	3.649	0.005922	0.04149	stable and non-zero
+nutrient	formula	Formate	1.084	0.36	2.482	TRUE	FALSE	5	5	1.008	4.521	3.85	0.005922	0.08313	stable and non-zero
+nutrient	formula	Propionate	0.5231	0.09725	0.5231	TRUE	FALSE	5	5	1.001	0.5334	0.4861	0.008045	0.01906	stable and non-zero
+nutrient	formula	(R)-Lactate	0.1159	0.06702	1.144	TRUE	FALSE	5	5	1	1.754	1.754	0.005922	0.01906	stable and non-zero
+nutrient	formula	(S)-Lactate	0.04997	0.03096	0.09437	TRUE	FALSE	5	5	1	0.2251	0.2235	0.005922	0.01906	stable and non-zero
+nutrient	formula	Butyrate	0	0	0	FALSE	TRUE	5	5	1.005	0	0	0.1003	0.2012	no effect in any replicate
+nutrient and strain	breast	Acetate	7.026	5.452	7.428	TRUE	FALSE	5	5	1.248	2.878	2.259	0.005922	0.008045	stable and non-zero
+nutrient and strain	breast	Formate	2.998	0.4032	2.998	TRUE	FALSE	5	5	1.08	5.938	5.065	0.02493	0.2213	stable and non-zero
+nutrient and strain	breast	Succinate	0.6856	0.07513	2.396	TRUE	FALSE	5	5	1.084	2.633	2.414	0.03231	0.359	stable and non-zero
+nutrient and strain	breast	(S)-Lactate	0.322	0.1367	0.322	TRUE	FALSE	5	5	0.9928	0.2393	0.2254	0.005922	0.008045	stable and non-zero
+nutrient and strain	breast	Butyrate	0.1734	0.1392	0.2087	TRUE	FALSE	5	5	1	0.1423	0.1593	0.005922	0.008045	stable and non-zero
+nutrient and strain	breast	(R)-Lactate	0.04316	0.03287	0.05824	TRUE	FALSE	5	5	0.9998	1.821	2.56	0.1536	0.4755	stable and non-zero
+nutrient and strain	breast	Propionate	0.02239	0.01229	0.1723	TRUE	FALSE	5	5	1.009	0.4558	0.4337	0.08313	0.4755	stable and non-zero
+nutrient and strain	formula	Acetate	6.924	6.401	7.839	TRUE	FALSE	5	5	1.069	2.459	2.337	0.005922	0.01083	stable and non-zero
+nutrient and strain	formula	Formate	2.028	1.042	2.652	TRUE	FALSE	5	5	1.007	3.7	3.339	0.01083	0.05279	stable and non-zero
+nutrient and strain	formula	Succinate	1.374	0.7599	2.462	TRUE	FALSE	5	5	1.039	1.897	1.648	0.005922	0.1263	stable and non-zero
+nutrient and strain	formula	(S)-Lactate	0.4995	0.2785	0.4995	TRUE	FALSE	5	5	1	0.601	0.6057	0.005922	0.005922	stable and non-zero
+nutrient and strain	formula	(R)-Lactate	0.2713	0.2502	0.7108	TRUE	FALSE	5	5	1	2.233	2.232	0.005922	0.005922	stable and non-zero
+nutrient and strain	formula	Propionate	0.1502	0.06097	0.5097	TRUE	FALSE	5	5	1.007	0.3412	0.3856	0.008045	0.01906	stable and non-zero
+nutrient and strain	formula	Butyrate	0.1084	0.1084	0.1568	TRUE	FALSE	5	5	1	0.1533	0.1533	0.005922	0.005922	stable and non-zero
+strain	breast	Acetate	1.315	0.3655	1.315	TRUE	FALSE	5	5	1.111	2.606	2.546	0.005922	0.4755	stable and non-zero
+strain	breast	Formate	0.3326	0.192	0.3752	TRUE	FALSE	5	5	1.098	4.061	3.539	0.02493	0.6103	stable and non-zero
+strain	breast	(S)-Lactate	0.0661	0.04979	0.07791	TRUE	FALSE	5	5	0.9943	0.1084	0.08455	0.005922	0.01906	stable and non-zero
+strain	breast	Butyrate	0.04746	0.04472	0.09052	TRUE	FALSE	5	5	1	0.1533	0.1533	0.005922	0.03297	stable and non-zero
+strain	breast	Succinate	0.01537	-0.1355	0.01537	FALSE	FALSE	4	5	1.056	0.5604	0.533	0.05279	0.6103	interval straddles zero
+strain	breast	(R)-Lactate	0.0003791	-0.0001744	0.00271	FALSE	FALSE	4	5	1.019	0.1528	0.1569	0.4148	0.9188	interval straddles zero
+strain	breast	Propionate	0.0001768	-0.005006	0.004512	FALSE	FALSE	2	5	1.042	0.0335	0.03082	0.04149	1	interval straddles zero
+strain	formula	Acetate	-0.2395	-0.2395	0.2329	FALSE	FALSE	3	5	1.217	1.023	0.8061	0.1536	0.9188	interval straddles zero
+strain	formula	Formate	0.1824	0.1695	0.3728	TRUE	FALSE	5	5	1.149	1.473	1.421	0.008045	0.4755	stable and non-zero
+strain	formula	Succinate	0.01272	-0.02366	0.01479	FALSE	FALSE	2	5	1.309	0.3464	0.2494	0.1263	0.9188	interval straddles zero
+strain	formula	Butyrate	0.01247	0.003418	0.0291	TRUE	FALSE	5	5	1	0.06623	0.07013	0.005922	0.03231	stable and non-zero
+strain	formula	Propionate	-0.00103	-0.003622	0.0004897	FALSE	FALSE	4	5	0.8607	0.03232	0.03973	0.05279	1	interval straddles zero
+strain	formula	(S)-Lactate	0.0002507	-1.723e-06	0.005744	FALSE	FALSE	4	5	0.9396	0.0132	0.01726	0.04149	0.6103	interval straddles zero
+strain	formula	(R)-Lactate	2.375e-06	3.518e-07	3.41e-05	TRUE	FALSE	5	5	1.046	0.006297	0.008067	0.2213	0.9188	stable and non-zero
+synergy, HMO by strain	formula	Acetate	0.8953	0.2274	0.8953	TRUE	FALSE	5	5	0.8996	2.122	2.316	0.005922	0.4755	stable and non-zero
+synergy, HMO by strain	formula	(S)-Lactate	0.07646	0.04469	0.07646	TRUE	FALSE	5	5	1.043	0.1206	0.1259	0.005922	0.04149	stable and non-zero
+synergy, HMO by strain	formula	Formate	-0.03307	-0.2778	0.2416	FALSE	FALSE	4	5	0.7111	1.117	2.719	0.01443	1	interval straddles zero
+synergy, HMO by strain	formula	Succinate	0.0288	0.000119	0.114	TRUE	FALSE	5	5	0.9238	0.7048	0.5459	0.06655	0.7598	stable and non-zero
+synergy, HMO by strain	formula	Butyrate	0.003823	-0.001851	0.0303	FALSE	FALSE	4	5	0.8452	0.06944	0.1201	0.01906	1	interval straddles zero
+synergy, HMO by strain	formula	Propionate	0.0008789	-0.0002601	0.009892	FALSE	FALSE	3	5	1.043	0.02681	0.03973	0.05279	0.8385	interval straddles zero
+synergy, HMO by strain	formula	(R)-Lactate	0.0004296	9.124e-05	0.004186	TRUE	FALSE	5	5	0.993	0.04089	0.06421	0.1029	1	stable and non-zero
+synergy, nutrient by strain	breast	Acetate	0.9018	-1.461	0.9018	FALSE	FALSE	2	5	1.185	6.331	4.775	0.03231	0.9188	interval straddles zero
+synergy, nutrient by strain	breast	(S)-Lactate	0.1467	0.07057	0.1557	TRUE	FALSE	5	5	1.02	0.3755	0.2592	0.01443	0.5408	stable and non-zero
+synergy, nutrient by strain	breast	Succinate	-0.0877	-0.4176	0.2461	FALSE	FALSE	2	5	1.454	3.515	2.449	0.1029	1	interval straddles zero
+synergy, nutrient by strain	breast	Butyrate	0.08715	0.06039	0.1116	TRUE	FALSE	5	5	1.065	0.1965	0.2069	0.04149	0.359	stable and non-zero
+synergy, nutrient by strain	breast	Formate	-0.04638	-2.853	0.4596	FALSE	FALSE	3	5	1.351	7.923	6.043	0.08313	1	interval straddles zero
+synergy, nutrient by strain	breast	(R)-Lactate	0.03783	0.0355	0.8602	TRUE	FALSE	5	5	1.446	4.178	3.326	0.03231	1	stable and non-zero
+synergy, nutrient by strain	breast	Propionate	0.003297	-0.03931	0.003297	FALSE	FALSE	1	5	1.064	0.5173	0.495	0.3081	1	interval straddles zero
+synergy, nutrient by strain	formula	Succinate	-0.5917	-0.5917	0.5793	FALSE	FALSE	3	5	1.072	4.357	3.649	0.1536	0.5408	interval straddles zero
+synergy, nutrient by strain	formula	Acetate	0.4263	-0.08478	0.4263	FALSE	FALSE	3	5	1.061	2.235	2.55	0.4755	1	interval straddles zero
+synergy, nutrient by strain	formula	(S)-Lactate	0.2247	0.1126	0.2247	TRUE	FALSE	5	5	1.021	1.606	1.475	0.005922	0.359	stable and non-zero
+synergy, nutrient by strain	formula	Formate	0.1724	-0.6424	0.8537	FALSE	FALSE	3	5	1.431	5.796	4.802	0.05279	0.7598	interval straddles zero
+synergy, nutrient by strain	formula	Butyrate	0.06191	0.0435	0.1122	TRUE	FALSE	5	5	1.132	0.1708	0.1533	0.01443	0.5408	stable and non-zero
+synergy, nutrient by strain	formula	(R)-Lactate	0.05822	-0.499	0.06569	FALSE	FALSE	4	5	1.126	3.54	3.242	0.1029	0.9188	interval straddles zero
+synergy, nutrient by strain	formula	Propionate	-0.04323	-0.04323	0.01869	FALSE	FALSE	3	5	0.9856	0.7988	0.6017	0.1029	0.6103	interval straddles zero

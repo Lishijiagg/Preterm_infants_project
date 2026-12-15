@@ -1,0 +1,10 @@
+region	n
+S-Preterm only	43
+N-Preterm only	12
+Term only	58
+S-Preterm and N-Preterm only	7
+S-Preterm and Term only	34
+N-Preterm and Term only	14
+all three	23
+union	191
+library	191

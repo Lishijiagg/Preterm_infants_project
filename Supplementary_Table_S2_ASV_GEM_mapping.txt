@@ -1,0 +1,192 @@
+ASV ID	SILVA genus	SILVA species	Match type	Assigned model	Model source	Mean relative abundance (%)
+ASV001	Escherichia-Shigella	Escherichia_coli	Species-level annotation & BLASTN assignment	OTU_101_Escherichia_coli_UTI89_UPEC.mat	AGORA2	18.4701
+ASV002	Enterobacter		Genus-level annotation & BLASTN assignment	Enterobacter_sp_Bisph2.mat	Shaaban et al. (HMO-extended)	13.84
+ASV003	Enterobacter		Genus-level annotation & BLASTN assignment	Enterobacter_sp_NFR05.mat	Shaaban et al. (HMO-extended)	11.6266
+ASV004	Serratia	Serratia_sp.	Genus-level annotation & BLASTN assignment	OTU_5_Serratia_marcescens_Db11.mat	AGORA2	4.3723
+ASV005	Enterococcus		Genus-level annotation & BLASTN assignment	Enterococcus_faecalis_ATCC_19433.mat	Shaaban et al. (HMO-extended)	3.5154
+ASV006	Staphylococcus		Genus-level annotation & BLASTN assignment	Staphylococcus_sp_HMSC070D05.mat	Shaaban et al. (HMO-extended)	3.4275
+ASV007			BLASTN assignment	OTU_9_Yersinia_enterocolitica_subsp_enterocolitica_8081.mat	AGORA2	2.9074
+ASV008	Veillonella		Genus-level annotation & BLASTN assignment	Veillonella_caviae_DSM_20738.mat	Shaaban et al. (HMO-extended)	2.5907
+ASV009	Citrobacter		Genus-level annotation & BLASTN assignment	Citrobacter_farmeri_AUSMDU00008141.mat	Shaaban et al. (HMO-extended)	2.4306
+ASV010	Bifidobacterium		BLASTN assignment	Bifidobacterium_breve_DSM_20213.mat	Shaaban et al. (HMO-extended)	2.1863
+ASV011	Haemophilus		Genus-level annotation & BLASTN assignment	Haemophilus_sp_CCUG_60358.mat	Shaaban et al. (HMO-extended)	2.1797
+ASV012	Streptococcus	Streptococcus_salivarius	Genus-level annotation & BLASTN assignment	Streptococcus_thermophilus_CNRZ1066.mat	Shaaban et al. (HMO-extended)	2.1671
+ASV013	[Ruminococcus]_gnavus_group		Genus-level annotation & BLASTN assignment	Ruminococcus_gnavus_ATCC_29149.mat	Shaaban et al. (HMO-extended)	1.9925
+ASV014	Bacteroides		Genus-level annotation & BLASTN assignment	Bacteroides_fragilis_3_1_12.mat	Shaaban et al. (HMO-extended)	1.9461
+ASV015	Bacteroides		Genus-level annotation & BLASTN assignment	Bacteroides_fragilis_638R.mat	Shaaban et al. (HMO-extended)	1.7692
+ASV016	Paenibacillus		Genus-level annotation & BLASTN assignment	OTU_16_Paenibacillus_alvei_DSM_29.mat	AGORA2	1.7204
+ASV017	Veillonella		Genus-level annotation & BLASTN assignment	Veillonella_infantium_T11011_4.mat	Shaaban et al. (HMO-extended)	1.6179
+ASV018	Clostridium_sensu_stricto_1		Genus-level annotation & BLASTN assignment	Clostridium_carnis_NCTC10913.mat	Shaaban et al. (HMO-extended)	1.4725
+ASV019	Lachnoclostridium		Genus-level annotation & BLASTN assignment	Clostridium_neonatale_LCDC_no_99_A_005.mat	Shaaban et al. (HMO-extended)	1.2012
+ASV020	Bifidobacterium		Genus-level annotation & BLASTN assignment	Bifidobacterium_bifidum_156B.mat	Shaaban et al. (HMO-extended)	1.1445
+ASV021	Veillonella		Genus-level annotation & BLASTN assignment	Veillonella_ratti_ATCC_17746.mat	Shaaban et al. (HMO-extended)	1.043
+ASV022	Parabacteroides		Genus-level annotation & BLASTN assignment	OTU_17_Parabacteroides_merdae_ATCC_43184.mat	AGORA2	1.0141
+ASV023	Bifidobacterium		BLASTN assignment	Bifidobacterium_pseudocatenulatum_DSM_20438.mat	Shaaban et al. (HMO-extended)	1.0121
+ASV024	Lactobacillus		Genus-level annotation & BLASTN assignment	Lactobacillus_acidophilus_ATCC_4796.mat	Shaaban et al. (HMO-extended)	0.9339
+ASV025	Erysipelatoclostridium		Genus-level annotation & BLASTN assignment	OTU_12_Erysipelatoclostridium_nov_ERR2221185.mat	AGORA2	0.9075
+ASV026	Staphylococcus		Genus-level annotation & BLASTN assignment	OTU_23_Staphylococcus_haemolyticus_JCSC1435.mat	AGORA2	0.7797
+ASV027	Bacteroides		Genus-level annotation & BLASTN assignment	Bacteroides_fragilis_BOB25.mat	Shaaban et al. (HMO-extended)	0.5944
+ASV028	Streptococcus		Genus-level annotation & BLASTN assignment	Streptococcus_thermophilus_JIM_8232.mat	Shaaban et al. (HMO-extended)	0.5529
+ASV029	Veillonella		Genus-level annotation & BLASTN assignment	Veillonella_rogosae_JCM_15642.mat	Shaaban et al. (HMO-extended)	0.534
+ASV031	Ralstonia		Genus-level annotation & BLASTN assignment	OTU_13_Ralstonia_sp_5_7_47FAA.mat	AGORA2	0.4601
+ASV032	Bacteroides		Genus-level annotation & BLASTN assignment	Bacteroides_fragilis_CL03T00C08.mat	Shaaban et al. (HMO-extended)	0.3956
+ASV033	Pantoea		Genus-level annotation & BLASTN assignment	OTU_28_Pantoea_agglomerans_IG1.mat	AGORA2	0.3114
+ASV034	Bifidobacterium	Bifidobacterium_bifidum	Species-level annotation & BLASTN assignment	Bifidobacterium_bifidum_BGN4.mat	Shaaban et al. (HMO-extended)	0.2983
+ASV035	Escherichia-Shigella		Genus-level annotation & BLASTN assignment	OTU_15_Escherichia_coli_SE11.mat	AGORA2	0.2634
+ASV036	Escherichia-Shigella	Escherichia_coli	Species-level annotation & BLASTN assignment	Escherichia_coli_UM146.mat	AGORA2	0.2557
+ASV037	Clostridioides	Clostridioides_difficile	Species-level annotation & BLASTN assignment	OTU_22_Clostridioides_difficile_ATCC_9689.mat	AGORA2	0.2506
+ASV038	Dialister		Genus-level annotation & BLASTN assignment	OTU_50_Dialister_invisus_DSM_15470.mat	AGORA2	0.2483
+ASV039	Escherichia-Shigella		Genus-level annotation & BLASTN assignment	OTU_1_Escherichia_fergusonii_ATCC_35469.mat	AGORA2	0.2326
+ASV040	Paenibacillus		Genus-level annotation & BLASTN assignment	Paenibacillus_ihumii_DSM_100664.mat	AGORA2	0.1935
+ASV041	Enterobacter		Genus-level annotation & BLASTN assignment	OTU_24_Enterobacter_cloacae_EcWSU1.mat	AGORA2	0.1897
+ASV042	Pantoea		Genus-level annotation & BLASTN assignment	OTU_52_Pantoea_agglomerans_3.mat	AGORA2	0.1855
+ASV043	Bacteroides		Genus-level annotation & BLASTN assignment	Bacteroides_fragilis_CL03T12C07.mat	Shaaban et al. (HMO-extended)	0.1804
+ASV044	Bacteroides		Genus-level annotation & BLASTN assignment	Bacteroides_fragilis_CL05T00C42.mat	Shaaban et al. (HMO-extended)	0.1753
+ASV045	Prevotella		Genus-level annotation & BLASTN assignment	OTU_114_Prevotella_copri_CB7_DSM_18205.mat	AGORA2	0.1739
+ASV046	Parabacteroides		Genus-level annotation & BLASTN assignment	OTU_70_Parabacteroides_distasonis_ATCC_8503.mat	AGORA2	0.1676
+ASV047	Parabacteroides		Genus-level annotation & BLASTN assignment	OTU_94_Parabacteroides_sp_D13.mat	AGORA2	0.1628
+ASV048	Streptococcus	Streptococcus_parasanguinis	Species-level annotation & BLASTN assignment	OTU_42_Streptococcus_parasanguinis_ATCC_903.mat	AGORA2	0.1532
+ASV049	Bacteroides		Genus-level annotation & BLASTN assignment	Bacteroides_fragilis_CL05T12C13.mat	Shaaban et al. (HMO-extended)	0.1511
+ASV050	Veillonella		Genus-level annotation & BLASTN assignment	Veillonella_sp_AF13_2.mat	Shaaban et al. (HMO-extended)	0.1509
+ASV051	Sphingomonas		Genus-level annotation & BLASTN assignment	OTU_59_Sphingomonas_paucimobilis_HER1398.mat	AGORA2	0.1489
+ASV052	Faecalibacterium		Genus-level annotation & BLASTN assignment	Faecalibacterium_sp_AF28_13AC.mat	Shaaban et al. (HMO-extended)	0.1408
+ASV053	Bacteroides		Genus-level annotation & BLASTN assignment	Bacteroides_fragilis_CL07T00C01.mat	Shaaban et al. (HMO-extended)	0.1268
+ASV054	Leuconostoc	Leuconostoc_mesenteroides	Species-level annotation & BLASTN assignment	Leuconostoc_mesenteroides_subsp_cremoris_ATCC_19254.mat	Shaaban et al. (HMO-extended)	0.1243
+ASV055	Clostridium_sensu_stricto_1		Genus-level annotation & BLASTN assignment	Clostridium_nigeriense_Marseille_P2414.mat	Shaaban et al. (HMO-extended)	0.12
+ASV056	Escherichia-Shigella		Genus-level annotation & BLASTN assignment	OTU_34_Escherichia_sp_3_2_53FAA.mat	AGORA2	0.1197
+ASV057	Bacteroides		Genus-level annotation & BLASTN assignment	Bacteroides_fragilis_CL07T12C05.mat	Shaaban et al. (HMO-extended)	0.118
+ASV058	Corynebacterium		Genus-level annotation & BLASTN assignment	OTU_127_Corynebacterium_durum_F0235.mat	AGORA2	0.1167
+ASV059	Clostridium_sensu_stricto_1		Genus-level annotation & BLASTN assignment	Clostridium_septicum_DSM_7534.mat	Shaaban et al. (HMO-extended)	0.1148
+ASV060	Escherichia-Shigella		Genus-level annotation & BLASTN assignment	OTU_63_Escherichia_hermannii_NBRC_105704.mat	AGORA2	0.1105
+ASV061	[Clostridium]_innocuum_group		BLASTN assignment	OTU_60_Clostridium_innocuum_2959.mat	AGORA2	0.1102
+ASV062	Cloacibacterium		Genus-level annotation & BLASTN assignment	OTU_115_Cloacibacterium_normanense_DSM_15886.mat	AGORA2	0.1043
+ASV063	Bacteroides		Genus-level annotation & BLASTN assignment	Bacteroides_fragilis_ERR1022457.mat	Shaaban et al. (HMO-extended)	0.0886
+ASV064			BLASTN assignment	OTU_252_Escherichia_coli_1357.mat	AGORA2	0.0876
+ASV065	Prevotella		Genus-level annotation & BLASTN assignment	OTU_176_Prevotella_corporis_DSM_18810.mat	AGORA2	0.0866
+ASV066	Lactobacillus	Lactobacillus_rhamnosus	Species-level annotation & BLASTN assignment	Lactobacillus_rhamnosus_ATCC_21052.mat	Shaaban et al. (HMO-extended)	0.0849
+ASV067	Corynebacterium	Corynebacterium_diphtheriae	Genus-level annotation & BLASTN assignment	OTU_54_Corynebacterium_tuberculostearicum_SK141.mat	AGORA2	0.0838
+ASV068	Prevotella		Genus-level annotation & BLASTN assignment	OTU_449_Prevotella_bivia_DSM_20514.mat	AGORA2	0.0833
+ASV069	[Ruminococcus]_torques_group		Genus-level annotation & BLASTN assignment	Ruminococcus_sp_AF14_5.mat	Shaaban et al. (HMO-extended)	0.08
+ASV070	Faecalibacterium		Genus-level annotation & BLASTN assignment	Faecalibacterium_sp_OF04_11AC.mat	Shaaban et al. (HMO-extended)	0.0751
+ASV071	Lachnoclostridium		Genus-level annotation & BLASTN assignment	Clostridium_sp_1_1_41A1FAA.mat	Shaaban et al. (HMO-extended)	0.0726
+ASV072	Lactobacillus		Genus-level annotation & BLASTN assignment	Lactobacillus_acidophilus_La_14.mat	Shaaban et al. (HMO-extended)	0.0723
+ASV073	Clostridium_sensu_stricto_1		Genus-level annotation & BLASTN assignment	Clostridium_sp_AF18_27.mat	Shaaban et al. (HMO-extended)	0.0714
+ASV074	Clostridium_sensu_stricto_1		Genus-level annotation & BLASTN assignment	Clostridium_sp_AF27_2AA.mat	Shaaban et al. (HMO-extended)	0.0701
+ASV075	Salmonella	Salmonella_enterica	Species-level annotation & BLASTN assignment	OTU_87_Salmonella_enterica_enterica_sv_Typhimurium_LT2.mat	AGORA2	0.0668
+ASV077	Streptococcus	Streptococcus_anginosus	Species-level annotation & BLASTN assignment	OTU_71_Streptococcus_anginosus_SK1138.mat	AGORA2	0.058
+ASV079	Lactobacillus	Lactobacillus_rhamnosus	Species-level annotation & BLASTN assignment	Lactobacillus_rhamnosus_ATCC_8530.mat	Shaaban et al. (HMO-extended)	0.0546
+ASV080	Roseburia		Genus-level annotation & BLASTN assignment	Roseburia_hominis_A2_183.mat	Shaaban et al. (HMO-extended)	0.054
+ASV081	Parabacteroides		Genus-level annotation & BLASTN assignment	OTU_115_Parabacteroides_goldsteinii_dnLKV18.mat	AGORA2	0.0511
+ASV082	Pelomonas		Genus-level annotation & BLASTN assignment	OTU_45_Pelomonas_saccharophila_DSM_654.mat	AGORA2	0.0458
+ASV083	Veillonella		Genus-level annotation & BLASTN assignment	Veillonella_sp_AF36_20BH.mat	Shaaban et al. (HMO-extended)	0.0429
+ASV084	Sutterella		Genus-level annotation & BLASTN assignment	Sutterella_sp_KLE1602.mat	Shaaban et al. (HMO-extended)	0.0418
+ASV085	Blautia		Genus-level annotation & BLASTN assignment	Blautia_gnavus_ERR1022310.mat	Shaaban et al. (HMO-extended)	0.0404
+ASV086	Streptococcus		Genus-level annotation & BLASTN assignment	Streptococcus_thermophilus_LMD_9.mat	Shaaban et al. (HMO-extended)	0.0398
+ASV087	Enterobacter		Genus-level annotation & BLASTN assignment	OTU_3_Enterobacter_aerogenes_KCTC_2190.mat	AGORA2	0.0396
+ASV088	Citrobacter		Genus-level annotation & BLASTN assignment	Citrobacter_sp_CtB7_12.mat	Shaaban et al. (HMO-extended)	0.0396
+ASV089	Bacteroides		Genus-level annotation & BLASTN assignment	Bacteroides_fragilis_ERR1203962.mat	Shaaban et al. (HMO-extended)	0.0391
+ASV090	Enterobacter		Genus-level annotation & BLASTN assignment	Enterobacter_cloacae_GGT036.mat	AGORA2	0.0388
+ASV092	Terrisporobacter		Genus-level annotation & BLASTN assignment	OTU_42_Terrisporobacter_glycolicus_ERR2221120.mat	AGORA2	0.0363
+ASV093	Citrobacter		Genus-level annotation & BLASTN assignment	OTU_20_Citrobacter_freundii_ATCC_8090.mat	AGORA2	0.0361
+ASV095	Citrobacter		Genus-level annotation & BLASTN assignment	OTU_58_Citrobacter_koseri_ATCC_BAA_895.mat	AGORA2	0.0335
+ASV096	Parabacteroides		Genus-level annotation & BLASTN assignment	Parabacteroides_distasonis_CL03T12C09.mat	AGORA2	0.0308
+ASV097	Sutterella		Genus-level annotation & BLASTN assignment	OTU_123_Sutterella_wadsworthensis_3_1_45B.mat	AGORA2	0.0292
+ASV098	Acinetobacter		Genus-level annotation & BLASTN assignment	OTU_67_Acinetobacter_johnsonii_SH046.mat	AGORA2	0.027
+ASV100	Pantoea	Pantoea_agglomerans	Species-level annotation & BLASTN assignment	OTU_99_Pantoea_sp_YR343.mat	AGORA2	0.0253
+ASV102	Negativicoccus		Genus-level annotation & BLASTN assignment	Negativicoccus_massiliensis_Marseille_P2082.mat	Shaaban et al. (HMO-extended)	0.0234
+ASV103	Gemella		Genus-level annotation & BLASTN assignment	OTU_183_Gemella_haemolysans_ATCC_10379.mat	AGORA2	0.0231
+ASV104	Streptococcus	Streptococcus_salivarius	Genus-level annotation & BLASTN assignment	Streptococcus_thermophilus_LMG_18311.mat	Shaaban et al. (HMO-extended)	0.0229
+ASV105	[Eubacterium]_ventriosum_group		Genus-level annotation & BLASTN assignment	Eubacterium_ramulus_ATCC_29099.mat	Shaaban et al. (HMO-extended)	0.0209
+ASV106	Clostridium_sensu_stricto_1		Genus-level annotation & BLASTN assignment	Clostridium_sp_AF34_10BH.mat	Shaaban et al. (HMO-extended)	0.0207
+ASV107	Haemophilus		Genus-level annotation & BLASTN assignment	Haemophilus_sp_CCUG_66565.mat	Shaaban et al. (HMO-extended)	0.0206
+ASV108	Bilophila		Genus-level annotation & BLASTN assignment	OTU_128_Bilophila_wadsworthia_3_1_6.mat	AGORA2	0.0202
+ASV109	Bacteroides		Genus-level annotation & BLASTN assignment	Bacteroides_fragilis_ERR1204056.mat	Shaaban et al. (HMO-extended)	0.0198
+ASV110	Bacteroides		Genus-level annotation & BLASTN assignment	Bacteroides_fragilis_ERR2221134.mat	Shaaban et al. (HMO-extended)	0.0197
+ASV111	Clostridium_sensu_stricto_1		Genus-level annotation & BLASTN assignment	Clostridium_sp_AF34_13.mat	Shaaban et al. (HMO-extended)	0.0191
+ASV113	Corynebacterium		Genus-level annotation & BLASTN assignment	OTU_96_Corynebacterium_kroppenstedtii_DSM_44385.mat	AGORA2	0.0183
+ASV114	Clostridium_sensu_stricto_1		Genus-level annotation & BLASTN assignment	Clostridium_sp_AF36_18BH.mat	Shaaban et al. (HMO-extended)	0.018
+ASV115	Clostridium_sensu_stricto_1		Genus-level annotation & BLASTN assignment	Clostridium_sp_AM22_11AC.mat	Shaaban et al. (HMO-extended)	0.0178
+ASV116	Dorea		Genus-level annotation & BLASTN assignment	Dorea_phocaeensis_Marseille_P4003.mat	Shaaban et al. (HMO-extended)	0.0178
+ASV117	Escherichia-Shigella	Escherichia_coli	Species-level annotation & BLASTN assignment	OTU_221_Escherichia_coli_str_K_12_substr_MG1655.mat	AGORA2	0.0177
+ASV118	Clostridium_sensu_stricto_1		Genus-level annotation & BLASTN assignment	Clostridium_sp_AM27_31LB.mat	Shaaban et al. (HMO-extended)	0.0176
+ASV119	Streptococcus	Streptococcus_agalactiae	Species-level annotation & BLASTN assignment	OTU_56_Streptococcus_agalactiae_A909.mat	AGORA2	0.0175
+ASV122	Clostridium_sensu_stricto_1		Genus-level annotation & BLASTN assignment	Clostridium_sp_AM30_24.mat	Shaaban et al. (HMO-extended)	0.0164
+ASV123	Collinsella		Genus-level annotation & BLASTN assignment	OTU_173_Collinsella_aerofaciens_ATCC_25986.mat	AGORA2	0.0163
+ASV124	Rothia		Genus-level annotation & BLASTN assignment	Rothia_sp_HMSC061D12.mat	Shaaban et al. (HMO-extended)	0.0162
+ASV125	Staphylococcus		Genus-level annotation & BLASTN assignment	OTU_26_Staphylococcus_simulans_ACS_120_V_Sch1.mat	AGORA2	0.0162
+ASV126	Staphylococcus		Genus-level annotation & BLASTN assignment	OTU_27_Staphylococcus_pasteuri_SP1.mat	AGORA2	0.016
+ASV127	Enterococcus		Genus-level annotation & BLASTN assignment	Enterococcus_canintestini_DSM_21207.mat	Shaaban et al. (HMO-extended)	0.0159
+ASV129	Prevotella		Genus-level annotation & BLASTN assignment	OTU_452_Prevotella_baroniae_F0067.mat	AGORA2	0.0151
+ASV132	Lactobacillus		Genus-level annotation & BLASTN assignment	Lactobacillus_acidophilus_NCFM.mat	Shaaban et al. (HMO-extended)	0.0133
+ASV134	Prevotella		Genus-level annotation & BLASTN assignment	OTU_52_Prevotella_veroralis_DSM_19559.mat	AGORA2	0.0127
+ASV135	Anaerococcus		Genus-level annotation & BLASTN assignment	Anaerococcus_nagyae_DSM_101193.mat	Shaaban et al. (HMO-extended)	0.0122
+ASV136	Micrococcus		Genus-level annotation & BLASTN assignment	OTU_130_Micrococcus_luteus_NCTC_2665.mat	AGORA2	0.0121
+ASV139	Rothia		Genus-level annotation & BLASTN assignment	Rothia_sp_HMSC061E04.mat	Shaaban et al. (HMO-extended)	0.0121
+ASV141	Roseburia		Genus-level annotation & BLASTN assignment	Roseburia_inulinivorans_DSM_16841.mat	Shaaban et al. (HMO-extended)	0.0117
+ASV142	Finegoldia		Genus-level annotation & BLASTN assignment	OTU_88_Finegoldia_magna_ATCC_29328.mat	AGORA2	0.0116
+ASV143	Subdoligranulum		Genus-level annotation & BLASTN assignment	Subdoligranulum_sp_AF14_43.mat	Shaaban et al. (HMO-extended)	0.0111
+ASV147	Blautia		Genus-level annotation & BLASTN assignment	Blautia_gnavus_ERR1203926.mat	Shaaban et al. (HMO-extended)	0.0104
+ASV148	Veillonella		Genus-level annotation & BLASTN assignment	Veillonella_sp_AF42_16.mat	Shaaban et al. (HMO-extended)	0.0103
+ASV149	Subdoligranulum		Genus-level annotation & BLASTN assignment	Subdoligranulum_sp_AM16_9.mat	Shaaban et al. (HMO-extended)	0.0102
+ASV150	Staphylococcus		Genus-level annotation & BLASTN assignment	OTU_39_Staphylococcus_capitis_CR0101.mat	AGORA2	0.0093
+ASV152	Parabacteroides		Genus-level annotation & BLASTN assignment	Parabacteroides_merdae_CL03T12C32.mat	AGORA2	0.0087
+ASV154	Blautia		Genus-level annotation & BLASTN assignment	Blautia_gnavus_ERR171257.mat	Shaaban et al. (HMO-extended)	0.0084
+ASV155	Veillonella		Genus-level annotation & BLASTN assignment	Veillonella_sp_AM51_8BH.mat	Shaaban et al. (HMO-extended)	0.0083
+ASV156	Veillonella		Genus-level annotation & BLASTN assignment	Veillonella_sp_ICM51a.mat	Shaaban et al. (HMO-extended)	0.0075
+ASV157	[Eubacterium]_eligens_group		Genus-level annotation & BLASTN assignment	Eubacterium_sp_AF22_9.mat	Shaaban et al. (HMO-extended)	0.0074
+ASV158	[Eubacterium]_coprostanoligenes_group		Genus-level annotation & BLASTN assignment	Eubacterium_sp_AM46_8.mat	Shaaban et al. (HMO-extended)	0.0072
+ASV159	Acinetobacter		Genus-level annotation & BLASTN assignment	OTU_90_Acinetobacter_pittii_ANC_4052.mat	AGORA2	0.0071
+ASV161	Blautia		Genus-level annotation & BLASTN assignment	Blautia_gnavus_ERR2221233.mat	Shaaban et al. (HMO-extended)	0.0071
+ASV162	Bacteroides		Genus-level annotation & BLASTN assignment	Bacteroides_fragilis_ERR2221268.mat	Shaaban et al. (HMO-extended)	0.007
+ASV163	Roseburia		Genus-level annotation & BLASTN assignment	OTU_78_Roseburia_intestinalis_L1_82.mat	AGORA2	0.0069
+ASV164	Romboutsia		Genus-level annotation & BLASTN assignment	Romboutsia_sp_Marseille_P6047.mat	Shaaban et al. (HMO-extended)	0.0069
+ASV165	Ruminococcus		Genus-level annotation & BLASTN assignment	Ruminococcus_sp_AF17_12.mat	Shaaban et al. (HMO-extended)	0.0068
+ASV166	Bifidobacterium	Bifidobacterium_animalis	Species-level annotation & BLASTN assignment	OTU_16_Bifidobacterium_animalis_lactis_BB_12.mat	AGORA2	0.0067
+ASV168	Ruminococcus		Genus-level annotation & BLASTN assignment	Ruminococcus_sp_AF20_12LB.mat	Shaaban et al. (HMO-extended)	0.0065
+ASV171	Bradyrhizobium	Bradyrhizobium_sp.	Genus-level annotation & BLASTN assignment	OTU_44_Bradyrhizobium_elkanii_USDA_76.mat	AGORA2	0.0063
+ASV175	Anaerococcus		Genus-level annotation & BLASTN assignment	Anaerococcus_sp_HMSC065G05.mat	Shaaban et al. (HMO-extended)	0.0057
+ASV176	Roseburia		Genus-level annotation & BLASTN assignment	OTU_86_Roseburia_faecis_M72.mat	AGORA2	0.0057
+ASV177	Ruminococcus		Genus-level annotation & BLASTN assignment	Ruminococcus_sp_AF21_42.mat	Shaaban et al. (HMO-extended)	0.0057
+ASV178	Alistipes		Genus-level annotation & BLASTN assignment	Alistipes_sp_AM16_43.mat	Shaaban et al. (HMO-extended)	0.0056
+ASV179	Paraprevotella		Genus-level annotation & BLASTN assignment	OTU_3205_Paraprevotella_clara_YIT_11840.mat	AGORA2	0.0055
+ASV180	Bacteroides		Genus-level annotation & BLASTN assignment	Bacteroides_fragilis_ERR2221298.mat	Shaaban et al. (HMO-extended)	0.0054
+ASV181	Lactobacillus		Genus-level annotation & BLASTN assignment	Lactobacillus_casei_12A.mat	Shaaban et al. (HMO-extended)	0.0054
+ASV183	Blautia		Genus-level annotation & BLASTN assignment	Blautia_argi_KCTC_15426.mat	Shaaban et al. (HMO-extended)	0.0052
+ASV184	Lachnoclostridium		Genus-level annotation & BLASTN assignment	Clostridium_sp_AM32_2.mat	Shaaban et al. (HMO-extended)	0.0052
+ASV185	Veillonella		Genus-level annotation & BLASTN assignment	Veillonella_sp_S13053_19.mat	Shaaban et al. (HMO-extended)	0.0051
+ASV186	Faecalibacterium		Genus-level annotation & BLASTN assignment	OTU_102_Faecalibacterium_prausnitzii_L2_6.mat	AGORA2	0.0051
+ASV188	Lachnoclostridium		Genus-level annotation & BLASTN assignment	Clostridium_sp_AM33_3.mat	Shaaban et al. (HMO-extended)	0.0051
+ASV189	Haemophilus		Genus-level annotation & BLASTN assignment	Haemophilus_sp_HMSC061E01.mat	Shaaban et al. (HMO-extended)	0.005
+ASV192	Streptococcus	Streptococcus_salivarius	Genus-level annotation & BLASTN assignment	Streptococcus_thermophilus_MN_ZLW_002.mat	Shaaban et al. (HMO-extended)	0.0049
+ASV197	Bacteroides		Genus-level annotation & BLASTN assignment	Bacteroides_fragilis_ERR2230126.mat	Shaaban et al. (HMO-extended)	0.0048
+ASV199	Lachnospira		Genus-level annotation & BLASTN assignment	OTU_144_Lachnospira_multipara_LB2003.mat	AGORA2	0.0047
+ASV200	Bifidobacterium		Genus-level annotation & BLASTN assignment	Bifidobacterium_bifidum_ERR1022335.mat	Shaaban et al. (HMO-extended)	0.0046
+ASV203	Bacteroides		Genus-level annotation & BLASTN assignment	Bacteroides_fragilis_ERR2230137.mat	Shaaban et al. (HMO-extended)	0.0044
+ASV204	Prevotella		Genus-level annotation & BLASTN assignment	OTU_81_Prevotella_brevis_ATCC_19188.mat	AGORA2	0.0044
+ASV205	[Eubacterium]_hallii_group		Genus-level annotation & BLASTN assignment	Eubacterium_sp_AM49_13BH.mat	Shaaban et al. (HMO-extended)	0.0044
+ASV208	[Ruminococcus]_gnavus_group		Genus-level annotation & BLASTN assignment	Ruminococcus_sp_AF31_8BH.mat	Shaaban et al. (HMO-extended)	0.0043
+ASV209	Veillonella		Genus-level annotation & BLASTN assignment	Veillonella_sp_S13054_11.mat	Shaaban et al. (HMO-extended)	0.0042
+ASV211	Ruminococcus		Genus-level annotation & BLASTN assignment	Ruminococcus_sp_AF41_9.mat	Shaaban et al. (HMO-extended)	0.0041
+ASV213	Bacteroides		Genus-level annotation & BLASTN assignment	Bacteroides_fragilis_HMW_610.mat	Shaaban et al. (HMO-extended)	0.0038
+ASV220	[Ruminococcus]_torques_group		Genus-level annotation & BLASTN assignment	Ruminococcus_sp_AF46_10NS.mat	Shaaban et al. (HMO-extended)	0.0036
+ASV223	[Eubacterium]_eligens_group		Genus-level annotation & BLASTN assignment	OTU_185_Eubacterium_ventriosum_ATCC_27560.mat	AGORA2	0.0035
+ASV225	[Eubacterium]_ventriosum_group		Genus-level annotation & BLASTN assignment	OTU_945_Eubacterium_siraeum_DSM_15702.mat	AGORA2	0.0034
+ASV226	Lactobacillus		Genus-level annotation & BLASTN assignment	Lactobacillus_casei_21_1.mat	Shaaban et al. (HMO-extended)	0.0034
+ASV229	Haemophilus	Haemophilus_pittmaniae	Genus-level annotation & BLASTN assignment	Haemophilus_sp_HMSC068C11.mat	Shaaban et al. (HMO-extended)	0.0033
+ASV230	Escherichia-Shigella		Genus-level annotation & BLASTN assignment	OTU_242_Escherichia_coli_541_1.mat	AGORA2	0.0032
+ASV234	Pseudomonas	Pseudomonas_sp.	Genus-level annotation & BLASTN assignment	Pseudomonas_yamanorum_LMG_27247.mat	Shaaban et al. (HMO-extended)	0.0032
+ASV235	Actinomyces		Genus-level annotation & BLASTN assignment	Actinomyces_bouchesdurhonensis_Marseille_P2825.mat	Shaaban et al. (HMO-extended)	0.0031
+ASV239	Ruminococcus		Genus-level annotation & BLASTN assignment	Ruminococcus_sp_AM16_34.mat	Shaaban et al. (HMO-extended)	0.003
+ASV240	Streptococcus	Streptococcus_sp.	Genus-level annotation & BLASTN assignment	Streptococcus_thermophilus_ND03.mat	Shaaban et al. (HMO-extended)	0.003
+ASV243	Bacteroides		Genus-level annotation & BLASTN assignment	Bacteroides_fragilis_HMW_615.mat	Shaaban et al. (HMO-extended)	0.0028
+ASV244	Bacteroides		Genus-level annotation & BLASTN assignment	Bacteroides_fragilis_HMW_616.mat	Shaaban et al. (HMO-extended)	0.0028
+ASV245	Veillonella		Genus-level annotation & BLASTN assignment	Veillonella_sp_T11011_6.mat	Shaaban et al. (HMO-extended)	0.0028
+ASV253	Anaerostipes		Genus-level annotation & BLASTN assignment	Anaerostipes_sp_AF04_45.mat	Shaaban et al. (HMO-extended)	0.0024
+ASV254	Lachnoclostridium		Genus-level annotation & BLASTN assignment	Clostridium_sp_AM34_11AC.mat	Shaaban et al. (HMO-extended)	0.0024
+ASV257	Actinomyces		Genus-level annotation & BLASTN assignment	Actinomyces_sp_HMSC035G02.mat	Shaaban et al. (HMO-extended)	0.0024
+ASV258	Romboutsia		Genus-level annotation & BLASTN assignment	Romboutsia_timonensis_Marseille_P326.mat	Shaaban et al. (HMO-extended)	0.0024
+ASV259	Clostridium_sensu_stricto_1		Genus-level annotation & BLASTN assignment	Clostridium_sp_AM34_9AC.mat	Shaaban et al. (HMO-extended)	0.0024
+ASV260	Prevotella		Genus-level annotation & BLASTN assignment	OTU_82_Prevotella_buccae_ATCC_33574.mat	AGORA2	0.0024
+ASV266	Bacteroides		Genus-level annotation & BLASTN assignment	Bacteroides_fragilis_NCTC_9343.mat	Shaaban et al. (HMO-extended)	0.002
+ASV267	Ruminococcus		Genus-level annotation & BLASTN assignment	Ruminococcus_sp_AM26_12LB.mat	Shaaban et al. (HMO-extended)	0.002
+ASV268	Staphylococcus		Genus-level annotation & BLASTN assignment	OTU_4_Staphylococcus_aureus_subsp_aureus_USA300_FPR3757.mat	AGORA2	0.002

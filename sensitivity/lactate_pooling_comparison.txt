@@ -1,0 +1,38 @@
+analysis	sub	group1	group2	p	p.adj
+Breast, enantiomers	(R)-Lactate	S-Preterm	N-Preterm	0.102160949953183	0.155417718294345
+Breast, enantiomers	(R)-Lactate	S-Preterm	Term	0.10361181219623	0.155417718294345
+Breast, enantiomers	(R)-Lactate	N-Preterm	Term	0.0122912902523097	0.0737477415138585
+Breast, enantiomers	(S)-Lactate	S-Preterm	N-Preterm	0.288767063724746	0.288767063724746
+Breast, enantiomers	(S)-Lactate	S-Preterm	Term	0.227252933854472	0.272703520625366
+Breast, enantiomers	(S)-Lactate	N-Preterm	Term	0.0439505167657221	0.131851550297166
+Formula, enantiomers	(R)-Lactate	S-Preterm	N-Preterm	0.413526311514414	0.413526311514414
+Formula, enantiomers	(R)-Lactate	S-Preterm	Term	0.00542677969770875	0.0144058893393903
+Formula, enantiomers	(R)-Lactate	N-Preterm	Term	0.00110654905517747	0.0066392943310648
+Formula, enantiomers	(S)-Lactate	S-Preterm	N-Preterm	0.276627061445942	0.331952473735131
+Formula, enantiomers	(S)-Lactate	S-Preterm	Term	0.0254623249641869	0.0381934874462804
+Formula, enantiomers	(S)-Lactate	N-Preterm	Term	0.00720294466969517	0.0144058893393903
+Breast, pooled	Lactate	S-Preterm	N-Preterm	0.340784851589127	0.340784851589127
+Breast, pooled	Lactate	S-Preterm	Term	0.0867579208150858	0.130136881222629
+Breast, pooled	Lactate	N-Preterm	Term	0.0158163149312736	0.0474489447938207
+Formula, pooled	Lactate	S-Preterm	N-Preterm	0.288767063724746	0.288767063724746
+Formula, pooled	Lactate	S-Preterm	Term	0.010795334933266	0.016193002399899
+Formula, pooled	Lactate	N-Preterm	Term	0.000525035839636604	0.00157510751890981
+Original, seven products	Acetate	NA	NA	0.0208	0.0728
+Original, seven products	Propionate	NA	NA	0.112	0.23625
+Original, seven products	Butyrate	NA	NA	0.135	0.23625
+Original, seven products	Formate	NA	NA	0.826	0.963666666666667
+Original, seven products	Succinate	NA	NA	0.599	0.8386
+Original, seven products	(R)-Lactate	NA	NA	0.973	0.973
+Original, seven products	(S)-Lactate	NA	NA	0.00105	0.00735
+Pooled lactate, six products	Acetate	NA	NA	0.020754569575729	0.0622637087271869
+Pooled lactate, six products	Propionate	NA	NA	0.111850029943525	0.202625761338822
+Pooled lactate, six products	Butyrate	NA	NA	0.135083840892548	0.202625761338822
+Pooled lactate, six products	Formate	NA	NA	0.826382224491681	0.826382224491681
+Pooled lactate, six products	Succinate	NA	NA	0.599208943085614	0.719050731702737
+Pooled lactate, six products	Lactate	NA	NA	0.0135576650627627	0.0622637087271869
+Section 3, breast against formula, pooled	Acetate	Breast	Formula	0.433812416237267	0.490854849518337
+Section 3, breast against formula, pooled	Propionate	Breast	Formula	0.467566820550182	0.490854849518337
+Section 3, breast against formula, pooled	Butyrate	Breast	Formula	0.00680165181287544	0.0204049554386263
+Section 3, breast against formula, pooled	Formate	Breast	Formula	0.490854849518337	0.490854849518337
+Section 3, breast against formula, pooled	Succinate	Breast	Formula	0.000861414225666425	0.00516848535399855
+Section 3, breast against formula, pooled	Lactate	Breast	Formula	0.172618107669002	0.345236215338004

@@ -1,0 +1,97 @@
+Strain	Medium	Compound	Reaction	mtf flux	Min across permutations	Max across permutations	Relative spread	Classification
+B.bifidum	Breast	(S)-Lactate	EX_lac_L(e)	42.458271706173	0	42.458271706173	1	sign varies
+B.bifidum	Breast	2'-FL	EX_2fuclac(e)	-2.5	-2.5	0	1	sign varies
+B.bifidum	Breast	3'-FL	EX_3fuclac(e)	-2.1	-2.1	0	1	sign varies
+B.bifidum	Breast	3'-SL	EX_3slac(e)	-0.144	-0.144	0	1	sign varies
+B.bifidum	Breast	6'-SL	EX_6slac(e)	-0.119	-0.119	0	1	sign varies
+B.bifidum	Breast	Acetate	EX_ac(e)	65.1645515452765	0.667053950698564	65.1645515452765	0.989763545748718	sign determined, magnitude varies
+B.bifidum	Breast	Formate	EX_for(e)	-0.00166197033980552	-0.00166197037493475	76.678619255624	1.00002167449533	sign varies
+B.bifidum	Breast	LDFT	EX_lacdfucttr(e)	-0.133	-0.133	0	1	sign varies
+B.bifidum	Breast	LNT	EX_lacnttr(e)	-0.506	-0.506	0.0321193780766389	1.06347703177201	sign varies
+B.bifidum	Breast	LNnT	EX_lacnnttr(e)	-0.121	-0.121	0	1	sign varies
+B.bifidum	Breast	Succinate	EX_succ(e)	0	0	29.8395351648078	1	sign varies
+B.infantis	Breast	(S)-Lactate	EX_lac_L(e)	0	0	90.5668866198396	1	sign varies
+B.infantis	Breast	2'-FL	EX_2fuclac(e)	-2.5	-2.5	-2.5	0	determined
+B.infantis	Breast	3'-FL	EX_3fuclac(e)	-2.1	-2.1	-2.1	0	determined
+B.infantis	Breast	3'-SL	EX_3slac(e)	-0.144	-0.144	-0.144	0	determined
+B.infantis	Breast	6'-SL	EX_6slac(e)	-0.119	-0.119	-0.119	0	determined
+B.infantis	Breast	Acetate	EX_ac(e)	28.1308872827253	-0.01	91.9158421940129	1.00010879517351	sign varies
+B.infantis	Breast	DFL	EX_dfuclac(e)	-0.133	-0.133	-0.133	0	determined
+B.infantis	Breast	Formate	EX_for(e)	48.5655772921702	-0.00597081600472848	91.422835753785	1.0000653098972	sign varies
+B.infantis	Breast	LDFT	EX_lacdfucttr(e)	-0.133	-0.133	-0.133	0	determined
+B.infantis	Breast	LNT	EX_lacnttr(e)	-0.506	-0.506	-0.506	0	determined
+B.infantis	Breast	LNnT	EX_lacnnttr(e)	-0.121	-0.121	-0.121	0	determined
+B.infantis	Breast	Succinate	EX_succ(e)	0	0	0	0	always zero
+B.lactis	Breast	(S)-Lactate	EX_lac_L(e)	0	0	31.0861908058324	1	sign varies
+B.lactis	Breast	Acetate	EX_ac(e)	63.4904171108428	-0.01	63.4904171108428	1.00015750408416	sign varies
+B.lactis	Breast	Formate	EX_for(e)	31.003349533319	0.265946675561613	94.9381845289904	0.9971987385594	sign determined, magnitude varies
+B.lactis	Breast	Succinate	EX_succ(e)	0	0	23.1915556563373	1	sign varies
+C.butyricum	Breast	(R)-Lactate	EX_lac_D(e)	0	0	0	0	always zero
+C.butyricum	Breast	(S)-Lactate	EX_lac_L(e)	0	0	0	0	always zero
+C.butyricum	Breast	Acetate	EX_ac(e)	32.7705202890987	-0.01	61.8812484156035	1.00016159984254	sign varies
+C.butyricum	Breast	Butyrate	EX_but(e)	0	0	30.9452946291628	1	sign varies
+C.butyricum	Breast	Formate	EX_for(e)	0.00206875000002583	-0.01	63.6249207665606	1.00015717111911	sign varies
+C.butyricum	Breast	Succinate	EX_succ(e)	23.6065113519591	0	23.6065113519591	1	sign varies
+L.fermentum	Breast	(R)-Lactate	EX_lac_D(e)	0.928502106754877	0	0.949241175908014	1	sign varies
+L.fermentum	Breast	(S)-Lactate	EX_lac_L(e)	0	0	1.04010417962922	1	sign varies
+L.fermentum	Breast	Acetate	EX_ac(e)	1.02467724233212	-0.01	2.42428445914492	1.00412492847623	sign varies
+L.fermentum	Breast	Formate	EX_for(e)	-0.01	-0.01	0.000415000000079999	1.041500000008	sign varies
+L.fermentum	Breast	Succinate	EX_succ(e)	1.03457292029145	0.00143578770826025	1.03457292029145	0.998612192838127	sign determined, magnitude varies
+L.reuteri	Breast	(R)-Lactate	EX_lac_D(e)	0	0	2.55986164372166	1	sign varies
+L.reuteri	Breast	(S)-Lactate	EX_lac_L(e)	0.555839691897631	0	2.09682408431127	1	sign varies
+L.reuteri	Breast	Acetate	EX_ac(e)	0.455660952221469	-0.01	0.455660952221469	1.02194614208491	sign varies
+L.reuteri	Breast	Formate	EX_for(e)	0	-0.01	0	1	sign varies
+L.reuteri	Breast	Succinate	EX_succ(e)	0	0	0.00291355980994012	1	sign varies
+L.rhamnosus	Breast	(R)-Lactate	EX_lac_D(e)	0	0	58.2900743994486	1	sign varies
+L.rhamnosus	Breast	(S)-Lactate	EX_lac_L(e)	0	0	0	0	always zero
+L.rhamnosus	Breast	Acetate	EX_ac(e)	0.0630141298989793	0.0473249652114782	68.0214422299374	0.999304264013522	sign determined, magnitude varies
+L.rhamnosus	Breast	Formate	EX_for(e)	0.0803134009994346	-0.01	0.0803134009994346	1.12451222181551	sign varies
+L.rhamnosus	Breast	Succinate	EX_succ(e)	0.000295500000106586	0.00029549999169376	0.748220728796014	0.999605063077884	sign determined, magnitude varies
+B.bifidum	Formula	(S)-Lactate	EX_lac_L(e)	0	0	58.1927402824897	1	sign varies
+B.bifidum	Formula	2'-FL	EX_2fuclac(e)	0	0	0	0	always zero
+B.bifidum	Formula	3'-FL	EX_3fuclac(e)	0	0	0	0	always zero
+B.bifidum	Formula	3'-SL	EX_3slac(e)	0	0	0	0	always zero
+B.bifidum	Formula	6'-SL	EX_6slac(e)	0	0	0	0	always zero
+B.bifidum	Formula	Acetate	EX_ac(e)	41.8037079217674	-0.01	41.8187079217678	1.00023912742638	sign varies
+B.bifidum	Formula	Formate	EX_for(e)	-7.59666134035799e-05	-7.59666134035799e-05	28.088479846906	1.00000270454698	sign varies
+B.bifidum	Formula	LDFT	EX_lacdfucttr(e)	0	0	0	0	always zero
+B.bifidum	Formula	LNT	EX_lacnttr(e)	0	0	0	0	always zero
+B.bifidum	Formula	LNnT	EX_lacnnttr(e)	0	0	0	0	always zero
+B.bifidum	Formula	Succinate	EX_succ(e)	5.46010951438802e-05	1.82003647432722e-05	5.46010951438802e-05	0.666666672246918	sign determined, magnitude varies
+B.infantis	Formula	(S)-Lactate	EX_lac_L(e)	0	0	58.2973857270561	1	sign varies
+B.infantis	Formula	2'-FL	EX_2fuclac(e)	0	0	0	0	always zero
+B.infantis	Formula	3'-FL	EX_3fuclac(e)	0	0	0	0	always zero
+B.infantis	Formula	3'-SL	EX_3slac(e)	0	0	0	0	always zero
+B.infantis	Formula	6'-SL	EX_6slac(e)	0	0	0	0	always zero
+B.infantis	Formula	Acetate	EX_ac(e)	-0.01	-0.01	43.6910388470414	1.00022887988622	sign varies
+B.infantis	Formula	DFL	EX_dfuclac(e)	0	0	0	0	always zero
+B.infantis	Formula	Formate	EX_for(e)	50.4603311790649	-0.0022416070496638	58.3048911340616	1.00003844629509	sign varies
+B.infantis	Formula	LDFT	EX_lacdfucttr(e)	0	0	0	0	always zero
+B.infantis	Formula	LNT	EX_lacnttr(e)	0	0	0	0	always zero
+B.infantis	Formula	LNnT	EX_lacnnttr(e)	0	0	0	0	always zero
+B.infantis	Formula	Succinate	EX_succ(e)	0	0	0	0	always zero
+B.lactis	Formula	(S)-Lactate	EX_lac_L(e)	31.8626228236814	0	60.90900219484	1	sign varies
+B.lactis	Formula	Acetate	EX_ac(e)	-0.01	-0.01	63.1649517043925	1.00015831564388	sign varies
+B.lactis	Formula	Formate	EX_for(e)	-0.000153043328405147	-0.000153043328405147	31.2298702012866	1.00000490054321	sign varies
+B.lactis	Formula	Succinate	EX_succ(e)	0.00499600623982133	0	0.00499600623993501	1	sign varies
+C.butyricum	Formula	(R)-Lactate	EX_lac_D(e)	0	0	0	0	always zero
+C.butyricum	Formula	(S)-Lactate	EX_lac_L(e)	0	0	0	0	always zero
+C.butyricum	Formula	Acetate	EX_ac(e)	61.4507990732281	-0.01	61.4507990732281	1.00016273181392	sign varies
+C.butyricum	Formula	Butyrate	EX_but(e)	0	0	33.2635380439917	1	sign varies
+C.butyricum	Formula	Formate	EX_for(e)	0.008882000000076	0.00888200000004706	63.3078205362406	0.999859701377732	sign determined, magnitude varies
+C.butyricum	Formula	Succinate	EX_succ(e)	0	0	0	0	always zero
+L.fermentum	Formula	(R)-Lactate	EX_lac_D(e)	0	0	1.04599526413267	1	sign varies
+L.fermentum	Formula	(S)-Lactate	EX_lac_L(e)	0.0777648818933585	0	1.28990613120501	1	sign varies
+L.fermentum	Formula	Acetate	EX_ac(e)	0.683694038688363	-0.01	2.25511676204526	1.00443436019292	sign varies
+L.fermentum	Formula	Formate	EX_for(e)	0.00332150000143883	-0.01	0.00332150000143883	1.33215000014388	sign varies
+L.fermentum	Formula	Succinate	EX_succ(e)	0.985477277519294	0.00677909895090875	0.985477277519294	0.993120999229963	sign determined, magnitude varies
+L.reuteri	Formula	(R)-Lactate	EX_lac_D(e)	1.1067229638461	0	2.67033040834781	1	sign varies
+L.reuteri	Formula	(S)-Lactate	EX_lac_L(e)	0	0	0	0	always zero
+L.reuteri	Formula	Acetate	EX_ac(e)	-0.01	-0.01	0.460328061444538	1.02172363763491	sign varies
+L.reuteri	Formula	Formate	EX_for(e)	0	-0.01	0	1	sign varies
+L.reuteri	Formula	Succinate	EX_succ(e)	0.00282209702186265	0	0.00282209702334058	1	sign varies
+L.rhamnosus	Formula	(R)-Lactate	EX_lac_D(e)	0	0	44.7109893077154	1	sign varies
+L.rhamnosus	Formula	(S)-Lactate	EX_lac_L(e)	0	0	0	0	always zero
+L.rhamnosus	Formula	Acetate	EX_ac(e)	-0.01	-0.01	46.6770761654249	1.00021423792623	sign varies
+L.rhamnosus	Formula	Formate	EX_for(e)	45.7287030789979	-0.01	58.6194758976205	1.00017059176744	sign varies
+L.rhamnosus	Formula	Succinate	EX_succ(e)	0.000824999999963438	0.000824999999622378	0.000824999999963438	4.13406682642379e-10	determined

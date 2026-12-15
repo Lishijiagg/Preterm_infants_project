@@ -1,0 +1,15 @@
+Medium	Fermentation product	Infants with a usable pair	Median absolute difference between initializations, mmol per L	Largest absolute difference between initializations, mmol per L	Median concentration, mmol per L	Median fold difference between initializations	Median absolute log2 fold difference	90th percentile of the absolute log2 fold difference	Largest absolute log2 fold difference	Infants with all five initializations	Friedman statistic	Friedman test, p	Friedman test, adjusted p	Infants in which the product was absent under every initialization	Infants in which the product was present under one initialization	Infants in which the product was present under two initializations	Infants in which the product was present under three initializations	Infants in which the product was present under four initializations	Infants in which the product was present under every initialization	Infants in which presence changed between initializations
+breast	(R)-Lactate	9	0.01153	5.168	0.008601	3.548	1.827	12.11	17.73	6	2.933	0.569	0.7694	0	1	1	0	2	6	4
+breast	(S)-Lactate	10	0.009255	0.1309	0.01493	1.944	0.9589	2.345	6.896	10	2.32	0.6771	0.8002	0	0	0	0	0	10	0
+breast	Acetate	10	0.8816	7.208	1.884	1.604	0.6816	3.08	4.858	10	5.44	0.2451	0.7269	0	0	0	0	0	10	0
+breast	Butyrate	3	0.03492	0.2262	0	1.837	0.8777	2.162	2.484	2				6	1	1	0	0	2	2
+breast	Formate	10	0.4596	3.647	0.2956	5.405	2.434	5.637	15.34	10	2.8	0.5918	0.7694	0	0	0	0	0	10	0
+breast	Propionate	10	0.009617	4.314	0.03461	1.503	0.5883	1.508	12.61	10	3.36	0.4995	0.7694	0	0	0	0	0	10	0
+breast	Succinate	10	0.2039	2.884	0.06403	4.535	2.181	3.259	14.36	9	5.333	0.2548	0.7269	0	0	0	0	1	9	1
+formula	(R)-Lactate	8	0.0007622	0.01492	6.111e-05	2.247	1.168	3.304	8.14	3	8	0.09158	0.7269	2	0	0	1	4	3	5
+formula	(S)-Lactate	10	0.002582	0.06356	0.005356	1.773	0.8263	2.75	7.978	9	0.6222	0.9606	0.9606	0	0	0	1	0	9	1
+formula	Acetate	10	0.2682	2.749	2.16	1.258	0.3306	0.7844	1.891	10	6	0.1991	0.7269	0	0	0	0	0	10	0
+formula	Butyrate	3	0.01809	0.2719	0	1.789	0.8389	1.779	3.377	3	1.067	0.8995	0.9606	6	1	0	0	0	3	1
+formula	Formate	10	0.2106	2.15	0.2852	3.917	1.97	3.674	12.85	10	5.04	0.2832	0.7269	0	0	0	0	0	10	0
+formula	Propionate	10	0.01483	0.5693	0.007075	2.718	1.443	2.514	5.849	10	4.56	0.3355	0.7269	0	0	0	0	0	10	0
+formula	Succinate	10	0.05601	0.631	0.06418	3.876	1.955	9.121	17.75	9	3.911	0.4182	0.7694	0	0	0	0	1	9	1

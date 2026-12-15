@@ -1,0 +1,9 @@
+HMO	Exchange reaction	Modelled strains carrying it, of 191
+2'-FL	EX_2fuclac(e)	34
+3'-FL	EX_3fuclac(e)	34
+DFL	EX_dfuclac(e)	22
+LDFT	EX_lacdfucttr(e)	24
+LNT	EX_lacnttr(e)	10
+LNnT	EX_lacnnttr(e)	7
+6'-SL	EX_6slac(e)	27
+3'-SL	EX_3slac(e)	3

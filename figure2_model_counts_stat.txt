@@ -1,0 +1,4 @@
+.y.	group1	group2	n1	n2	statistic	p	p.adj	p.adj.signif	y.position	xmin	xmax
+n_models	S-Preterm	N-Preterm	20	20	178	0.559002277831506	0.559002277831506	ns	65.5	1	2
+n_models	S-Preterm	Term	20	11	19	0.000181422000874447	0.00027213300131167	***	70	1	3
+n_models	N-Preterm	Term	20	11	0	5.92472412109781e-06	1.77741723632934e-05	****	74.5	2	3

@@ -1,0 +1,17 @@
+Redraw scope	Quantity	Value under the assignment used	Median over the redraws	2.5th percentile over the redraws	97.5th percentile over the redraws	Redraws
+Genus-level assignments only	Median HMO exchange reactions carried, Neither	2	2	0	2	100
+Genus-level assignments only	Median HMO exchange reactions carried, Bacteroidota only	5	5	5	5	100
+Genus-level assignments only	Median HMO exchange reactions carried, Bifidobacterium only	4.5	5	3	7	100
+Genus-level assignments only	Median HMO exchange reactions carried, Both	8	8	8	8	100
+Genus-level assignments only	Draws in which the gradient across the four categories holds, proportion		0.57			100
+Genus-level assignments only	Term communities with a butyrate-capable member	11	11	11	11	100
+Genus-level assignments only	Preterm communities with a butyrate-capable member	39	39	39	39	100
+Genus-level assignments only	Fisher exact test of capability against group, p	1	1	1	1	100
+All assignments within the genus	Median HMO exchange reactions carried, Neither	2	0	0	2	100
+All assignments within the genus	Median HMO exchange reactions carried, Bacteroidota only	5	5	5	5	100
+All assignments within the genus	Median HMO exchange reactions carried, Bifidobacterium only	4.5	7	0.5	7	100
+All assignments within the genus	Median HMO exchange reactions carried, Both	8	8	7	8	100
+All assignments within the genus	Draws in which the gradient across the four categories holds, proportion		0.57			100
+All assignments within the genus	Term communities with a butyrate-capable member	11	11	9	11	100
+All assignments within the genus	Preterm communities with a butyrate-capable member	39	39	29	39	100
+All assignments within the genus	Fisher exact test of capability against group, p	1	1	0.09324	1	100

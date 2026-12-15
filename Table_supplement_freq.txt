@@ -1,0 +1,1413 @@
+Diet	Reac_ID	Met_name	n_subjects	pct_subjects	n_events
+Breast	EX_asn_L(e)	L-asparagine	40	100	149
+Breast	EX_glyasn(e)	Glycyl-L-asparagine	39	97.5	111
+Breast	EX_mn2(e)	Mn2+	38	95	114
+Breast	EX_hxan(e)	Hypoxanthine	35	87.5	58
+Breast	EX_ins(e)	Inosine	34	85	46
+Breast	EX_alaasp(e)	L-alanyl-L-aspartate	31	77.5	74
+Breast	EX_asp_L(e)	L-aspartate(1-)	31	77.5	66
+Breast	EX_cgly(e)	L-cysteinylglycine	31	77.5	67
+Breast	EX_glyasp(e)	Glycyl-L-aspartate	31	77.5	72
+Breast	EX_glycys(e)	Gly-Cys	31	77.5	69
+Breast	EX_glyleu(e)	Glycylleucine	31	77.5	72
+Breast	EX_alagly(e)	L-alanylglycine	30	75	42
+Breast	EX_alathr(e)	L-alanyl-L-threonine	30	75	69
+Breast	EX_glc_D(e)	D-glucose	30	75	49
+Breast	EX_man(e)	D-Mannose	30	75	52
+Breast	EX_ser_L(e)	L-serine	30	75	61
+Breast	EX_thr_L(e)	L-threonine	30	75	58
+Breast	EX_gly(e)	Glycine	29	72.5	39
+Breast	EX_glytyr(e)	Glycyl-L-tyrosine	29	72.5	59
+Breast	EX_malt(e)	Maltose	29	72.5	49
+Breast	EX_sucr(e)	Sucrose	29	72.5	38
+Breast	EX_tre(e)	Trehalose	29	72.5	38
+Breast	EX_acgam(e)	N-acetyl-D-glucosamine	28	70	46
+Breast	EX_alahis(e)	L-alanyl-L-histidine	28	70	41
+Breast	EX_arbt(e)	Arbutin	28	70	42
+Breast	EX_gam(e)	D-Glucosamine	28	70	51
+Breast	EX_no3(e)	Nitrate	28	70	55
+Breast	EX_sbt_D(e)	D-glucitol	28	70	33
+Breast	EX_26dap_M(e)	meso-2,6-Diaminoheptanedioate	27	67.5	34
+Breast	EX_ala_L(e)	L-alanine	27	67.5	33
+Breast	EX_alagln(e)	L-alanyl-L-glutamine	27	67.5	36
+Breast	EX_alaglu(e)	L-alanyl-L-glutamate	27	67.5	36
+Breast	EX_cellb(e)	cellobiose	27	67.5	34
+Breast	EX_cytd(e)	Cytidine	27	67.5	39
+Breast	EX_fum(e)	Fumarate	27	67.5	63
+Breast	EX_glcur(e)	D-glucuronate	27	67.5	30
+Breast	EX_glymet(e)	Glycyl-L-methionine	27	67.5	48
+Breast	EX_metala(e)	L-methionyl-L-alanine	27	67.5	66
+Breast	EX_nmn(e)	NMN	27	67.5	29
+Breast	EX_xyl_D(e)	aldehydo-D-xylose	27	67.5	33
+Breast	EX_adn(e)	Adenosine	26	65	33
+Breast	EX_ala_D(e)	D-alanine	26	65	30
+Breast	EX_alaleu(e)	L-alanyl-L-leucine	26	65	55
+Breast	EX_din(e)	Deoxyinosine	26	65	29
+Breast	EX_duri(e)	Deoxyuridine	26	65	31
+Breast	EX_gal(e)	D-Galactose	26	65	33
+Breast	EX_galur(e)	D-Galacturonate	26	65	28
+Breast	EX_his_L(e)	L-histidine	26	65	29
+Breast	EX_metsox_S_L(e)	L-Methionine Sulfoxide	26	65	35
+Breast	EX_mnl(e)	D-Mannitol	26	65	28
+Breast	EX_no2(e)	Nitrite	26	65	48
+Breast	EX_ser_D(e)	D-serine	26	65	30
+Breast	EX_trp_L(e)	L-tryptophan	26	65	30
+Breast	EX_tyr_L(e)	L-tyrosine	26	65	52
+Breast	EX_dgsn(e)	Deoxyguanosine	25	62.5	28
+Breast	EX_drib(e)	2-deoxy-D-ribose	25	62.5	27
+Breast	EX_ura(e)	uracil	25	62.5	26
+Breast	EX_arg_L(e)	L-argininium(1+)	24	60	26
+Breast	EX_rib_D(e)	D-ribose	24	60	49
+Breast	EX_tmao(e)	Trimethylamine N-oxide	24	60	24
+Breast	EX_xan(e)	Xanthine	24	60	27
+Breast	EX_34dhphe(e)	L-dopa	23	57.5	26
+Breast	EX_5htrp(e)	5-hydroxy-L-tryptophan	23	57.5	26
+Breast	EX_chol(e)	Choline	23	57.5	23
+Breast	EX_csn(e)	cytosine	23	57.5	24
+Breast	EX_cynt(e)	Cyanate	23	57.5	23
+Breast	EX_etha(e)	etha[c]	23	57.5	28
+Breast	EX_lys_L(e)	L-lysinium(1+)	23	57.5	23
+Breast	EX_lyx_L(e)	L-Lyxose	23	57.5	24
+Breast	EX_na1(e)	Sodium	23	57.5	23
+Breast	EX_tet(e)	Tetrathionate	23	57.5	23
+Breast	EX_bhb(e)	(R)-3-hydroxybutyrate	22	55	43
+Breast	EX_cys_L(e)	L-cysteine	22	55	44
+Breast	EX_fru(e)	D-Fructose	22	55	45
+Breast	EX_glcn(e)	D-gluconate	21	52.5	21
+Breast	EX_n2o(e)	Nitrous oxide	21	52.5	21
+Breast	EX_so4(e)	sulfate	21	52.5	25
+Breast	EX_acald(e)	acetaldehyde	20	50	24
+Breast	EX_gua(e)	Guanine	20	50	23
+Breast	EX_no(e)	Nitric oxide	20	50	20
+Breast	EX_orn(e)	Ornithine	20	50	29
+Breast	EX_cit(e)	Citrate	18	45	22
+Breast	EX_glyc3p(e)	Glycerol 3-phosphate	18	45	40
+Breast	EX_fol(e)	Folate	17	42.5	37
+Breast	EX_glyc(e)	Glycerol	16	40	27
+Breast	EX_so3(e)	Sulfite	14	35	14
+Breast	EX_ade(e)	Adenine	11	27.5	11
+Breast	EX_glygln(e)	Glycyl-L-glutamine	11	27.5	17
+Breast	EX_glyglu(e)	Glycyl-L-glutamate	11	27.5	17
+Breast	EX_glyphe(e)	Glycylphenylalanine	11	27.5	17
+Breast	EX_malttr(e)	maltotriose	11	27.5	13
+Breast	EX_fuc_L(e)	L-fucose	10	25	10
+Breast	EX_glypro(e)	Glycylproline	9	22.5	13
+Breast	EX_actn_R(e)	(R)-Acetoin	7	17.5	8
+Breast	EX_amp(e)	AMP	7	17.5	9
+Breast	EX_mal_L(e)	(S)-malate(2-)	7	17.5	13
+Breast	EX_malthx(e)	Maltohexaose	7	17.5	10
+Breast	EX_man6p(e)	D-Mannose 6-phosphate	7	17.5	9
+Breast	EX_alaala(e)	D-Alanyl-D-alanine	6	15	7
+Breast	EX_arab_L(e)	L-arabinose	6	15	12
+Breast	EX_tsul(e)	thiosulfate(2-)	6	15	6
+Breast	EX_2obut(e)	2-Oxobutanoate	5	12.5	5
+Breast	EX_dextrin(e)	Dextrin	4	10	7
+Breast	EX_g6p(e)	D-Glucose 6-phosphate	4	10	4
+Breast	EX_glcr(e)	D-glucarate(2-)	4	10	6
+Breast	EX_mantr(e)	mannotriose (beta-1,4)	4	10	7
+Breast	EX_q8(e)	Ubiquinone-8	4	10	4
+Breast	EX_raffin(e)	Raffinose	4	10	4
+Breast	EX_rmn(e)	L-Rhamnose	4	10	6
+Breast	EX_stys(e)	Stachyose	4	10	5
+Breast	EX_arab_D(e)	arab_D(e)	3	7.5	3
+Breast	EX_btd_RR(e)	R_R__2_3_Butanediol	3	7.5	3
+Breast	EX_but(e)	butyrate	3	7.5	3
+Breast	EX_ethso3(e)	ethanesulfonate	3	7.5	3
+Breast	EX_galct_D(e)	D-Galactarate	3	7.5	5
+Breast	EX_galctn_D(e)	D-Galactonate	3	7.5	4
+Breast	EX_glu_L(e)	L-glutamate(1-)	3	7.5	3
+Breast	EX_h2s(e)	Hydrogen sulfide	3	7.5	9
+Breast	EX_isetac(e)	Isethionic acid	3	7.5	3
+Breast	EX_mal_D(e)	D-Malate	3	7.5	4
+Breast	EX_metsox_R_L(e)	L-methionine-R-sulfoxide	3	7.5	4
+Breast	EX_mso3(e)	methanesulfonate	3	7.5	3
+Breast	EX_nac(e)	Nicotinate	3	7.5	4
+Breast	EX_salcn(e)	Salicin	3	7.5	4
+Breast	EX_strch1(e)	starch, structure 1 (1,6-{7[1,4-Glc], 4[1,4-Glc]})	3	7.5	4
+Breast	EX_strch2(e)	starch, structure 2 (1,6-{2[1,4-Glc], [1,4-Glc]})	3	7.5	4
+Breast	EX_sulfac(e)	sulfoacetate	3	7.5	3
+Breast	EX_12ppd_S(e)	(S)-propane-1,2-diol	2	5	2
+Breast	EX_1hibupglu_S(e)	1-hydroxy S-ibuprofen-glucuronide	2	5	2
+Breast	EX_1hmdgluc(e)	1-OH-midazolam-glucuronide	2	5	2
+Breast	EX_2ddglcn(e)	2-Dehydro-3-deoxy-D-gluconate	2	5	4
+Breast	EX_2hatvacidgluc(e)	2-hydroxy-atorvastatin-acyl-glucuronide	2	5	2
+Breast	EX_2hatvlacgluc(e)	2-hydroxy-atorvastatin-lactone-glucuronide	2	5	2
+Breast	EX_2hibupglu_S(e)	2-hydroxy S-ibuprofen-glucuronide	2	5	2
+Breast	EX_2oh_cbz_glc(e)	2-Hydroxy Carbamazepine Glucuronide	2	5	2
+Breast	EX_2oh_mtz_glc(e)	2-Hydroxymetronidazole Glucuronide	2	5	2
+Breast	EX_3hibupglu_S(e)	3-hydroxy S-ibuprofen-glucuronide	2	5	2
+Breast	EX_3oh_cbz_glc(e)	3-Hydroxy Carbamazepine Glucuronide	2	5	2
+Breast	EX_3oh_dlor_glc(e)	3-Hydroxydesloratadine Glucuronide	2	5	2
+Breast	EX_3oh_mdea_glc(e)	3-Hydroxy N-Desethylamiodarone Glucuronide (3-Hydroxy_MDEA_Glc) (M15)	2	5	2
+Breast	EX_3oh_mxn_glc(e)	3-Hydroxymorphinan O-Glucuronide	2	5	2
+Breast	EX_4dh_tpno_1glc(e)	4-Dehydroxytempol 1-O-Glucuronide	2	5	2
+Breast	EX_4hmdgluc(e)	4-OH-midazolam-glucuronide	2	5	2
+Breast	EX_4oh_dcf_glc(e)	4-Hydroxydiclofenac Glucuronide	2	5	2
+Breast	EX_4oh_kp_glc(e)	4-Hydroxybenzyl Ketoprofen Glucuronide	2	5	2
+Breast	EX_4oh_levole_glc(e)	4-Hydroxy Levamisole Glucuronide	2	5	2
+Breast	EX_4oh_meth_glc(e)	4-Hydroxymethamphetamine Glucuronide	2	5	2
+Breast	EX_4oh_propl_glc(e)	4-Hydroxypropranolol Glucuronide	2	5	2
+Breast	EX_4oh_trz_glc(e)	4-Hydroxy Triazolam Glucuronide	2	5	2
+Breast	EX_4oh_vcz_glc(e)	4-Hydroxyvoriconazole Glucuronide	2	5	2
+Breast	EX_5oh_sulfp_glc(e)	5-Hydroxy-Sulfapyridine-O-Glucuronide	2	5	2
+Breast	EX_5ohfvsglu(e)	5-hydroxy-fluvastatin-glucuronide	2	5	2
+Breast	EX_6bhglzglc(e)	6-beta-OH-gliclazide-glucuronide	2	5	2
+Breast	EX_6ohfvsglu(e)	6-hydroxy-fluvastatin-glucuronide	2	5	2
+Breast	EX_7bhglzglc(e)	7-beta-OH-gliclazide-glucuronide	2	5	2
+Breast	EX_7oh_efv_glc(e)	7-hydroxy-Efavirenz Glucuronide	2	5	2
+Breast	EX_814dioh_efv_glc(e)	8,14-Dihydroxyefavirenz Glucuronide	2	5	2
+Breast	EX_8oh_efv_glc(e)	8-hydroxy-Efavirenz Glucuronide	2	5	2
+Breast	EX_MGlcn100(e)	mucin-type O-glycan No 100	2	5	2
+Breast	EX_MGlcn100_rl(e)	released mucin-type O-glycan No 100	2	5	2
+Breast	EX_MGlcn101(e)	mucin-type O-glycan No 101	2	5	2
+Breast	EX_MGlcn101_rl(e)	released mucin-type O-glycan No 101	2	5	2
+Breast	EX_MGlcn102(e)	mucin-type O-glycan No 102	2	5	2
+Breast	EX_MGlcn102_rl(e)	released mucin-type O-glycan No 102	2	5	2
+Breast	EX_MGlcn104(e)	mucin-type O-glycan No 104	2	5	2
+Breast	EX_MGlcn104_rl(e)	released mucin-type O-glycan No 104	2	5	2
+Breast	EX_MGlcn105(e)	mucin-type O-glycan No 105	2	5	2
+Breast	EX_MGlcn105_rl(e)	released mucin-type O-glycan No 105	2	5	2
+Breast	EX_MGlcn106(e)	mucin-type O-glycan No 106	2	5	2
+Breast	EX_MGlcn106_rl(e)	released mucin-type O-glycan No 106	2	5	2
+Breast	EX_MGlcn107(e)	mucin-type O-glycan No 107	2	5	2
+Breast	EX_MGlcn107_rl(e)	released mucin-type O-glycan No 107	2	5	2
+Breast	EX_MGlcn108(e)	mucin-type O-glycan No 108	2	5	2
+Breast	EX_MGlcn108_rl(e)	released mucin-type O-glycan No 108	2	5	2
+Breast	EX_MGlcn109(e)	mucin-type O-glycan No 109	2	5	2
+Breast	EX_MGlcn109_rl(e)	released mucin-type O-glycan No 109	2	5	2
+Breast	EX_MGlcn110(e)	mucin-type O-glycan No 110	2	5	2
+Breast	EX_MGlcn110_rl(e)	released mucin-type O-glycan No 110	2	5	2
+Breast	EX_MGlcn111(e)	mucin-type O-glycan No 111	2	5	2
+Breast	EX_MGlcn111_rl(e)	released mucin-type O-glycan No 111	2	5	2
+Breast	EX_MGlcn112(e)	mucin-type O-glycan No 112	2	5	2
+Breast	EX_MGlcn112_rl(e)	released mucin-type O-glycan No 112	2	5	2
+Breast	EX_MGlcn113(e)	mucin-type O-glycan No 113	2	5	2
+Breast	EX_MGlcn113_rl(e)	released mucin-type O-glycan No 113	2	5	2
+Breast	EX_MGlcn114(e)	mucin-type O-glycan No 114	2	5	2
+Breast	EX_MGlcn114_rl(e)	released mucin-type O-glycan No 114	2	5	2
+Breast	EX_MGlcn115(e)	mucin-type O-glycan No 115	2	5	2
+Breast	EX_MGlcn115_rl(e)	released mucin-type O-glycan No 115	2	5	2
+Breast	EX_MGlcn117(e)	mucin-type O-glycan No 117	2	5	2
+Breast	EX_MGlcn117_rl(e)	released mucin-type O-glycan No 117	2	5	2
+Breast	EX_MGlcn118(e)	mucin-type O-glycan No 118	2	5	2
+Breast	EX_MGlcn118_rl(e)	released mucin-type O-glycan No 118	2	5	2
+Breast	EX_MGlcn119(e)	mucin-type O-glycan No 119	2	5	2
+Breast	EX_MGlcn119_rl(e)	released mucin-type O-glycan No 119	2	5	2
+Breast	EX_MGlcn12(e)	mucin-type O-glycan No 12	2	5	2
+Breast	EX_MGlcn120(e)	mucin-type O-glycan No 120	2	5	2
+Breast	EX_MGlcn120_rl(e)	released mucin-type O-glycan No 120	2	5	2
+Breast	EX_MGlcn126(e)	mucin-type O-glycan No 126	2	5	2
+Breast	EX_MGlcn126_rl(e)	released mucin-type O-glycan No 126	2	5	2
+Breast	EX_MGlcn128(e)	mucin-type O-glycan No 128	2	5	2
+Breast	EX_MGlcn128_rl(e)	released mucin-type O-glycan No 128	2	5	2
+Breast	EX_MGlcn129(e)	mucin-type O-glycan No 129	2	5	2
+Breast	EX_MGlcn129_rl(e)	released mucin-type O-glycan No 129	2	5	2
+Breast	EX_MGlcn12_rl(e)	released mucin-type O-glycan No 12	2	5	2
+Breast	EX_MGlcn13(e)	mucin-type O-glycan No 13	2	5	2
+Breast	EX_MGlcn130(e)	mucin-type O-glycan No 130	2	5	2
+Breast	EX_MGlcn130_rl(e)	released mucin-type O-glycan No 130	2	5	2
+Breast	EX_MGlcn131(e)	mucin-type O-glycan No 131	2	5	2
+Breast	EX_MGlcn131_rl(e)	released mucin-type O-glycan No 131	2	5	2
+Breast	EX_MGlcn137(e)	mucin-type O-glycan No 137	2	5	2
+Breast	EX_MGlcn137_rl(e)	released mucin-type O-glycan No 137	2	5	2
+Breast	EX_MGlcn138(e)	mucin-type O-glycan No 138	2	5	2
+Breast	EX_MGlcn138_rl(e)	released mucin-type O-glycan No 138	2	5	2
+Breast	EX_MGlcn139(e)	mucin-type O-glycan No 139	2	5	2
+Breast	EX_MGlcn139_rl(e)	released mucin-type O-glycan No 139	2	5	2
+Breast	EX_MGlcn13_rl(e)	released mucin-type O-glycan No 13	2	5	2
+Breast	EX_MGlcn14(e)	mucin-type O-glycan No 14	2	5	2
+Breast	EX_MGlcn140(e)	mucin-type O-glycan No 140	2	5	2
+Breast	EX_MGlcn140_rl(e)	released mucin-type O-glycan No 140	2	5	2
+Breast	EX_MGlcn141(e)	mucin-type O-glycan No 141	2	5	2
+Breast	EX_MGlcn141_rl(e)	released mucin-type O-glycan No 141	2	5	2
+Breast	EX_MGlcn142(e)	mucin-type O-glycan No 142	2	5	2
+Breast	EX_MGlcn142_rl(e)	released mucin-type O-glycan No 142	2	5	2
+Breast	EX_MGlcn143(e)	mucin-type O-glycan No 143	2	5	2
+Breast	EX_MGlcn143_rl(e)	released mucin-type O-glycan No 143	2	5	2
+Breast	EX_MGlcn144(e)	mucin-type O-glycan No 144	2	5	2
+Breast	EX_MGlcn144_rl(e)	released mucin-type O-glycan No 144	2	5	2
+Breast	EX_MGlcn145(e)	mucin-type O-glycan No 145	2	5	2
+Breast	EX_MGlcn145_rl(e)	released mucin-type O-glycan No 145	2	5	2
+Breast	EX_MGlcn146(e)	mucin-type O-glycan No 146	2	5	2
+Breast	EX_MGlcn146_rl(e)	released mucin-type O-glycan No 146	2	5	2
+Breast	EX_MGlcn148(e)	mucin-type O-glycan No 148	2	5	2
+Breast	EX_MGlcn148_rl(e)	released mucin-type O-glycan No 148	2	5	2
+Breast	EX_MGlcn149(e)	mucin-type O-glycan No 149	2	5	2
+Breast	EX_MGlcn149_rl(e)	released mucin-type O-glycan No 149	2	5	2
+Breast	EX_MGlcn14_rl(e)	released mucin-type O-glycan No 14	2	5	2
+Breast	EX_MGlcn151(e)	mucin-type O-glycan No 151	2	5	2
+Breast	EX_MGlcn151_rl(e)	released mucin-type O-glycan No 151	2	5	2
+Breast	EX_MGlcn154(e)	mucin-type O-glycan No 154	2	5	2
+Breast	EX_MGlcn154_rl(e)	released mucin-type O-glycan No 154	2	5	2
+Breast	EX_MGlcn157(e)	mucin-type O-glycan No 157	2	5	2
+Breast	EX_MGlcn157_rl(e)	released mucin-type O-glycan No 157	2	5	2
+Breast	EX_MGlcn158(e)	mucin-type O-glycan No 158	2	5	2
+Breast	EX_MGlcn158_rl(e)	released mucin-type O-glycan No 158	2	5	2
+Breast	EX_MGlcn159(e)	mucin-type O-glycan No 159	2	5	2
+Breast	EX_MGlcn159_rl(e)	released mucin-type O-glycan No 159	2	5	2
+Breast	EX_MGlcn160(e)	mucin-type O-glycan No 160	2	5	2
+Breast	EX_MGlcn160_rl(e)	released mucin-type O-glycan No 160	2	5	2
+Breast	EX_MGlcn161(e)	mucin-type O-glycan No 161	2	5	2
+Breast	EX_MGlcn161_rl(e)	released mucin-type O-glycan No 161	2	5	2
+Breast	EX_MGlcn162(e)	mucin-type O-glycan No 162	2	5	2
+Breast	EX_MGlcn162_rl(e)	released mucin-type O-glycan No 162	2	5	2
+Breast	EX_MGlcn163(e)	mucin-type O-glycan No 163	2	5	2
+Breast	EX_MGlcn163_rl(e)	released mucin-type O-glycan No 163	2	5	2
+Breast	EX_MGlcn164(e)	mucin-type O-glycan No 164	2	5	2
+Breast	EX_MGlcn164_rl(e)	released mucin-type O-glycan No 164	2	5	2
+Breast	EX_MGlcn166(e)	mucin-type O-glycan No 166	2	5	2
+Breast	EX_MGlcn166_rl(e)	released mucin-type O-glycan No 166	2	5	2
+Breast	EX_MGlcn172(e)	mucin-type O-glycan No 172	2	5	2
+Breast	EX_MGlcn172_rl(e)	released mucin-type O-glycan No 172	2	5	2
+Breast	EX_MGlcn173(e)	mucin-type O-glycan No 173	2	5	2
+Breast	EX_MGlcn173_rl(e)	released mucin-type O-glycan No 173	2	5	2
+Breast	EX_MGlcn174(e)	mucin-type O-glycan No 174	2	5	2
+Breast	EX_MGlcn174_rl(e)	released mucin-type O-glycan No 174	2	5	2
+Breast	EX_MGlcn175(e)	mucin-type O-glycan No 175	2	5	2
+Breast	EX_MGlcn175_rl(e)	released mucin-type O-glycan No 175	2	5	2
+Breast	EX_MGlcn176(e)	mucin-type O-glycan No 176	2	5	2
+Breast	EX_MGlcn176_rl(e)	released mucin-type O-glycan No 176	2	5	2
+Breast	EX_MGlcn177(e)	mucin-type O-glycan No 177	2	5	2
+Breast	EX_MGlcn177_rl(e)	released mucin-type O-glycan No 177	2	5	2
+Breast	EX_MGlcn179(e)	mucin-type O-glycan No 179	2	5	2
+Breast	EX_MGlcn179_rl(e)	released mucin-type O-glycan No 179	2	5	2
+Breast	EX_MGlcn18(e)	mucin-type O-glycan No 18	2	5	2
+Breast	EX_MGlcn180(e)	mucin-type O-glycan No 180	2	5	2
+Breast	EX_MGlcn180_rl(e)	released mucin-type O-glycan No 180	2	5	2
+Breast	EX_MGlcn182(e)	mucin-type O-glycan No 182	2	5	2
+Breast	EX_MGlcn182_rl(e)	released mucin-type O-glycan No 182	2	5	2
+Breast	EX_MGlcn183(e)	mucin-type O-glycan No 183	2	5	2
+Breast	EX_MGlcn183_rl(e)	released mucin-type O-glycan No 183	2	5	2
+Breast	EX_MGlcn185(e)	mucin-type O-glycan No 185	2	5	2
+Breast	EX_MGlcn185_rl(e)	released mucin-type O-glycan No 185	2	5	2
+Breast	EX_MGlcn18_rl(e)	released mucin-type O-glycan No 18	2	5	2
+Breast	EX_MGlcn195(e)	mucin-type O-glycan No 195	2	5	2
+Breast	EX_MGlcn195_rl(e)	released mucin-type O-glycan No 195	2	5	2
+Breast	EX_MGlcn196(e)	mucin-type O-glycan No 196	2	5	2
+Breast	EX_MGlcn196_rl(e)	released mucin-type O-glycan No 196	2	5	2
+Breast	EX_MGlcn21(e)	mucin-type O-glycan No 21	2	5	2
+Breast	EX_MGlcn21_rl(e)	released mucin-type O-glycan No 21	2	5	2
+Breast	EX_MGlcn22(e)	mucin-type O-glycan No 22	2	5	2
+Breast	EX_MGlcn22_rl(e)	released mucin-type O-glycan No 22	2	5	2
+Breast	EX_MGlcn23(e)	mucin-type O-glycan No 23	2	5	2
+Breast	EX_MGlcn23_rl(e)	released mucin-type O-glycan No 23	2	5	2
+Breast	EX_MGlcn25(e)	mucin-type O-glycan No 25	2	5	2
+Breast	EX_MGlcn25_rl(e)	released mucin-type O-glycan No 25	2	5	2
+Breast	EX_MGlcn26(e)	mucin-type O-glycan No 26	2	5	2
+Breast	EX_MGlcn26_rl(e)	released mucin-type O-glycan No 26	2	5	2
+Breast	EX_MGlcn27(e)	mucin-type O-glycan No 27	2	5	2
+Breast	EX_MGlcn27_rl(e)	released mucin-type O-glycan No 27	2	5	2
+Breast	EX_MGlcn28(e)	mucin-type O-glycan No 28	2	5	2
+Breast	EX_MGlcn28_rl(e)	released mucin-type O-glycan No 28	2	5	2
+Breast	EX_MGlcn29(e)	mucin-type O-glycan No 29	2	5	2
+Breast	EX_MGlcn29_rl(e)	released mucin-type O-glycan No 29	2	5	2
+Breast	EX_MGlcn3(e)	mucin-type O-glycan No 3	2	5	2
+Breast	EX_MGlcn30(e)	mucin-type O-glycan No 30	2	5	2
+Breast	EX_MGlcn30_rl(e)	released mucin-type O-glycan No 30	2	5	2
+Breast	EX_MGlcn31(e)	mucin-type O-glycan No 31	2	5	2
+Breast	EX_MGlcn31_rl(e)	released mucin-type O-glycan No 31	2	5	2
+Breast	EX_MGlcn32(e)	mucin-type O-glycan No 32	2	5	2
+Breast	EX_MGlcn32_rl(e)	released mucin-type O-glycan No 32	2	5	2
+Breast	EX_MGlcn33(e)	mucin-type O-glycan No 33	2	5	2
+Breast	EX_MGlcn33_rl(e)	released mucin-type O-glycan No 33	2	5	2
+Breast	EX_MGlcn34(e)	mucin-type O-glycan No 34	2	5	2
+Breast	EX_MGlcn34_rl(e)	released mucin-type O-glycan No 34	2	5	2
+Breast	EX_MGlcn35(e)	mucin-type O-glycan No 35	2	5	2
+Breast	EX_MGlcn35_rl(e)	released mucin-type O-glycan No 35	2	5	2
+Breast	EX_MGlcn36(e)	mucin-type O-glycan No 36	2	5	2
+Breast	EX_MGlcn36_rl(e)	released mucin-type O-glycan No 36	2	5	2
+Breast	EX_MGlcn37(e)	mucin-type O-glycan No 37	2	5	2
+Breast	EX_MGlcn37_rl(e)	released mucin-type O-glycan No 37	2	5	2
+Breast	EX_MGlcn38(e)	mucin-type O-glycan No 38	2	5	2
+Breast	EX_MGlcn38_rl(e)	released mucin-type O-glycan No 38	2	5	2
+Breast	EX_MGlcn39(e)	mucin-type O-glycan No 39	2	5	2
+Breast	EX_MGlcn39_rl(e)	released mucin-type O-glycan No 39	2	5	2
+Breast	EX_MGlcn3_rl(e)	released mucin-type O-glycan No 3	2	5	2
+Breast	EX_MGlcn4(e)	mucin-type O-glycan No 4	2	5	2
+Breast	EX_MGlcn40(e)	mucin-type O-glycan No 40	2	5	2
+Breast	EX_MGlcn40_rl(e)	released mucin-type O-glycan No 40	2	5	2
+Breast	EX_MGlcn41(e)	mucin-type O-glycan No 41	2	5	2
+Breast	EX_MGlcn41_rl(e)	released mucin-type O-glycan No 41	2	5	2
+Breast	EX_MGlcn42(e)	mucin-type O-glycan No 42	2	5	2
+Breast	EX_MGlcn42_rl(e)	released mucin-type O-glycan No 42	2	5	2
+Breast	EX_MGlcn45(e)	mucin-type O-glycan No 45	2	5	2
+Breast	EX_MGlcn45_rl(e)	released mucin-type O-glycan No 45	2	5	2
+Breast	EX_MGlcn46(e)	mucin-type O-glycan No 46	2	5	2
+Breast	EX_MGlcn46_rl(e)	released mucin-type O-glycan No 46	2	5	2
+Breast	EX_MGlcn47(e)	mucin-type O-glycan No 47	2	5	2
+Breast	EX_MGlcn47_rl(e)	released mucin-type O-glycan No 47	2	5	2
+Breast	EX_MGlcn48(e)	mucin-type O-glycan No 48	2	5	2
+Breast	EX_MGlcn48_rl(e)	released mucin-type O-glycan No 48	2	5	2
+Breast	EX_MGlcn4_rl(e)	released mucin-type O-glycan No 4	2	5	2
+Breast	EX_MGlcn5(e)	mucin-type O-glycan No 5	2	5	2
+Breast	EX_MGlcn50(e)	mucin-type O-glycan No 50	2	5	2
+Breast	EX_MGlcn50_rl(e)	released mucin-type O-glycan No 50	2	5	2
+Breast	EX_MGlcn53(e)	mucin-type O-glycan No 53	2	5	2
+Breast	EX_MGlcn53_rl(e)	released mucin-type O-glycan No 53	2	5	2
+Breast	EX_MGlcn55(e)	mucin-type O-glycan No 55	2	5	2
+Breast	EX_MGlcn55_rl(e)	released mucin-type O-glycan No 55	2	5	2
+Breast	EX_MGlcn56(e)	mucin-type O-glycan No 56	2	5	2
+Breast	EX_MGlcn56_rl(e)	released mucin-type O-glycan No 56	2	5	2
+Breast	EX_MGlcn57(e)	mucin-type O-glycan No 57	2	5	2
+Breast	EX_MGlcn57_rl(e)	released mucin-type O-glycan No 57	2	5	2
+Breast	EX_MGlcn58(e)	mucin-type O-glycan No 58	2	5	2
+Breast	EX_MGlcn58_rl(e)	released mucin-type O-glycan No 58	2	5	2
+Breast	EX_MGlcn5_rl(e)	released mucin-type O-glycan No 5	2	5	2
+Breast	EX_MGlcn6(e)	mucin-type O-glycan No 6	2	5	2
+Breast	EX_MGlcn60(e)	mucin-type O-glycan No 60	2	5	2
+Breast	EX_MGlcn60_rl(e)	released mucin-type O-glycan No 60	2	5	2
+Breast	EX_MGlcn61(e)	mucin-type O-glycan No 61	2	5	2
+Breast	EX_MGlcn61_rl(e)	released mucin-type O-glycan No 61	2	5	2
+Breast	EX_MGlcn62(e)	mucin-type O-glycan No 62	2	5	2
+Breast	EX_MGlcn62_rl(e)	released mucin-type O-glycan No 62	2	5	2
+Breast	EX_MGlcn63(e)	mucin-type O-glycan No 63	2	5	2
+Breast	EX_MGlcn63_rl(e)	released mucin-type O-glycan No 63	2	5	2
+Breast	EX_MGlcn64(e)	mucin-type O-glycan No 64	2	5	2
+Breast	EX_MGlcn64_rl(e)	released mucin-type O-glycan No 64	2	5	2
+Breast	EX_MGlcn65(e)	mucin-type O-glycan No 65	2	5	2
+Breast	EX_MGlcn65_rl(e)	released mucin-type O-glycan No 65	2	5	2
+Breast	EX_MGlcn66(e)	mucin-type O-glycan No 66	2	5	2
+Breast	EX_MGlcn66_rl(e)	released mucin-type O-glycan No 66	2	5	2
+Breast	EX_MGlcn67(e)	mucin-type O-glycan No 67	2	5	2
+Breast	EX_MGlcn67_rl(e)	released mucin-type O-glycan No 67	2	5	2
+Breast	EX_MGlcn68(e)	mucin-type O-glycan No 68	2	5	2
+Breast	EX_MGlcn68_rl(e)	released mucin-type O-glycan No 68	2	5	2
+Breast	EX_MGlcn69(e)	mucin-type O-glycan No 69	2	5	2
+Breast	EX_MGlcn69_rl(e)	released mucin-type O-glycan No 69	2	5	2
+Breast	EX_MGlcn6_rl(e)	released mucin-type O-glycan No 6	2	5	2
+Breast	EX_MGlcn70(e)	mucin-type O-glycan No 70	2	5	2
+Breast	EX_MGlcn70_rl(e)	released mucin-type O-glycan No 70	2	5	2
+Breast	EX_MGlcn71(e)	mucin-type O-glycan No 71	2	5	2
+Breast	EX_MGlcn71_rl(e)	released mucin-type O-glycan No 71	2	5	2
+Breast	EX_MGlcn74(e)	mucin-type O-glycan No 74	2	5	2
+Breast	EX_MGlcn74_rl(e)	released mucin-type O-glycan No 74	2	5	2
+Breast	EX_MGlcn75(e)	mucin-type O-glycan No 75	2	5	2
+Breast	EX_MGlcn75_rl(e)	released mucin-type O-glycan No 75	2	5	2
+Breast	EX_MGlcn76(e)	mucin-type O-glycan No 76	2	5	2
+Breast	EX_MGlcn76_rl(e)	released mucin-type O-glycan No 76	2	5	2
+Breast	EX_MGlcn77(e)	mucin-type O-glycan No 77	2	5	2
+Breast	EX_MGlcn77_rl(e)	released mucin-type O-glycan No 77	2	5	2
+Breast	EX_MGlcn78(e)	mucin-type O-glycan No 78	2	5	2
+Breast	EX_MGlcn78_rl(e)	released mucin-type O-glycan No 78	2	5	2
+Breast	EX_MGlcn79(e)	mucin-type O-glycan No 79	2	5	2
+Breast	EX_MGlcn79_rl(e)	released mucin-type O-glycan No 79	2	5	2
+Breast	EX_MGlcn80(e)	mucin-type O-glycan No 80	2	5	2
+Breast	EX_MGlcn80_rl(e)	released mucin-type O-glycan No 80	2	5	2
+Breast	EX_MGlcn81(e)	mucin-type O-glycan No 81	2	5	2
+Breast	EX_MGlcn81_rl(e)	released mucin-type O-glycan No 81	2	5	2
+Breast	EX_MGlcn82(e)	mucin-type O-glycan No 82	2	5	2
+Breast	EX_MGlcn82_rl(e)	released mucin-type O-glycan No 82	2	5	2
+Breast	EX_MGlcn83(e)	mucin-type O-glycan No 83	2	5	2
+Breast	EX_MGlcn83_rl(e)	released mucin-type O-glycan No 83	2	5	2
+Breast	EX_MGlcn84(e)	mucin-type O-glycan No 84	2	5	2
+Breast	EX_MGlcn84_rl(e)	released mucin-type O-glycan No 84	2	5	2
+Breast	EX_MGlcn85(e)	mucin-type O-glycan No 85	2	5	2
+Breast	EX_MGlcn85_rl(e)	released mucin-type O-glycan No 85	2	5	2
+Breast	EX_MGlcn86(e)	mucin-type O-glycan No 86	2	5	2
+Breast	EX_MGlcn86_rl(e)	released mucin-type O-glycan No 86	2	5	2
+Breast	EX_MGlcn87(e)	mucin-type O-glycan No 87	2	5	2
+Breast	EX_MGlcn87_rl(e)	released mucin-type O-glycan No 87	2	5	2
+Breast	EX_MGlcn89(e)	mucin-type O-glycan No 89	2	5	2
+Breast	EX_MGlcn89_rl(e)	released mucin-type O-glycan No 89	2	5	2
+Breast	EX_MGlcn90(e)	mucin-type O-glycan No 90	2	5	2
+Breast	EX_MGlcn90_rl(e)	released mucin-type O-glycan No 90	2	5	2
+Breast	EX_MGlcn91(e)	mucin-type O-glycan No 91	2	5	2
+Breast	EX_MGlcn91_rl(e)	released mucin-type O-glycan No 91	2	5	2
+Breast	EX_MGlcn92(e)	mucin-type O-glycan No 92	2	5	2
+Breast	EX_MGlcn92_rl(e)	released mucin-type O-glycan No 92	2	5	2
+Breast	EX_MGlcn93(e)	mucin-type O-glycan No 93	2	5	2
+Breast	EX_MGlcn93_rl(e)	released mucin-type O-glycan No 93	2	5	2
+Breast	EX_MGlcn94(e)	mucin-type O-glycan No 94	2	5	2
+Breast	EX_MGlcn94_rl(e)	released mucin-type O-glycan No 94	2	5	2
+Breast	EX_MGlcn95(e)	mucin-type O-glycan No 95	2	5	2
+Breast	EX_MGlcn95_rl(e)	released mucin-type O-glycan No 95	2	5	2
+Breast	EX_MGlcn96(e)	mucin-type O-glycan No 96	2	5	2
+Breast	EX_MGlcn96_rl(e)	released mucin-type O-glycan No 96	2	5	2
+Breast	EX_MGlcn97(e)	mucin-type O-glycan No 97	2	5	2
+Breast	EX_MGlcn97_rl(e)	released mucin-type O-glycan No 97	2	5	2
+Breast	EX_MGlcn98(e)	mucin-type O-glycan No 98	2	5	2
+Breast	EX_MGlcn98_rl(e)	released mucin-type O-glycan No 98	2	5	2
+Breast	EX_MGlcn99(e)	mucin-type O-glycan No 99	2	5	2
+Breast	EX_MGlcn99_rl(e)	released mucin-type O-glycan No 99	2	5	2
+Breast	EX_N_oh_phtn_glc(e)	N-Hydroxylated Phenacetin Glucuronide	2	5	2
+Breast	EX_R_6oh_warf_glc(e)	R-6-Hydroxywarfarin Glucuronate	2	5	2
+Breast	EX_R_7oh_warf_glc(e)	R-7-Hydroxy Warfarin Glucuronate	2	5	2
+Breast	EX_R_8oh_warf_glc(e)	R-8-Hydroxywarfarin Glucuronate	2	5	2
+Breast	EX_S_4oh_warf_glc(e)	S-4-Hydroxywarfarin Glucuronate	2	5	2
+Breast	EX_S_6oh_warf_glc(e)	S-6-Hydroxywarfarin Glucuronate	2	5	2
+Breast	EX_T_antigen(e)	T antigen (core 1)	2	5	2
+Breast	EX_ac_amn_b_gly_glc(e)	Acetyl 4-Aminobenzoylglycine Glucuronide	2	5	2
+Breast	EX_acgal(e)	N-acetyl-D-galactosamine	2	5	2
+Breast	EX_acmp_glc(e)	Acetaminophen Glucuronide	2	5	2
+Breast	EX_acmpglu(e)	Acetaminophen glucuronide	2	5	2
+Breast	EX_alpz_4oh_glc(e)	4-Hydroxyalprazolam Glucuronide	2	5	2
+Breast	EX_alpz_aoh_glc(e)	Alpha-Hydroxyalprazolam Glucuronide	2	5	2
+Breast	EX_am14_glc(e)	Desmethylalfentanil Glucuronide (AM14 Glucuronide)	2	5	2
+Breast	EX_am1cglc(e)	AM1c-glucuronide (cyclosporine)	2	5	2
+Breast	EX_am5_glc(e)	N-(4-Hydroxyphenyl)Propanamide Glucuronide (AM5 Glucuronide)	2	5	2
+Breast	EX_am6_glc(e)	Desmethylnoralfentanil Glucuronide (AM6 Glucuronide)	2	5	2
+Breast	EX_amio_c_glc(e)	Carboxylamiodarone Glucuronide (M19)	2	5	2
+Breast	EX_amio_glc(e)	Amiodarone Glucuronide (M16)	2	5	2
+Breast	EX_amn_b_gly_glc(e)	4-Aminobenzoylglycine Glucuronide	2	5	2
+Breast	EX_amntd_m6_glc(e)	Amantadine M6 Glucuronide	2	5	2
+Breast	EX_arabttr(e)	Arabinotriose	2	5	3
+Breast	EX_atvacylgluc(e)	atorvastatin-acyl-glucuronide / G2	2	5	2
+Breast	EX_atvethgluc(e)	atorvastatin-ether-glucuronide -G1	2	5	2
+Breast	EX_atvlacgluc(e)	atorvastatin-lactone-ether-glucuronide / G3	2	5	2
+Breast	EX_bhpm_glc(e)	Bis-(P-Hydroxy-Phenyl)-Pyridyl-2-Methane Glucuronide	2	5	2
+Breast	EX_bilr_M10(e)	BILR M10	2	5	2
+Breast	EX_bilr_M12(e)	BILR M12	2	5	2
+Breast	EX_bilr_M15(e)	BILR M15	2	5	2
+Breast	EX_bilr_M16(e)	BILR M16	2	5	2
+Breast	EX_bsn_glc(e)	Bosentan Glucuronide	2	5	2
+Breast	EX_bz_glc(e)	Benzoic Acid Glucuronide	2	5	2
+Breast	EX_caribupglu_S(e)	S-carboxy ibuprofen glucuronide	2	5	2
+Breast	EX_cbz_glc(e)	Carbamazepine Glucuronide	2	5	2
+Breast	EX_cd6168_glc(e)	CD6168 Glucuronide	2	5	2
+Breast	EX_chlphncl_glc(e)	Chloramphenicol 3-Glucuronide	2	5	2
+Breast	EX_chor(e)	chor(e)	2	5	2
+Breast	EX_clcxb_c_glc(e)	Carboxycelecoxib Glucuronide	2	5	2
+Breast	EX_clcxb_glc(e)	Celecoxib Glucuronide	2	5	2
+Breast	EX_clobi_glc(e)	Clopidogrel Acyl-Beta-D-Glucuronide	2	5	2
+Breast	EX_core2(e)	Core 2	2	5	2
+Breast	EX_core2_rl(e)	released Core 2	2	5	2
+Breast	EX_core8(e)	Core 8	2	5	2
+Breast	EX_cvm1gluc(e)	cerivastatin-M1-glucuronide	2	5	2
+Breast	EX_cvm23gluc(e)	cerivastatin-M23-glucuronide	2	5	2
+Breast	EX_daa_glc(e)	Deaminated Amiodarone Glucuronide (M14)	2	5	2
+Breast	EX_dcf_glc(e)	Diclofenac Acyl Glucuronide	2	5	2
+Breast	EX_ddea_glc(e)	Di-N-Desethylamiodarone Glucuronide Conjugate (DDEA_Glc)	2	5	2
+Breast	EX_des_astzl_glc(e)	Desmethylastemozole Glucuronide	2	5	2
+Breast	EX_digoxin_glc(e)	Digoxin 16-Glucuronide	2	5	2
+Breast	EX_dlb_glc(e)	Deleobuvir Glucuronide	2	5	2
+Breast	EX_dnpz_m11(e)	Donepezil Metabolite M11	2	5	2
+Breast	EX_dnpz_m12(e)	Donepezil Metabolite M12	2	5	2
+Breast	EX_dnpz_m13(e)	Donepezil Metabolite M13	2	5	2
+Breast	EX_dnpz_m14(e)	Donepezil Metabolite M14	2	5	2
+Breast	EX_doh_etr_glc(e)	Etravarine Dihydroxylated Glucuronide	2	5	2
+Breast	EX_doh_vcz_glc(e)	Dihydroxyvoriconazole Glucuronide	2	5	2
+Breast	EX_dxo_glc(e)	Dextrorphan O-Glucuronide	2	5	2
+Breast	EX_efv_glc(e)	Efavirenz Glucuronide	2	5	2
+Breast	EX_eltr_glc(e)	Eltrombopag Glucuronide (M2)	2	5	2
+Breast	EX_eltr_m3(e)	Eltrombopag M3 (Glucuronide Conjugate)	2	5	2
+Breast	EX_eltr_m4(e)	Eltrombopag M4 (Glucuronide Conjugate)	2	5	2
+Breast	EX_estradiolglc(e)	17beta-estradiol 3-glucosiduronic acid	2	5	2
+Breast	EX_estriolglc(e)	16-Glucuronide-estriol	2	5	2
+Breast	EX_estroneglc(e)	estrone 3-glucosiduronic acid	2	5	2
+Breast	EX_eztmb_glc(e)	Ezetimibe Glucuronide	2	5	2
+Breast	EX_f1a(e)	F1alpha	2	5	2
+Breast	EX_f1a_rl(e)	released F1alpha antigen	2	5	2
+Breast	EX_fvsgluc(e)	fluvstatin-glucuronide	2	5	2
+Breast	EX_fvstetglu(e)	des-isopropyl-dihydro-fluvastatin-tetranor-glucuronide	2	5	2
+Breast	EX_gal1a3acgal(e)	Alpha-1,3-Galactose-N-acetylgalactosamine	2	5	2
+Breast	EX_gal1b3acgal(e)	Beta-1,3-Galactose-N-acetylgalactosamine	2	5	2
+Breast	EX_galactan(e)	Galactan (ECMDB21653)	2	5	2
+Breast	EX_gln_L(e)	L-glutamine	2	5	4
+Breast	EX_gltmn_glc(e)	Galantamine Glucuronide	2	5	2
+Breast	EX_glygn2(e)	glycogen, structure 2 (glycogenin-1,6-{7[1,4-Glc], 4[1,4-Glc]})	2	5	2
+Breast	EX_glygn4(e)	glycogen, structure 4 (glycogenin-1,6-{2[1,4-Glc], [1,4-Glc]})	2	5	2
+Breast	EX_glygn5(e)	glycogen, structure 5 (glycogenin-2[1,4-Glc])	2	5	2
+Breast	EX_gmfl_glc(e)	Gemfibrozil 1-O-Beta-Glucuronide	2	5	2
+Breast	EX_gmfl_mIII_glc(e)	M3 Glucuronide	2	5	2
+Breast	EX_gmfl_mII_glc(e)	M2 Glucuronide	2	5	2
+Breast	EX_gmfl_mI_glc(e)	M1 Glucuronide	2	5	2
+Breast	EX_gtacmp(e)	glucuronide-thiomethyl-acetaminophen conjugate	2	5	2
+Breast	EX_hst_37_diglc(e)	Hesperetin 3,7-Diglucuronide	2	5	2
+Breast	EX_hst_3_glc(e)	Hesperetin 3-O-Glucuronide (Aglycone Of Hesperidin)	2	5	2
+Breast	EX_hst_3glc_7s(e)	Hesperetin 3-O-Glucuronide 7-Sulfate	2	5	2
+Breast	EX_hst_7_glc(e)	Hesperetin 7-O-Glucuronide (Aglycone Of Hesperidin)	2	5	2
+Breast	EX_hst_7glc_3s(e)	Hesperetin 7-O-Glucuronide 3-Sulfate	2	5	2
+Breast	EX_ibupgluc(e)	ibuprofen acyl glucuronide	2	5	2
+Breast	EX_idon_L(e)	L-Idonate	2	5	3
+Breast	EX_imn_glc(e)	Indomethacin Glucuronide	2	5	2
+Breast	EX_inulin(e)	Chicory inulin, 30 monosaccharide units (29 fru, 1 glc) on average	2	5	2
+Breast	EX_inv_m1(e)	Indanyl Glucuronide M1	2	5	2
+Breast	EX_isoprene(e)	Isoprene	2	5	3
+Breast	EX_isosorbide_5mn_glc(e)	Isosorbide 5-Mononitrate 2-Beta-D-Glucuronide	2	5	2
+Breast	EX_kesto(e)	Kestose (2 fru, 1 glc inulin-type fructo-oligosaccharide)	2	5	3
+Breast	EX_kestopt(e)	Kestopentaose (4 fru, 1 glc inulin-type fructo-oligosaccharide)	2	5	3
+Breast	EX_kestottr(e)	Kestotetraose (3 fru, 1 glc inulin-type fructo-oligosaccharide)	2	5	3
+Breast	EX_kprofen_glc(e)	Ketoprofen Glucuronide	2	5	2
+Breast	EX_lactl(e)	Lactulose	2	5	2
+Breast	EX_lstn1gluc(e)	Losartan-N1-glucuronide	2	5	2
+Breast	EX_lstnm4(e)	Losartan-M4 (glucuronide derivative)	2	5	2
+Breast	EX_lstnm7(e)	Losartan-N2-glucuronide / Losartan-M7	2	5	2
+Breast	EX_mdz_glc(e)	Midazolam Glucuronide	2	5	2
+Breast	EX_mdzglc(e)	Midazolam-Glucuronide	2	5	2
+Breast	EX_melib(e)	Melibiose	2	5	2
+Breast	EX_miso_glc(e)	Misonidazole Glucuronide	2	5	2
+Breast	EX_mrphn_3glc(e)	Morphine 3-Glucuronide	2	5	2
+Breast	EX_mrphn_6glc(e)	Morphine 6-Glucuronide	2	5	2
+Breast	EX_mtz_glc(e)	Metronidazole Beta-D-Glucuronide	2	5	2
+Breast	EX_n2(e)	Nitrogen	2	5	2
+Breast	EX_nsldp_m5_glc(e)	Nisoldipine (M5) Glucuronide	2	5	2
+Breast	EX_nverp_glc(e)	Norverapamil Glucuronide	2	5	2
+Breast	EX_odsm_egltmn_glc(e)	O-Desmethylepigalantamine Glucuronide	2	5	2
+Breast	EX_odsm_gltmn_glc(e)	O-Desmethylgalantamine Glucuronide	2	5	2
+Breast	EX_oh_etr_glc(e)	Etravarine Monohydroxylated Glucuronide (M7)	2	5	2
+Breast	EX_oh_pbl_glc(e)	Phenobarbital O-Glucuronide	2	5	2
+Breast	EX_oxa(e)	oxalate(2-)	2	5	2
+Breast	EX_phppa_glc(e)	3-(3-Hydroxyphenyl)Propionate Glucuronide	2	5	2
+Breast	EX_phtn_glc(e)	Phenacetin Glucuronide	2	5	2
+Breast	EX_prob_glc(e)	Probenecid Acyl Beta-D-Glucuronide	2	5	2
+Breast	EX_pront_glc(e)	Prontosil Glucuronide	2	5	2
+Breast	EX_propl_glc(e)	Propranolol Glucuronide	2	5	2
+Breast	EX_prx_mII_glc(e)	Paroxetine Mii Glucuronide	2	5	2
+Breast	EX_prx_mI_glc(e)	Paroxetine Mi Glucuronide	2	5	2
+Breast	EX_ptvstgluc(e)	pitavastatin-glucuronide	2	5	2
+Breast	EX_pullulan1200(e)	pullulan (n=1200 repeat units, alpha-1,4 and alph-1,6 bounds)	2	5	2
+Breast	EX_pvsgluc(e)	pravastatin glucuronide	2	5	2
+Breast	EX_r406_glc(e)	Lactam N-Glucuronide Of R406	2	5	2
+Breast	EX_r529_glc(e)	Glucuronide R529	2	5	2
+Breast	EX_regfnb_glc(e)	regorafenib-N-ß-glucuronide	2	5	2
+Breast	EX_rep_glc(e)	Repaglinide Acyl-Beta-D-Glucuronide	2	5	2
+Breast	EX_rpn_104557_cb_glc(e)	SKF 104557 Carbamyl Glucuronide	2	5	2
+Breast	EX_rpn_96990_glc(e)	SKF 96990 Glucuronide	2	5	2
+Breast	EX_rpn_oh_glc(e)	SKF 89124 Glucuronide	2	5	2
+Breast	EX_rsvgluc(e)	rosuvastatin-glucuronide	2	5	2
+Breast	EX_sch_488128(e)	SCH 488128	2	5	2
+Breast	EX_sch_57871_glc(e)	SCH 57871 Glucuronide	2	5	2
+Breast	EX_sfnd_1689_glc(e)	Nw 1689 Acyl Glucuronide	2	5	2
+Breast	EX_sftz_glc(e)	Sulfathiazole Glucuronide	2	5	2
+Breast	EX_simvgluc(e)	simvastatin-acyl-glucuronide	2	5	2
+Breast	EX_smap_glc(e)	2-Sulfamoylacetylphenol Glucuronide	2	5	2
+Breast	EX_sn38g(e)	SN38 glucuronide	2	5	2
+Breast	EX_spz_glc(e)	Sulfinpyrazone Glucuronide	2	5	2
+Breast	EX_spz_sfn_glc(e)	Sulfinpyrazone Sulfone Glucuronide	2	5	2
+Breast	EX_stg_m3(e)	Sitagliptin M3 (Ether Glucuronide Conjugate Of A Hydroxylated Derivative)	2	5	2
+Breast	EX_stg_m4(e)	Sitagliptin M4 (N-Carbomyl Glucuronide Conjugate)	2	5	2
+Breast	EX_tat(e)	N-(2-Methyl-3-Chlorophenyl)-Anthranilic Acid	2	5	2
+Breast	EX_tgz_glc(e)	Troglitazone Glucuronide	2	5	2
+Breast	EX_tlf_a_m1(e)	N-(2-Hydroxymethyl-3-Chlorophenyl)-Anthranilic Acid	2	5	2
+Breast	EX_tlf_a_m2(e)	N-(2-Hydroxymethyl-3-Chloro-4-Hydroxyphenyl)-Anthranilic Acid	2	5	2
+Breast	EX_tlf_a_m3(e)	N-(2-Formyl-3-Chlorophenyl) Anthranilic Acid	2	5	2
+Breast	EX_tlf_a_m4(e)	N-(2-Methyl-3- Chloro-4-Hydroxyphenyl)-Anthranilic Acid	2	5	2
+Breast	EX_tlf_a_m4a(e)	Tolfenamic Acid M4A	2	5	2
+Breast	EX_tlf_a_m5(e)	N-(2-Methyl-3-Chloro-5-Hydroxyphenyl)-Anthranilic Acid	2	5	2
+Breast	EX_tlf_a_m5a(e)	Tolfenamic Acid M5A	2	5	2
+Breast	EX_tlf_a_m5b(e)	Tolfenamic Acid M5B	2	5	2
+Breast	EX_tlf_a_m6(e)	N-(2-Carboxy-3-Chlorophenyl)-Anthranilic Acid	2	5	2
+Breast	EX_tlf_a_m9(e)	N-(2-Methyl-3-Chloro-4-Metoxyphenyl)-Anthranilic Acid	2	5	2
+Breast	EX_tlms_glc(e)	Telmisartan Glucuronide	2	5	2
+Breast	EX_tolcp_ac_glc(e)	Tolcapone N-Acetyl Amino Glucuronide	2	5	2
+Breast	EX_tolcp_am_glc(e)	Tolcapone Amine Glucuronide	2	5	2
+Breast	EX_tolcp_glc(e)	Tolcapone 3-Beta-D-Glucuronide	2	5	2
+Breast	EX_tpno_1glc_4g(e)	Tempol 1-O-Glucuronide And 4-O-Glucoside	2	5	2
+Breast	EX_tpno_4glc(e)	Tempol 4-O-Glucuronide	2	5	2
+Breast	EX_tsacmgluc(e)	thiomethyl-sulphoxide-acetaminophen-glucuronide	2	5	2
+Breast	EX_34dhpha(e)	(3,4-dihydroxyphenyl)acetate	1	2.5	1
+Breast	EX_Lcyst(e)	L-cysteate(1-)	1	2.5	1
+Breast	EX_MGlcn121(e)	mucin-type O-glycan No 121	1	2.5	1
+Breast	EX_MGlcn121_rl(e)	released mucin-type O-glycan No 121	1	2.5	1
+Breast	EX_MGlcn122(e)	mucin-type O-glycan No 122	1	2.5	1
+Breast	EX_MGlcn122_rl(e)	released mucin-type O-glycan No 122	1	2.5	1
+Breast	EX_MGlcn127(e)	mucin-type O-glycan No 127	1	2.5	1
+Breast	EX_MGlcn127_rl(e)	released mucin-type O-glycan No 127	1	2.5	1
+Breast	EX_MGlcn133(e)	mucin-type O-glycan No 133	1	2.5	1
+Breast	EX_MGlcn133_rl(e)	released mucin-type O-glycan No 133	1	2.5	1
+Breast	EX_MGlcn134(e)	mucin-type O-glycan No 134	1	2.5	1
+Breast	EX_MGlcn134_rl(e)	released mucin-type O-glycan No 134	1	2.5	1
+Breast	EX_MGlcn15(e)	mucin-type O-glycan No 15	1	2.5	1
+Breast	EX_MGlcn150(e)	mucin-type O-glycan No 150	1	2.5	1
+Breast	EX_MGlcn150_rl(e)	released mucin-type O-glycan No 150	1	2.5	1
+Breast	EX_MGlcn152(e)	mucin-type O-glycan No 152	1	2.5	1
+Breast	EX_MGlcn152_rl(e)	released mucin-type O-glycan No 152	1	2.5	1
+Breast	EX_MGlcn155(e)	mucin-type O-glycan No 155	1	2.5	1
+Breast	EX_MGlcn155_rl(e)	released mucin-type O-glycan No 155	1	2.5	1
+Breast	EX_MGlcn15_rl(e)	released mucin-type O-glycan No 15	1	2.5	1
+Breast	EX_MGlcn16(e)	mucin-type O-glycan No 16	1	2.5	1
+Breast	EX_MGlcn165(e)	mucin-type O-glycan No 165	1	2.5	1
+Breast	EX_MGlcn165_rl(e)	released mucin-type O-glycan No 165	1	2.5	1
+Breast	EX_MGlcn167(e)	mucin-type O-glycan No 167	1	2.5	1
+Breast	EX_MGlcn167_rl(e)	released mucin-type O-glycan No 167	1	2.5	1
+Breast	EX_MGlcn168(e)	mucin-type O-glycan No 168	1	2.5	1
+Breast	EX_MGlcn168_rl(e)	released mucin-type O-glycan No 168	1	2.5	1
+Breast	EX_MGlcn169(e)	mucin-type O-glycan No 169	1	2.5	1
+Breast	EX_MGlcn169_rl(e)	released mucin-type O-glycan No 169	1	2.5	1
+Breast	EX_MGlcn16_rl(e)	released mucin-type O-glycan No 16	1	2.5	1
+Breast	EX_MGlcn17(e)	mucin-type O-glycan No 17	1	2.5	1
+Breast	EX_MGlcn170(e)	mucin-type O-glycan No 170	1	2.5	1
+Breast	EX_MGlcn170_rl(e)	released mucin-type O-glycan No 170	1	2.5	1
+Breast	EX_MGlcn171(e)	mucin-type O-glycan No 171	1	2.5	1
+Breast	EX_MGlcn171_rl(e)	released mucin-type O-glycan No 171	1	2.5	1
+Breast	EX_MGlcn178(e)	mucin-type O-glycan No 178	1	2.5	1
+Breast	EX_MGlcn178_rl(e)	released mucin-type O-glycan No 178	1	2.5	1
+Breast	EX_MGlcn17_rl(e)	released mucin-type O-glycan No 17	1	2.5	1
+Breast	EX_MGlcn181(e)	mucin-type O-glycan No 181	1	2.5	1
+Breast	EX_MGlcn181_rl(e)	released mucin-type O-glycan No 181	1	2.5	1
+Breast	EX_MGlcn189(e)	mucin-type O-glycan No 189	1	2.5	1
+Breast	EX_MGlcn189_rl(e)	released mucin-type O-glycan No 189	1	2.5	1
+Breast	EX_MGlcn2(e)	mucin-type O-glycan No 2	1	2.5	1
+Breast	EX_MGlcn24(e)	mucin-type O-glycan No 24	1	2.5	1
+Breast	EX_MGlcn24_rl(e)	released mucin-type O-glycan No 24	1	2.5	1
+Breast	EX_MGlcn2_rl(e)	released mucin-type O-glycan No 2	1	2.5	1
+Breast	EX_MGlcn51(e)	mucin-type O-glycan No 51	1	2.5	1
+Breast	EX_MGlcn51_rl(e)	released mucin-type O-glycan No 51	1	2.5	1
+Breast	EX_MGlcn59(e)	mucin-type O-glycan No 59	1	2.5	1
+Breast	EX_MGlcn59_rl(e)	released mucin-type O-glycan No 59	1	2.5	1
+Breast	EX_MGlcn7(e)	mucin-type O-glycan No 7	1	2.5	1
+Breast	EX_MGlcn72(e)	mucin-type O-glycan No 72	1	2.5	1
+Breast	EX_MGlcn72_rl(e)	released mucin-type O-glycan No 72	1	2.5	1
+Breast	EX_MGlcn7_rl(e)	released mucin-type O-glycan No 7	1	2.5	1
+Breast	EX_MGlcn9(e)	mucin-type O-glycan No 9	1	2.5	1
+Breast	EX_MGlcn9_rl(e)	released mucin-type O-glycan No 9	1	2.5	1
+Breast	EX_abt(e)	L-arabinitol	1	2.5	1
+Breast	EX_acac(e)	acetoacetate	1	2.5	1
+Breast	EX_agal1b3agal(e)	Beta-1,3-N,N-diacetylgalactosamine	1	2.5	1
+Breast	EX_agam1b3agal(e)	Beta-1,3-N-acetylglucosamine-N-acetylgalactosamine	1	2.5	1
+Breast	EX_agam1b6agal(e)	Beta-1,6-N-acetylglucosamine-N-acetylgalactosamine	1	2.5	1
+Breast	EX_akg(e)	2-Oxoglutarate	1	2.5	2
+Breast	EX_amet(e)	S-Adenosyl-L-methionine	1	2.5	1
+Breast	EX_amylopect900(e)	Amylopectin, 900 repeat units	1	2.5	1
+Breast	EX_arabinoxyl(e)	Arabinoxylan	1	2.5	1
+Breast	EX_bz(e)	benzoate	1	2.5	1
+Breast	EX_bzam(e)	Benzamide	1	2.5	1
+Breast	EX_core3(e)	Core 3	1	2.5	1
+Breast	EX_core4(e)	Core 4	1	2.5	1
+Breast	EX_core4_rl(e)	released Core 4	1	2.5	1
+Breast	EX_core6(e)	Core 6	1	2.5	1
+Breast	EX_crn(e)	L-Carnitine	1	2.5	1
+Breast	EX_ctbt(e)	crotonobetaine	1	2.5	1
+Breast	EX_dgchol(e)	glycochenodeoxycholate	1	2.5	1
+Breast	EX_dmso(e)	Dimethyl sulfoxide	1	2.5	1
+Breast	EX_dpcoa(e)	Dephospho-CoA	1	2.5	2
+Breast	EX_ethrtl(e)	Erythritol	1	2.5	1
+Breast	EX_galmannan(e)	Carob galactomannan, Gal:Man ratio 22/78. 220 gal, 780 man assumed	1	2.5	1
+Breast	EX_gchola(e)	glycocholate	1	2.5	1
+Breast	EX_glcmannan(e)	Konjac glucomannan, MW 77,500 (PMID:17962981), Man:Glc ~ 2:1. -> 286 man, 143 glc_D	1	2.5	1
+Breast	EX_glyclt(e)	glycolate	1	2.5	1
+Breast	EX_gncore2(e)	GlcNAc-alpha-1,4-Core 2	1	2.5	1
+Breast	EX_gncore2_rl(e)	released GlcNAc-alpha-1,4-Core 2	1	2.5	1
+Breast	EX_hexs(e)	hexanesulfonate	1	2.5	1
+Breast	EX_inost(e)	myo-inositol	1	2.5	1
+Breast	EX_pi(e)	hydrogenphosphate	1	2.5	1
+Breast	EX_pro_L(e)	L-proline	1	2.5	1
+Breast	EX_ptrc(e)	Putrescine	1	2.5	1
+Breast	EX_pyr(e)	Pyruvate	1	2.5	2
+Breast	EX_skm(e)	Shikimate	1	2.5	2
+Breast	EX_taur(e)	Taurine	1	2.5	1
+Breast	EX_tchola(e)	taurocholate	1	2.5	1
+Breast	EX_tdchola(e)	taurochenodeoxycholate	1	2.5	1
+Breast	EX_xylan(e)	Oat spelt xylan, MW 79200 (DOI: 10.1002/masy.200551405) = 528 xyl_D	1	2.5	1
+Breast	EX_xylottr(e)	Xylooligosaccharide, xylotetraose	1	2.5	1
+Breast	EX_xylt(e)	xylitol	1	2.5	1
+Formula	EX_asn_L(e)	L-asparagine	40	100	171
+Formula	EX_glyasn(e)	Glycyl-L-asparagine	39	97.5	123
+Formula	EX_mn2(e)	Mn2+	38	95	127
+Formula	EX_ins(e)	Inosine	37	92.5	47
+Formula	EX_asp_L(e)	L-aspartate(1-)	35	87.5	103
+Formula	EX_cgly(e)	L-cysteinylglycine	35	87.5	95
+Formula	EX_fru(e)	D-Fructose	35	87.5	135
+Formula	EX_gam(e)	D-Glucosamine	35	87.5	105
+Formula	EX_glc_D(e)	D-glucose	35	87.5	91
+Formula	EX_glycys(e)	Gly-Cys	35	87.5	94
+Formula	EX_hxan(e)	Hypoxanthine	34	85	39
+Formula	EX_rib_D(e)	D-ribose	34	85	84
+Formula	EX_ser_L(e)	L-serine	34	85	94
+Formula	EX_ala_D(e)	D-alanine	33	82.5	58
+Formula	EX_ala_L(e)	L-alanine	33	82.5	60
+Formula	EX_fum(e)	Fumarate	33	82.5	100
+Formula	EX_glyleu(e)	Glycylleucine	33	82.5	91
+Formula	EX_no3(e)	Nitrate	33	82.5	72
+Formula	EX_acgam(e)	N-acetyl-D-glucosamine	32	80	88
+Formula	EX_alaasp(e)	L-alanyl-L-aspartate	32	80	85
+Formula	EX_glyasp(e)	Glycyl-L-aspartate	32	80	83
+Formula	EX_glyc(e)	Glycerol	32	80	74
+Formula	EX_man(e)	D-Mannose	32	80	81
+Formula	EX_alagly(e)	L-alanylglycine	31	77.5	56
+Formula	EX_alathr(e)	L-alanyl-L-threonine	31	77.5	82
+Formula	EX_glytyr(e)	Glycyl-L-tyrosine	31	77.5	82
+Formula	EX_malt(e)	Maltose	31	77.5	74
+Formula	EX_adn(e)	Adenosine	30	75	41
+Formula	EX_metsox_S_L(e)	L-Methionine Sulfoxide	30	75	47
+Formula	EX_sucr(e)	Sucrose	30	75	45
+Formula	EX_thr_L(e)	L-threonine	30	75	63
+Formula	EX_alahis(e)	L-alanyl-L-histidine	29	72.5	53
+Formula	EX_arbt(e)	Arbutin	29	72.5	56
+Formula	EX_cytd(e)	Cytidine	29	72.5	44
+Formula	EX_duri(e)	Deoxyuridine	29	72.5	44
+Formula	EX_gal(e)	D-Galactose	29	72.5	50
+Formula	EX_gly(e)	Glycine	29	72.5	39
+Formula	EX_glymet(e)	Glycyl-L-methionine	29	72.5	61
+Formula	EX_nmn(e)	NMN	29	72.5	39
+Formula	EX_tre(e)	Trehalose	29	72.5	48
+Formula	EX_metala(e)	L-methionyl-L-alanine	28	70	78
+Formula	EX_sbt_D(e)	D-glucitol	28	70	35
+Formula	EX_xyl_D(e)	aldehydo-D-xylose	28	70	39
+Formula	EX_26dap_M(e)	meso-2,6-Diaminoheptanedioate	27	67.5	36
+Formula	EX_alagln(e)	L-alanyl-L-glutamine	27	67.5	45
+Formula	EX_alaglu(e)	L-alanyl-L-glutamate	27	67.5	44
+Formula	EX_alaleu(e)	L-alanyl-L-leucine	27	67.5	69
+Formula	EX_arg_L(e)	L-argininium(1+)	27	67.5	33
+Formula	EX_cellb(e)	cellobiose	27	67.5	41
+Formula	EX_glcur(e)	D-glucuronate	27	67.5	31
+Formula	EX_his_L(e)	L-histidine	27	67.5	34
+Formula	EX_malthx(e)	Maltohexaose	27	67.5	37
+Formula	EX_mnl(e)	D-Mannitol	27	67.5	34
+Formula	EX_cys_L(e)	L-cysteine	26	65	52
+Formula	EX_fuc_L(e)	L-fucose	26	65	32
+Formula	EX_galur(e)	D-Galacturonate	26	65	28
+Formula	EX_ser_D(e)	D-serine	26	65	31
+Formula	EX_trp_L(e)	L-tryptophan	26	65	35
+Formula	EX_tyr_L(e)	L-tyrosine	26	65	57
+Formula	EX_12ppd_S(e)	(S)-propane-1,2-diol	25	62.5	29
+Formula	EX_dgsn(e)	Deoxyguanosine	25	62.5	30
+Formula	EX_din(e)	Deoxyinosine	25	62.5	28
+Formula	EX_drib(e)	2-deoxy-D-ribose	25	62.5	30
+Formula	EX_orn(e)	Ornithine	25	62.5	49
+Formula	EX_ura(e)	uracil	25	62.5	27
+Formula	EX_34dhphe(e)	L-dopa	24	60	32
+Formula	EX_5htrp(e)	5-hydroxy-L-tryptophan	24	60	32
+Formula	EX_no(e)	Nitric oxide	24	60	29
+Formula	EX_tmao(e)	Trimethylamine N-oxide	24	60	24
+Formula	EX_xan(e)	Xanthine	24	60	27
+Formula	EX_chol(e)	Choline	23	57.5	23
+Formula	EX_csn(e)	cytosine	23	57.5	24
+Formula	EX_cynt(e)	Cyanate	23	57.5	23
+Formula	EX_etha(e)	etha[c]	23	57.5	29
+Formula	EX_lyx_L(e)	L-Lyxose	23	57.5	24
+Formula	EX_na1(e)	Sodium	23	57.5	23
+Formula	EX_no2(e)	Nitrite	23	57.5	43
+Formula	EX_tet(e)	Tetrathionate	23	57.5	23
+Formula	EX_glcn(e)	D-gluconate	22	55	26
+Formula	EX_bhb(e)	(R)-3-hydroxybutyrate	21	52.5	42
+Formula	EX_mal_L(e)	(S)-malate(2-)	21	52.5	55
+Formula	EX_n2o(e)	Nitrous oxide	21	52.5	21
+Formula	EX_so4(e)	sulfate	21	52.5	26
+Formula	EX_gua(e)	Guanine	18	45	21
+Formula	EX_dad_2(e)	2-deoxyadenosine	16	40	19
+Formula	EX_glu_L(e)	L-glutamate(1-)	16	40	18
+Formula	EX_glyc3p(e)	Glycerol 3-phosphate	16	40	35
+Formula	EX_cit(e)	Citrate	15	37.5	26
+Formula	EX_glygln(e)	Glycyl-L-glutamine	15	37.5	27
+Formula	EX_glyglu(e)	Glycyl-L-glutamate	15	37.5	27
+Formula	EX_actn_R(e)	(R)-Acetoin	14	35	16
+Formula	EX_glyphe(e)	Glycylphenylalanine	14	35	27
+Formula	EX_gln_L(e)	L-glutamine	13	32.5	17
+Formula	EX_so3(e)	Sulfite	13	32.5	13
+Formula	EX_glypro(e)	Glycylproline	12	30	24
+Formula	EX_malttr(e)	maltotriose	12	30	17
+Formula	EX_oaa(e)	Oxaloacetate	12	30	12
+Formula	EX_pyr(e)	Pyruvate	12	30	13
+Formula	EX_acald(e)	acetaldehyde	11	27.5	17
+Formula	EX_ade(e)	Adenine	11	27.5	11
+Formula	EX_fol(e)	Folate	11	27.5	22
+Formula	EX_amp(e)	AMP	9	22.5	14
+Formula	EX_arab_L(e)	L-arabinose	9	22.5	21
+Formula	EX_btd_RR(e)	R_R__2_3_Butanediol	8	20	8
+Formula	EX_melib(e)	Melibiose	8	20	9
+Formula	EX_tsul(e)	thiosulfate(2-)	7	17.5	7
+Formula	EX_man6p(e)	D-Mannose 6-phosphate	6	15	8
+Formula	EX_rmn(e)	L-Rhamnose	6	15	8
+Formula	EX_stys(e)	Stachyose	6	15	11
+Formula	EX_2obut(e)	2-Oxobutanoate	5	12.5	5
+Formula	EX_chtbs(e)	chtbs(e)	5	12.5	5
+Formula	EX_glcr(e)	D-glucarate(2-)	5	12.5	7
+Formula	EX_raffin(e)	Raffinose	5	12.5	5
+Formula	EX_strch1(e)	starch, structure 1 (1,6-{7[1,4-Glc], 4[1,4-Glc]})	5	12.5	10
+Formula	EX_strch2(e)	starch, structure 2 (1,6-{2[1,4-Glc], [1,4-Glc]})	5	12.5	10
+Formula	EX_2ddglcn(e)	2-Dehydro-3-deoxy-D-gluconate	4	10	8
+Formula	EX_acac(e)	acetoacetate	4	10	6
+Formula	EX_dextrin(e)	Dextrin	4	10	12
+Formula	EX_g6p(e)	D-Glucose 6-phosphate	4	10	6
+Formula	EX_galct_D(e)	D-Galactarate	4	10	6
+Formula	EX_galctn_D(e)	D-Galactonate	4	10	5
+Formula	EX_mantr(e)	mannotriose (beta-1,4)	4	10	13
+Formula	EX_pullulan1200(e)	pullulan (n=1200 repeat units, alpha-1,4 and alph-1,6 bounds)	4	10	4
+Formula	EX_q8(e)	Ubiquinone-8	4	10	5
+Formula	EX_2fuclac(e)	2-Fucosyllactose	3	7.5	3
+Formula	EX_T_antigen(e)	T antigen (core 1)	3	7.5	3
+Formula	EX_acgal(e)	N-acetyl-D-galactosamine	3	7.5	3
+Formula	EX_alaala(e)	D-Alanyl-D-alanine	3	7.5	4
+Formula	EX_arab_D(e)	arab_D(e)	3	7.5	3
+Formula	EX_core2(e)	Core 2	3	7.5	3
+Formula	EX_core8(e)	Core 8	3	7.5	3
+Formula	EX_ethso3(e)	ethanesulfonate	3	7.5	3
+Formula	EX_f1a(e)	F1alpha	3	7.5	3
+Formula	EX_glctnb(e)	Galacto-N-biose	3	7.5	4
+Formula	EX_isetac(e)	Isethionic acid	3	7.5	3
+Formula	EX_lacnttr(e)	Lacto-N-tetraose	3	7.5	3
+Formula	EX_lctnb(e)	Lacto-N-biose	3	7.5	4
+Formula	EX_mal_D(e)	D-Malate	3	7.5	4
+Formula	EX_metsox_R_L(e)	L-methionine-R-sulfoxide	3	7.5	4
+Formula	EX_mso3(e)	methanesulfonate	3	7.5	3
+Formula	EX_salcn(e)	Salicin	3	7.5	4
+Formula	EX_taur(e)	Taurine	3	7.5	3
+Formula	EX_1hibupglu_S(e)	1-hydroxy S-ibuprofen-glucuronide	2	5	2
+Formula	EX_1hmdgluc(e)	1-OH-midazolam-glucuronide	2	5	2
+Formula	EX_2hatvacidgluc(e)	2-hydroxy-atorvastatin-acyl-glucuronide	2	5	2
+Formula	EX_2hatvlacgluc(e)	2-hydroxy-atorvastatin-lactone-glucuronide	2	5	2
+Formula	EX_2hibupglu_S(e)	2-hydroxy S-ibuprofen-glucuronide	2	5	2
+Formula	EX_2oh_cbz_glc(e)	2-Hydroxy Carbamazepine Glucuronide	2	5	2
+Formula	EX_2oh_mtz_glc(e)	2-Hydroxymetronidazole Glucuronide	2	5	2
+Formula	EX_3hibupglu_S(e)	3-hydroxy S-ibuprofen-glucuronide	2	5	2
+Formula	EX_3oh_cbz_glc(e)	3-Hydroxy Carbamazepine Glucuronide	2	5	2
+Formula	EX_3oh_dlor_glc(e)	3-Hydroxydesloratadine Glucuronide	2	5	2
+Formula	EX_3oh_mdea_glc(e)	3-Hydroxy N-Desethylamiodarone Glucuronide (3-Hydroxy_MDEA_Glc) (M15)	2	5	2
+Formula	EX_3oh_mxn_glc(e)	3-Hydroxymorphinan O-Glucuronide	2	5	2
+Formula	EX_4dh_tpno_1glc(e)	4-Dehydroxytempol 1-O-Glucuronide	2	5	2
+Formula	EX_4hmdgluc(e)	4-OH-midazolam-glucuronide	2	5	2
+Formula	EX_4oh_dcf_glc(e)	4-Hydroxydiclofenac Glucuronide	2	5	2
+Formula	EX_4oh_kp_glc(e)	4-Hydroxybenzyl Ketoprofen Glucuronide	2	5	2
+Formula	EX_4oh_levole_glc(e)	4-Hydroxy Levamisole Glucuronide	2	5	2
+Formula	EX_4oh_meth_glc(e)	4-Hydroxymethamphetamine Glucuronide	2	5	2
+Formula	EX_4oh_propl_glc(e)	4-Hydroxypropranolol Glucuronide	2	5	2
+Formula	EX_4oh_trz_glc(e)	4-Hydroxy Triazolam Glucuronide	2	5	2
+Formula	EX_4oh_vcz_glc(e)	4-Hydroxyvoriconazole Glucuronide	2	5	2
+Formula	EX_5oh_sulfp_glc(e)	5-Hydroxy-Sulfapyridine-O-Glucuronide	2	5	2
+Formula	EX_5ohfvsglu(e)	5-hydroxy-fluvastatin-glucuronide	2	5	2
+Formula	EX_6bhglzglc(e)	6-beta-OH-gliclazide-glucuronide	2	5	2
+Formula	EX_6ohfvsglu(e)	6-hydroxy-fluvastatin-glucuronide	2	5	2
+Formula	EX_7bhglzglc(e)	7-beta-OH-gliclazide-glucuronide	2	5	2
+Formula	EX_7oh_efv_glc(e)	7-hydroxy-Efavirenz Glucuronide	2	5	2
+Formula	EX_814dioh_efv_glc(e)	8,14-Dihydroxyefavirenz Glucuronide	2	5	2
+Formula	EX_8oh_efv_glc(e)	8-hydroxy-Efavirenz Glucuronide	2	5	2
+Formula	EX_MGlcn100(e)	mucin-type O-glycan No 100	2	5	2
+Formula	EX_MGlcn100_rl(e)	released mucin-type O-glycan No 100	2	5	2
+Formula	EX_MGlcn101(e)	mucin-type O-glycan No 101	2	5	2
+Formula	EX_MGlcn101_rl(e)	released mucin-type O-glycan No 101	2	5	2
+Formula	EX_MGlcn102(e)	mucin-type O-glycan No 102	2	5	2
+Formula	EX_MGlcn102_rl(e)	released mucin-type O-glycan No 102	2	5	2
+Formula	EX_MGlcn104(e)	mucin-type O-glycan No 104	2	5	2
+Formula	EX_MGlcn104_rl(e)	released mucin-type O-glycan No 104	2	5	2
+Formula	EX_MGlcn105(e)	mucin-type O-glycan No 105	2	5	2
+Formula	EX_MGlcn105_rl(e)	released mucin-type O-glycan No 105	2	5	2
+Formula	EX_MGlcn106(e)	mucin-type O-glycan No 106	2	5	2
+Formula	EX_MGlcn106_rl(e)	released mucin-type O-glycan No 106	2	5	2
+Formula	EX_MGlcn107(e)	mucin-type O-glycan No 107	2	5	2
+Formula	EX_MGlcn107_rl(e)	released mucin-type O-glycan No 107	2	5	2
+Formula	EX_MGlcn108(e)	mucin-type O-glycan No 108	2	5	2
+Formula	EX_MGlcn108_rl(e)	released mucin-type O-glycan No 108	2	5	2
+Formula	EX_MGlcn109(e)	mucin-type O-glycan No 109	2	5	2
+Formula	EX_MGlcn109_rl(e)	released mucin-type O-glycan No 109	2	5	2
+Formula	EX_MGlcn110(e)	mucin-type O-glycan No 110	2	5	2
+Formula	EX_MGlcn110_rl(e)	released mucin-type O-glycan No 110	2	5	2
+Formula	EX_MGlcn111(e)	mucin-type O-glycan No 111	2	5	2
+Formula	EX_MGlcn111_rl(e)	released mucin-type O-glycan No 111	2	5	2
+Formula	EX_MGlcn112(e)	mucin-type O-glycan No 112	2	5	2
+Formula	EX_MGlcn112_rl(e)	released mucin-type O-glycan No 112	2	5	2
+Formula	EX_MGlcn113(e)	mucin-type O-glycan No 113	2	5	2
+Formula	EX_MGlcn113_rl(e)	released mucin-type O-glycan No 113	2	5	2
+Formula	EX_MGlcn114(e)	mucin-type O-glycan No 114	2	5	2
+Formula	EX_MGlcn114_rl(e)	released mucin-type O-glycan No 114	2	5	2
+Formula	EX_MGlcn115(e)	mucin-type O-glycan No 115	2	5	2
+Formula	EX_MGlcn115_rl(e)	released mucin-type O-glycan No 115	2	5	2
+Formula	EX_MGlcn117(e)	mucin-type O-glycan No 117	2	5	2
+Formula	EX_MGlcn117_rl(e)	released mucin-type O-glycan No 117	2	5	2
+Formula	EX_MGlcn118(e)	mucin-type O-glycan No 118	2	5	2
+Formula	EX_MGlcn118_rl(e)	released mucin-type O-glycan No 118	2	5	2
+Formula	EX_MGlcn119(e)	mucin-type O-glycan No 119	2	5	2
+Formula	EX_MGlcn119_rl(e)	released mucin-type O-glycan No 119	2	5	2
+Formula	EX_MGlcn12(e)	mucin-type O-glycan No 12	2	5	2
+Formula	EX_MGlcn120(e)	mucin-type O-glycan No 120	2	5	2
+Formula	EX_MGlcn120_rl(e)	released mucin-type O-glycan No 120	2	5	2
+Formula	EX_MGlcn126(e)	mucin-type O-glycan No 126	2	5	2
+Formula	EX_MGlcn126_rl(e)	released mucin-type O-glycan No 126	2	5	2
+Formula	EX_MGlcn128(e)	mucin-type O-glycan No 128	2	5	2
+Formula	EX_MGlcn128_rl(e)	released mucin-type O-glycan No 128	2	5	2
+Formula	EX_MGlcn129(e)	mucin-type O-glycan No 129	2	5	2
+Formula	EX_MGlcn129_rl(e)	released mucin-type O-glycan No 129	2	5	2
+Formula	EX_MGlcn12_rl(e)	released mucin-type O-glycan No 12	2	5	2
+Formula	EX_MGlcn13(e)	mucin-type O-glycan No 13	2	5	2
+Formula	EX_MGlcn130(e)	mucin-type O-glycan No 130	2	5	2
+Formula	EX_MGlcn130_rl(e)	released mucin-type O-glycan No 130	2	5	2
+Formula	EX_MGlcn131(e)	mucin-type O-glycan No 131	2	5	2
+Formula	EX_MGlcn131_rl(e)	released mucin-type O-glycan No 131	2	5	2
+Formula	EX_MGlcn137(e)	mucin-type O-glycan No 137	2	5	2
+Formula	EX_MGlcn137_rl(e)	released mucin-type O-glycan No 137	2	5	2
+Formula	EX_MGlcn138(e)	mucin-type O-glycan No 138	2	5	2
+Formula	EX_MGlcn138_rl(e)	released mucin-type O-glycan No 138	2	5	2
+Formula	EX_MGlcn139(e)	mucin-type O-glycan No 139	2	5	2
+Formula	EX_MGlcn139_rl(e)	released mucin-type O-glycan No 139	2	5	2
+Formula	EX_MGlcn13_rl(e)	released mucin-type O-glycan No 13	2	5	2
+Formula	EX_MGlcn14(e)	mucin-type O-glycan No 14	2	5	2
+Formula	EX_MGlcn140(e)	mucin-type O-glycan No 140	2	5	2
+Formula	EX_MGlcn140_rl(e)	released mucin-type O-glycan No 140	2	5	2
+Formula	EX_MGlcn141(e)	mucin-type O-glycan No 141	2	5	2
+Formula	EX_MGlcn141_rl(e)	released mucin-type O-glycan No 141	2	5	2
+Formula	EX_MGlcn142(e)	mucin-type O-glycan No 142	2	5	2
+Formula	EX_MGlcn142_rl(e)	released mucin-type O-glycan No 142	2	5	2
+Formula	EX_MGlcn143(e)	mucin-type O-glycan No 143	2	5	2
+Formula	EX_MGlcn143_rl(e)	released mucin-type O-glycan No 143	2	5	2
+Formula	EX_MGlcn144(e)	mucin-type O-glycan No 144	2	5	2
+Formula	EX_MGlcn144_rl(e)	released mucin-type O-glycan No 144	2	5	2
+Formula	EX_MGlcn145(e)	mucin-type O-glycan No 145	2	5	2
+Formula	EX_MGlcn145_rl(e)	released mucin-type O-glycan No 145	2	5	2
+Formula	EX_MGlcn146(e)	mucin-type O-glycan No 146	2	5	2
+Formula	EX_MGlcn146_rl(e)	released mucin-type O-glycan No 146	2	5	2
+Formula	EX_MGlcn148(e)	mucin-type O-glycan No 148	2	5	2
+Formula	EX_MGlcn148_rl(e)	released mucin-type O-glycan No 148	2	5	2
+Formula	EX_MGlcn149(e)	mucin-type O-glycan No 149	2	5	2
+Formula	EX_MGlcn149_rl(e)	released mucin-type O-glycan No 149	2	5	2
+Formula	EX_MGlcn14_rl(e)	released mucin-type O-glycan No 14	2	5	2
+Formula	EX_MGlcn151(e)	mucin-type O-glycan No 151	2	5	2
+Formula	EX_MGlcn151_rl(e)	released mucin-type O-glycan No 151	2	5	2
+Formula	EX_MGlcn154(e)	mucin-type O-glycan No 154	2	5	2
+Formula	EX_MGlcn154_rl(e)	released mucin-type O-glycan No 154	2	5	2
+Formula	EX_MGlcn157(e)	mucin-type O-glycan No 157	2	5	2
+Formula	EX_MGlcn157_rl(e)	released mucin-type O-glycan No 157	2	5	2
+Formula	EX_MGlcn158(e)	mucin-type O-glycan No 158	2	5	2
+Formula	EX_MGlcn158_rl(e)	released mucin-type O-glycan No 158	2	5	2
+Formula	EX_MGlcn159(e)	mucin-type O-glycan No 159	2	5	2
+Formula	EX_MGlcn159_rl(e)	released mucin-type O-glycan No 159	2	5	2
+Formula	EX_MGlcn160(e)	mucin-type O-glycan No 160	2	5	2
+Formula	EX_MGlcn160_rl(e)	released mucin-type O-glycan No 160	2	5	2
+Formula	EX_MGlcn161(e)	mucin-type O-glycan No 161	2	5	2
+Formula	EX_MGlcn161_rl(e)	released mucin-type O-glycan No 161	2	5	2
+Formula	EX_MGlcn162(e)	mucin-type O-glycan No 162	2	5	2
+Formula	EX_MGlcn162_rl(e)	released mucin-type O-glycan No 162	2	5	2
+Formula	EX_MGlcn163(e)	mucin-type O-glycan No 163	2	5	2
+Formula	EX_MGlcn163_rl(e)	released mucin-type O-glycan No 163	2	5	2
+Formula	EX_MGlcn164(e)	mucin-type O-glycan No 164	2	5	2
+Formula	EX_MGlcn164_rl(e)	released mucin-type O-glycan No 164	2	5	2
+Formula	EX_MGlcn166(e)	mucin-type O-glycan No 166	2	5	2
+Formula	EX_MGlcn166_rl(e)	released mucin-type O-glycan No 166	2	5	2
+Formula	EX_MGlcn172(e)	mucin-type O-glycan No 172	2	5	2
+Formula	EX_MGlcn172_rl(e)	released mucin-type O-glycan No 172	2	5	2
+Formula	EX_MGlcn173(e)	mucin-type O-glycan No 173	2	5	2
+Formula	EX_MGlcn173_rl(e)	released mucin-type O-glycan No 173	2	5	2
+Formula	EX_MGlcn174(e)	mucin-type O-glycan No 174	2	5	2
+Formula	EX_MGlcn174_rl(e)	released mucin-type O-glycan No 174	2	5	2
+Formula	EX_MGlcn175(e)	mucin-type O-glycan No 175	2	5	2
+Formula	EX_MGlcn175_rl(e)	released mucin-type O-glycan No 175	2	5	2
+Formula	EX_MGlcn176(e)	mucin-type O-glycan No 176	2	5	2
+Formula	EX_MGlcn176_rl(e)	released mucin-type O-glycan No 176	2	5	2
+Formula	EX_MGlcn177(e)	mucin-type O-glycan No 177	2	5	2
+Formula	EX_MGlcn177_rl(e)	released mucin-type O-glycan No 177	2	5	2
+Formula	EX_MGlcn179(e)	mucin-type O-glycan No 179	2	5	2
+Formula	EX_MGlcn179_rl(e)	released mucin-type O-glycan No 179	2	5	2
+Formula	EX_MGlcn18(e)	mucin-type O-glycan No 18	2	5	2
+Formula	EX_MGlcn180(e)	mucin-type O-glycan No 180	2	5	2
+Formula	EX_MGlcn180_rl(e)	released mucin-type O-glycan No 180	2	5	2
+Formula	EX_MGlcn182(e)	mucin-type O-glycan No 182	2	5	2
+Formula	EX_MGlcn182_rl(e)	released mucin-type O-glycan No 182	2	5	2
+Formula	EX_MGlcn183(e)	mucin-type O-glycan No 183	2	5	2
+Formula	EX_MGlcn183_rl(e)	released mucin-type O-glycan No 183	2	5	2
+Formula	EX_MGlcn185(e)	mucin-type O-glycan No 185	2	5	2
+Formula	EX_MGlcn185_rl(e)	released mucin-type O-glycan No 185	2	5	2
+Formula	EX_MGlcn18_rl(e)	released mucin-type O-glycan No 18	2	5	2
+Formula	EX_MGlcn195(e)	mucin-type O-glycan No 195	2	5	2
+Formula	EX_MGlcn195_rl(e)	released mucin-type O-glycan No 195	2	5	2
+Formula	EX_MGlcn196(e)	mucin-type O-glycan No 196	2	5	2
+Formula	EX_MGlcn196_rl(e)	released mucin-type O-glycan No 196	2	5	2
+Formula	EX_MGlcn21(e)	mucin-type O-glycan No 21	2	5	2
+Formula	EX_MGlcn21_rl(e)	released mucin-type O-glycan No 21	2	5	2
+Formula	EX_MGlcn22(e)	mucin-type O-glycan No 22	2	5	2
+Formula	EX_MGlcn22_rl(e)	released mucin-type O-glycan No 22	2	5	2
+Formula	EX_MGlcn23(e)	mucin-type O-glycan No 23	2	5	2
+Formula	EX_MGlcn23_rl(e)	released mucin-type O-glycan No 23	2	5	2
+Formula	EX_MGlcn25(e)	mucin-type O-glycan No 25	2	5	2
+Formula	EX_MGlcn25_rl(e)	released mucin-type O-glycan No 25	2	5	2
+Formula	EX_MGlcn26(e)	mucin-type O-glycan No 26	2	5	2
+Formula	EX_MGlcn26_rl(e)	released mucin-type O-glycan No 26	2	5	2
+Formula	EX_MGlcn27(e)	mucin-type O-glycan No 27	2	5	2
+Formula	EX_MGlcn27_rl(e)	released mucin-type O-glycan No 27	2	5	2
+Formula	EX_MGlcn28(e)	mucin-type O-glycan No 28	2	5	2
+Formula	EX_MGlcn28_rl(e)	released mucin-type O-glycan No 28	2	5	2
+Formula	EX_MGlcn29(e)	mucin-type O-glycan No 29	2	5	2
+Formula	EX_MGlcn29_rl(e)	released mucin-type O-glycan No 29	2	5	2
+Formula	EX_MGlcn3(e)	mucin-type O-glycan No 3	2	5	2
+Formula	EX_MGlcn30(e)	mucin-type O-glycan No 30	2	5	2
+Formula	EX_MGlcn30_rl(e)	released mucin-type O-glycan No 30	2	5	2
+Formula	EX_MGlcn31(e)	mucin-type O-glycan No 31	2	5	2
+Formula	EX_MGlcn31_rl(e)	released mucin-type O-glycan No 31	2	5	2
+Formula	EX_MGlcn32(e)	mucin-type O-glycan No 32	2	5	2
+Formula	EX_MGlcn32_rl(e)	released mucin-type O-glycan No 32	2	5	2
+Formula	EX_MGlcn33(e)	mucin-type O-glycan No 33	2	5	2
+Formula	EX_MGlcn33_rl(e)	released mucin-type O-glycan No 33	2	5	2
+Formula	EX_MGlcn34(e)	mucin-type O-glycan No 34	2	5	2
+Formula	EX_MGlcn34_rl(e)	released mucin-type O-glycan No 34	2	5	2
+Formula	EX_MGlcn35(e)	mucin-type O-glycan No 35	2	5	2
+Formula	EX_MGlcn35_rl(e)	released mucin-type O-glycan No 35	2	5	2
+Formula	EX_MGlcn36(e)	mucin-type O-glycan No 36	2	5	2
+Formula	EX_MGlcn36_rl(e)	released mucin-type O-glycan No 36	2	5	2
+Formula	EX_MGlcn37(e)	mucin-type O-glycan No 37	2	5	2
+Formula	EX_MGlcn37_rl(e)	released mucin-type O-glycan No 37	2	5	2
+Formula	EX_MGlcn38(e)	mucin-type O-glycan No 38	2	5	2
+Formula	EX_MGlcn38_rl(e)	released mucin-type O-glycan No 38	2	5	2
+Formula	EX_MGlcn39(e)	mucin-type O-glycan No 39	2	5	2
+Formula	EX_MGlcn39_rl(e)	released mucin-type O-glycan No 39	2	5	2
+Formula	EX_MGlcn3_rl(e)	released mucin-type O-glycan No 3	2	5	2
+Formula	EX_MGlcn4(e)	mucin-type O-glycan No 4	2	5	2
+Formula	EX_MGlcn40(e)	mucin-type O-glycan No 40	2	5	2
+Formula	EX_MGlcn40_rl(e)	released mucin-type O-glycan No 40	2	5	2
+Formula	EX_MGlcn41(e)	mucin-type O-glycan No 41	2	5	2
+Formula	EX_MGlcn41_rl(e)	released mucin-type O-glycan No 41	2	5	2
+Formula	EX_MGlcn42(e)	mucin-type O-glycan No 42	2	5	2
+Formula	EX_MGlcn42_rl(e)	released mucin-type O-glycan No 42	2	5	2
+Formula	EX_MGlcn45(e)	mucin-type O-glycan No 45	2	5	2
+Formula	EX_MGlcn45_rl(e)	released mucin-type O-glycan No 45	2	5	2
+Formula	EX_MGlcn46(e)	mucin-type O-glycan No 46	2	5	2
+Formula	EX_MGlcn46_rl(e)	released mucin-type O-glycan No 46	2	5	2
+Formula	EX_MGlcn47(e)	mucin-type O-glycan No 47	2	5	2
+Formula	EX_MGlcn47_rl(e)	released mucin-type O-glycan No 47	2	5	2
+Formula	EX_MGlcn48(e)	mucin-type O-glycan No 48	2	5	2
+Formula	EX_MGlcn48_rl(e)	released mucin-type O-glycan No 48	2	5	2
+Formula	EX_MGlcn4_rl(e)	released mucin-type O-glycan No 4	2	5	2
+Formula	EX_MGlcn5(e)	mucin-type O-glycan No 5	2	5	2
+Formula	EX_MGlcn50(e)	mucin-type O-glycan No 50	2	5	2
+Formula	EX_MGlcn50_rl(e)	released mucin-type O-glycan No 50	2	5	2
+Formula	EX_MGlcn53(e)	mucin-type O-glycan No 53	2	5	2
+Formula	EX_MGlcn53_rl(e)	released mucin-type O-glycan No 53	2	5	2
+Formula	EX_MGlcn55(e)	mucin-type O-glycan No 55	2	5	2
+Formula	EX_MGlcn55_rl(e)	released mucin-type O-glycan No 55	2	5	2
+Formula	EX_MGlcn56(e)	mucin-type O-glycan No 56	2	5	2
+Formula	EX_MGlcn56_rl(e)	released mucin-type O-glycan No 56	2	5	2
+Formula	EX_MGlcn57(e)	mucin-type O-glycan No 57	2	5	2
+Formula	EX_MGlcn57_rl(e)	released mucin-type O-glycan No 57	2	5	2
+Formula	EX_MGlcn58(e)	mucin-type O-glycan No 58	2	5	2
+Formula	EX_MGlcn58_rl(e)	released mucin-type O-glycan No 58	2	5	2
+Formula	EX_MGlcn5_rl(e)	released mucin-type O-glycan No 5	2	5	2
+Formula	EX_MGlcn6(e)	mucin-type O-glycan No 6	2	5	2
+Formula	EX_MGlcn60(e)	mucin-type O-glycan No 60	2	5	2
+Formula	EX_MGlcn60_rl(e)	released mucin-type O-glycan No 60	2	5	2
+Formula	EX_MGlcn61(e)	mucin-type O-glycan No 61	2	5	2
+Formula	EX_MGlcn61_rl(e)	released mucin-type O-glycan No 61	2	5	2
+Formula	EX_MGlcn62(e)	mucin-type O-glycan No 62	2	5	2
+Formula	EX_MGlcn62_rl(e)	released mucin-type O-glycan No 62	2	5	2
+Formula	EX_MGlcn63(e)	mucin-type O-glycan No 63	2	5	2
+Formula	EX_MGlcn63_rl(e)	released mucin-type O-glycan No 63	2	5	2
+Formula	EX_MGlcn64(e)	mucin-type O-glycan No 64	2	5	2
+Formula	EX_MGlcn64_rl(e)	released mucin-type O-glycan No 64	2	5	2
+Formula	EX_MGlcn65(e)	mucin-type O-glycan No 65	2	5	2
+Formula	EX_MGlcn65_rl(e)	released mucin-type O-glycan No 65	2	5	2
+Formula	EX_MGlcn66(e)	mucin-type O-glycan No 66	2	5	2
+Formula	EX_MGlcn66_rl(e)	released mucin-type O-glycan No 66	2	5	2
+Formula	EX_MGlcn67(e)	mucin-type O-glycan No 67	2	5	2
+Formula	EX_MGlcn67_rl(e)	released mucin-type O-glycan No 67	2	5	2
+Formula	EX_MGlcn68(e)	mucin-type O-glycan No 68	2	5	2
+Formula	EX_MGlcn68_rl(e)	released mucin-type O-glycan No 68	2	5	2
+Formula	EX_MGlcn69(e)	mucin-type O-glycan No 69	2	5	2
+Formula	EX_MGlcn69_rl(e)	released mucin-type O-glycan No 69	2	5	2
+Formula	EX_MGlcn6_rl(e)	released mucin-type O-glycan No 6	2	5	2
+Formula	EX_MGlcn70(e)	mucin-type O-glycan No 70	2	5	2
+Formula	EX_MGlcn70_rl(e)	released mucin-type O-glycan No 70	2	5	2
+Formula	EX_MGlcn71(e)	mucin-type O-glycan No 71	2	5	2
+Formula	EX_MGlcn71_rl(e)	released mucin-type O-glycan No 71	2	5	2
+Formula	EX_MGlcn74(e)	mucin-type O-glycan No 74	2	5	2
+Formula	EX_MGlcn74_rl(e)	released mucin-type O-glycan No 74	2	5	2
+Formula	EX_MGlcn75(e)	mucin-type O-glycan No 75	2	5	2
+Formula	EX_MGlcn75_rl(e)	released mucin-type O-glycan No 75	2	5	2
+Formula	EX_MGlcn76(e)	mucin-type O-glycan No 76	2	5	2
+Formula	EX_MGlcn76_rl(e)	released mucin-type O-glycan No 76	2	5	2
+Formula	EX_MGlcn77(e)	mucin-type O-glycan No 77	2	5	2
+Formula	EX_MGlcn77_rl(e)	released mucin-type O-glycan No 77	2	5	2
+Formula	EX_MGlcn78(e)	mucin-type O-glycan No 78	2	5	2
+Formula	EX_MGlcn78_rl(e)	released mucin-type O-glycan No 78	2	5	2
+Formula	EX_MGlcn79(e)	mucin-type O-glycan No 79	2	5	2
+Formula	EX_MGlcn79_rl(e)	released mucin-type O-glycan No 79	2	5	2
+Formula	EX_MGlcn80(e)	mucin-type O-glycan No 80	2	5	2
+Formula	EX_MGlcn80_rl(e)	released mucin-type O-glycan No 80	2	5	2
+Formula	EX_MGlcn81(e)	mucin-type O-glycan No 81	2	5	2
+Formula	EX_MGlcn81_rl(e)	released mucin-type O-glycan No 81	2	5	2
+Formula	EX_MGlcn82(e)	mucin-type O-glycan No 82	2	5	2
+Formula	EX_MGlcn82_rl(e)	released mucin-type O-glycan No 82	2	5	2
+Formula	EX_MGlcn83(e)	mucin-type O-glycan No 83	2	5	2
+Formula	EX_MGlcn83_rl(e)	released mucin-type O-glycan No 83	2	5	2
+Formula	EX_MGlcn84(e)	mucin-type O-glycan No 84	2	5	2
+Formula	EX_MGlcn84_rl(e)	released mucin-type O-glycan No 84	2	5	2
+Formula	EX_MGlcn85(e)	mucin-type O-glycan No 85	2	5	2
+Formula	EX_MGlcn85_rl(e)	released mucin-type O-glycan No 85	2	5	2
+Formula	EX_MGlcn86(e)	mucin-type O-glycan No 86	2	5	2
+Formula	EX_MGlcn86_rl(e)	released mucin-type O-glycan No 86	2	5	2
+Formula	EX_MGlcn87(e)	mucin-type O-glycan No 87	2	5	2
+Formula	EX_MGlcn87_rl(e)	released mucin-type O-glycan No 87	2	5	2
+Formula	EX_MGlcn89(e)	mucin-type O-glycan No 89	2	5	2
+Formula	EX_MGlcn89_rl(e)	released mucin-type O-glycan No 89	2	5	2
+Formula	EX_MGlcn90(e)	mucin-type O-glycan No 90	2	5	2
+Formula	EX_MGlcn90_rl(e)	released mucin-type O-glycan No 90	2	5	2
+Formula	EX_MGlcn91(e)	mucin-type O-glycan No 91	2	5	2
+Formula	EX_MGlcn91_rl(e)	released mucin-type O-glycan No 91	2	5	2
+Formula	EX_MGlcn92(e)	mucin-type O-glycan No 92	2	5	2
+Formula	EX_MGlcn92_rl(e)	released mucin-type O-glycan No 92	2	5	2
+Formula	EX_MGlcn93(e)	mucin-type O-glycan No 93	2	5	2
+Formula	EX_MGlcn93_rl(e)	released mucin-type O-glycan No 93	2	5	2
+Formula	EX_MGlcn94(e)	mucin-type O-glycan No 94	2	5	2
+Formula	EX_MGlcn94_rl(e)	released mucin-type O-glycan No 94	2	5	2
+Formula	EX_MGlcn95(e)	mucin-type O-glycan No 95	2	5	2
+Formula	EX_MGlcn95_rl(e)	released mucin-type O-glycan No 95	2	5	2
+Formula	EX_MGlcn96(e)	mucin-type O-glycan No 96	2	5	2
+Formula	EX_MGlcn96_rl(e)	released mucin-type O-glycan No 96	2	5	2
+Formula	EX_MGlcn97(e)	mucin-type O-glycan No 97	2	5	2
+Formula	EX_MGlcn97_rl(e)	released mucin-type O-glycan No 97	2	5	2
+Formula	EX_MGlcn98(e)	mucin-type O-glycan No 98	2	5	2
+Formula	EX_MGlcn98_rl(e)	released mucin-type O-glycan No 98	2	5	2
+Formula	EX_MGlcn99(e)	mucin-type O-glycan No 99	2	5	2
+Formula	EX_MGlcn99_rl(e)	released mucin-type O-glycan No 99	2	5	2
+Formula	EX_N_oh_phtn_glc(e)	N-Hydroxylated Phenacetin Glucuronide	2	5	2
+Formula	EX_R_6oh_warf_glc(e)	R-6-Hydroxywarfarin Glucuronate	2	5	2
+Formula	EX_R_7oh_warf_glc(e)	R-7-Hydroxy Warfarin Glucuronate	2	5	2
+Formula	EX_R_8oh_warf_glc(e)	R-8-Hydroxywarfarin Glucuronate	2	5	2
+Formula	EX_S_4oh_warf_glc(e)	S-4-Hydroxywarfarin Glucuronate	2	5	2
+Formula	EX_S_6oh_warf_glc(e)	S-6-Hydroxywarfarin Glucuronate	2	5	2
+Formula	EX_ac_amn_b_gly_glc(e)	Acetyl 4-Aminobenzoylglycine Glucuronide	2	5	2
+Formula	EX_acmp_glc(e)	Acetaminophen Glucuronide	2	5	2
+Formula	EX_acmpglu(e)	Acetaminophen glucuronide	2	5	2
+Formula	EX_alpz_4oh_glc(e)	4-Hydroxyalprazolam Glucuronide	2	5	2
+Formula	EX_alpz_aoh_glc(e)	Alpha-Hydroxyalprazolam Glucuronide	2	5	2
+Formula	EX_am14_glc(e)	Desmethylalfentanil Glucuronide (AM14 Glucuronide)	2	5	2
+Formula	EX_am1cglc(e)	AM1c-glucuronide (cyclosporine)	2	5	2
+Formula	EX_am5_glc(e)	N-(4-Hydroxyphenyl)Propanamide Glucuronide (AM5 Glucuronide)	2	5	2
+Formula	EX_am6_glc(e)	Desmethylnoralfentanil Glucuronide (AM6 Glucuronide)	2	5	2
+Formula	EX_amio_c_glc(e)	Carboxylamiodarone Glucuronide (M19)	2	5	2
+Formula	EX_amio_glc(e)	Amiodarone Glucuronide (M16)	2	5	2
+Formula	EX_amn_b_gly_glc(e)	4-Aminobenzoylglycine Glucuronide	2	5	2
+Formula	EX_amntd_m6_glc(e)	Amantadine M6 Glucuronide	2	5	2
+Formula	EX_amylopect900(e)	Amylopectin, 900 repeat units	2	5	2
+Formula	EX_arabttr(e)	Arabinotriose	2	5	4
+Formula	EX_atvacylgluc(e)	atorvastatin-acyl-glucuronide / G2	2	5	2
+Formula	EX_atvethgluc(e)	atorvastatin-ether-glucuronide -G1	2	5	2
+Formula	EX_atvlacgluc(e)	atorvastatin-lactone-ether-glucuronide / G3	2	5	2
+Formula	EX_bhpm_glc(e)	Bis-(P-Hydroxy-Phenyl)-Pyridyl-2-Methane Glucuronide	2	5	2
+Formula	EX_bilr_M10(e)	BILR M10	2	5	2
+Formula	EX_bilr_M12(e)	BILR M12	2	5	2
+Formula	EX_bilr_M15(e)	BILR M15	2	5	2
+Formula	EX_bilr_M16(e)	BILR M16	2	5	2
+Formula	EX_bsn_glc(e)	Bosentan Glucuronide	2	5	2
+Formula	EX_but(e)	butyrate	2	5	2
+Formula	EX_bz_glc(e)	Benzoic Acid Glucuronide	2	5	2
+Formula	EX_caribupglu_S(e)	S-carboxy ibuprofen glucuronide	2	5	2
+Formula	EX_cbz_glc(e)	Carbamazepine Glucuronide	2	5	2
+Formula	EX_cd6168_glc(e)	CD6168 Glucuronide	2	5	2
+Formula	EX_chlphncl_glc(e)	Chloramphenicol 3-Glucuronide	2	5	2
+Formula	EX_chor(e)	chor(e)	2	5	2
+Formula	EX_clcxb_c_glc(e)	Carboxycelecoxib Glucuronide	2	5	2
+Formula	EX_clcxb_glc(e)	Celecoxib Glucuronide	2	5	2
+Formula	EX_clobi_glc(e)	Clopidogrel Acyl-Beta-D-Glucuronide	2	5	2
+Formula	EX_core2_rl(e)	released Core 2	2	5	2
+Formula	EX_core3(e)	Core 3	2	5	2
+Formula	EX_core4(e)	Core 4	2	5	2
+Formula	EX_core6(e)	Core 6	2	5	2
+Formula	EX_cvm1gluc(e)	cerivastatin-M1-glucuronide	2	5	2
+Formula	EX_cvm23gluc(e)	cerivastatin-M23-glucuronide	2	5	2
+Formula	EX_daa_glc(e)	Deaminated Amiodarone Glucuronide (M14)	2	5	2
+Formula	EX_dcf_glc(e)	Diclofenac Acyl Glucuronide	2	5	2
+Formula	EX_ddea_glc(e)	Di-N-Desethylamiodarone Glucuronide Conjugate (DDEA_Glc)	2	5	2
+Formula	EX_des_astzl_glc(e)	Desmethylastemozole Glucuronide	2	5	2
+Formula	EX_dgchol(e)	glycochenodeoxycholate	2	5	2
+Formula	EX_digoxin_glc(e)	Digoxin 16-Glucuronide	2	5	2
+Formula	EX_dlb_glc(e)	Deleobuvir Glucuronide	2	5	2
+Formula	EX_dnpz_m11(e)	Donepezil Metabolite M11	2	5	2
+Formula	EX_dnpz_m12(e)	Donepezil Metabolite M12	2	5	2
+Formula	EX_dnpz_m13(e)	Donepezil Metabolite M13	2	5	2
+Formula	EX_dnpz_m14(e)	Donepezil Metabolite M14	2	5	2
+Formula	EX_doh_etr_glc(e)	Etravarine Dihydroxylated Glucuronide	2	5	2
+Formula	EX_doh_vcz_glc(e)	Dihydroxyvoriconazole Glucuronide	2	5	2
+Formula	EX_dxo_glc(e)	Dextrorphan O-Glucuronide	2	5	2
+Formula	EX_efv_glc(e)	Efavirenz Glucuronide	2	5	2
+Formula	EX_eltr_glc(e)	Eltrombopag Glucuronide (M2)	2	5	2
+Formula	EX_eltr_m3(e)	Eltrombopag M3 (Glucuronide Conjugate)	2	5	2
+Formula	EX_eltr_m4(e)	Eltrombopag M4 (Glucuronide Conjugate)	2	5	2
+Formula	EX_estradiolglc(e)	17beta-estradiol 3-glucosiduronic acid	2	5	2
+Formula	EX_estriolglc(e)	16-Glucuronide-estriol	2	5	2
+Formula	EX_estroneglc(e)	estrone 3-glucosiduronic acid	2	5	2
+Formula	EX_eztmb_glc(e)	Ezetimibe Glucuronide	2	5	2
+Formula	EX_f1a_rl(e)	released F1alpha antigen	2	5	2
+Formula	EX_fvsgluc(e)	fluvstatin-glucuronide	2	5	2
+Formula	EX_fvstetglu(e)	des-isopropyl-dihydro-fluvastatin-tetranor-glucuronide	2	5	2
+Formula	EX_gal1a3acgal(e)	Alpha-1,3-Galactose-N-acetylgalactosamine	2	5	2
+Formula	EX_gal1b3acgal(e)	Beta-1,3-Galactose-N-acetylgalactosamine	2	5	2
+Formula	EX_galactan(e)	Galactan (ECMDB21653)	2	5	2
+Formula	EX_gchola(e)	glycocholate	2	5	2
+Formula	EX_gltmn_glc(e)	Galantamine Glucuronide	2	5	2
+Formula	EX_glygn2(e)	glycogen, structure 2 (glycogenin-1,6-{7[1,4-Glc], 4[1,4-Glc]})	2	5	2
+Formula	EX_glygn4(e)	glycogen, structure 4 (glycogenin-1,6-{2[1,4-Glc], [1,4-Glc]})	2	5	2
+Formula	EX_glygn5(e)	glycogen, structure 5 (glycogenin-2[1,4-Glc])	2	5	2
+Formula	EX_gmfl_glc(e)	Gemfibrozil 1-O-Beta-Glucuronide	2	5	2
+Formula	EX_gmfl_mIII_glc(e)	M3 Glucuronide	2	5	2
+Formula	EX_gmfl_mII_glc(e)	M2 Glucuronide	2	5	2
+Formula	EX_gmfl_mI_glc(e)	M1 Glucuronide	2	5	2
+Formula	EX_gncore2(e)	GlcNAc-alpha-1,4-Core 2	2	5	2
+Formula	EX_gtacmp(e)	glucuronide-thiomethyl-acetaminophen conjugate	2	5	2
+Formula	EX_hst_37_diglc(e)	Hesperetin 3,7-Diglucuronide	2	5	2
+Formula	EX_hst_3_glc(e)	Hesperetin 3-O-Glucuronide (Aglycone Of Hesperidin)	2	5	2
+Formula	EX_hst_3glc_7s(e)	Hesperetin 3-O-Glucuronide 7-Sulfate	2	5	2
+Formula	EX_hst_7_glc(e)	Hesperetin 7-O-Glucuronide (Aglycone Of Hesperidin)	2	5	2
+Formula	EX_hst_7glc_3s(e)	Hesperetin 7-O-Glucuronide 3-Sulfate	2	5	2
+Formula	EX_ibupgluc(e)	ibuprofen acyl glucuronide	2	5	2
+Formula	EX_idon_L(e)	L-Idonate	2	5	3
+Formula	EX_imn_glc(e)	Indomethacin Glucuronide	2	5	2
+Formula	EX_inulin(e)	Chicory inulin, 30 monosaccharide units (29 fru, 1 glc) on average	2	5	3
+Formula	EX_inv_m1(e)	Indanyl Glucuronide M1	2	5	2
+Formula	EX_isosorbide_5mn_glc(e)	Isosorbide 5-Mononitrate 2-Beta-D-Glucuronide	2	5	2
+Formula	EX_kesto(e)	Kestose (2 fru, 1 glc inulin-type fructo-oligosaccharide)	2	5	4
+Formula	EX_kestopt(e)	Kestopentaose (4 fru, 1 glc inulin-type fructo-oligosaccharide)	2	5	4
+Formula	EX_kestottr(e)	Kestotetraose (3 fru, 1 glc inulin-type fructo-oligosaccharide)	2	5	4
+Formula	EX_kprofen_glc(e)	Ketoprofen Glucuronide	2	5	2
+Formula	EX_lactl(e)	Lactulose	2	5	3
+Formula	EX_lstn1gluc(e)	Losartan-N1-glucuronide	2	5	2
+Formula	EX_lstnm4(e)	Losartan-M4 (glucuronide derivative)	2	5	2
+Formula	EX_lstnm7(e)	Losartan-N2-glucuronide / Losartan-M7	2	5	2
+Formula	EX_mdz_glc(e)	Midazolam Glucuronide	2	5	2
+Formula	EX_mdzglc(e)	Midazolam-Glucuronide	2	5	2
+Formula	EX_miso_glc(e)	Misonidazole Glucuronide	2	5	2
+Formula	EX_mrphn_3glc(e)	Morphine 3-Glucuronide	2	5	2
+Formula	EX_mrphn_6glc(e)	Morphine 6-Glucuronide	2	5	2
+Formula	EX_mtz_glc(e)	Metronidazole Beta-D-Glucuronide	2	5	2
+Formula	EX_nsldp_m5_glc(e)	Nisoldipine (M5) Glucuronide	2	5	2
+Formula	EX_nverp_glc(e)	Norverapamil Glucuronide	2	5	2
+Formula	EX_odsm_egltmn_glc(e)	O-Desmethylepigalantamine Glucuronide	2	5	2
+Formula	EX_odsm_gltmn_glc(e)	O-Desmethylgalantamine Glucuronide	2	5	2
+Formula	EX_oh_etr_glc(e)	Etravarine Monohydroxylated Glucuronide (M7)	2	5	2
+Formula	EX_oh_pbl_glc(e)	Phenobarbital O-Glucuronide	2	5	2
+Formula	EX_phppa_glc(e)	3-(3-Hydroxyphenyl)Propionate Glucuronide	2	5	2
+Formula	EX_phtn_glc(e)	Phenacetin Glucuronide	2	5	2
+Formula	EX_prob_glc(e)	Probenecid Acyl Beta-D-Glucuronide	2	5	2
+Formula	EX_pront_glc(e)	Prontosil Glucuronide	2	5	2
+Formula	EX_propl_glc(e)	Propranolol Glucuronide	2	5	2
+Formula	EX_prx_mII_glc(e)	Paroxetine Mii Glucuronide	2	5	2
+Formula	EX_prx_mI_glc(e)	Paroxetine Mi Glucuronide	2	5	2
+Formula	EX_ptvstgluc(e)	pitavastatin-glucuronide	2	5	2
+Formula	EX_pvsgluc(e)	pravastatin glucuronide	2	5	2
+Formula	EX_r406_glc(e)	Lactam N-Glucuronide Of R406	2	5	2
+Formula	EX_r529_glc(e)	Glucuronide R529	2	5	2
+Formula	EX_regfnb_glc(e)	regorafenib-N-ß-glucuronide	2	5	2
+Formula	EX_rep_glc(e)	Repaglinide Acyl-Beta-D-Glucuronide	2	5	2
+Formula	EX_rpn_104557_cb_glc(e)	SKF 104557 Carbamyl Glucuronide	2	5	2
+Formula	EX_rpn_96990_glc(e)	SKF 96990 Glucuronide	2	5	2
+Formula	EX_rpn_oh_glc(e)	SKF 89124 Glucuronide	2	5	2
+Formula	EX_rsvgluc(e)	rosuvastatin-glucuronide	2	5	2
+Formula	EX_sch_488128(e)	SCH 488128	2	5	2
+Formula	EX_sch_57871_glc(e)	SCH 57871 Glucuronide	2	5	2
+Formula	EX_sfnd_1689_glc(e)	Nw 1689 Acyl Glucuronide	2	5	2
+Formula	EX_sftz_glc(e)	Sulfathiazole Glucuronide	2	5	2
+Formula	EX_simvgluc(e)	simvastatin-acyl-glucuronide	2	5	2
+Formula	EX_smap_glc(e)	2-Sulfamoylacetylphenol Glucuronide	2	5	2
+Formula	EX_sn38g(e)	SN38 glucuronide	2	5	2
+Formula	EX_spz_glc(e)	Sulfinpyrazone Glucuronide	2	5	2
+Formula	EX_spz_sfn_glc(e)	Sulfinpyrazone Sulfone Glucuronide	2	5	2
+Formula	EX_stg_m3(e)	Sitagliptin M3 (Ether Glucuronide Conjugate Of A Hydroxylated Derivative)	2	5	2
+Formula	EX_stg_m4(e)	Sitagliptin M4 (N-Carbomyl Glucuronide Conjugate)	2	5	2
+Formula	EX_tat(e)	N-(2-Methyl-3-Chlorophenyl)-Anthranilic Acid	2	5	2
+Formula	EX_tchola(e)	taurocholate	2	5	2
+Formula	EX_tdchola(e)	taurochenodeoxycholate	2	5	2
+Formula	EX_tgz_glc(e)	Troglitazone Glucuronide	2	5	2
+Formula	EX_tlf_a_m1(e)	N-(2-Hydroxymethyl-3-Chlorophenyl)-Anthranilic Acid	2	5	2
+Formula	EX_tlf_a_m2(e)	N-(2-Hydroxymethyl-3-Chloro-4-Hydroxyphenyl)-Anthranilic Acid	2	5	2
+Formula	EX_tlf_a_m3(e)	N-(2-Formyl-3-Chlorophenyl) Anthranilic Acid	2	5	2
+Formula	EX_tlf_a_m4(e)	N-(2-Methyl-3- Chloro-4-Hydroxyphenyl)-Anthranilic Acid	2	5	2
+Formula	EX_tlf_a_m4a(e)	Tolfenamic Acid M4A	2	5	2
+Formula	EX_tlf_a_m5(e)	N-(2-Methyl-3-Chloro-5-Hydroxyphenyl)-Anthranilic Acid	2	5	2
+Formula	EX_tlf_a_m5a(e)	Tolfenamic Acid M5A	2	5	2
+Formula	EX_tlf_a_m5b(e)	Tolfenamic Acid M5B	2	5	2
+Formula	EX_tlf_a_m6(e)	N-(2-Carboxy-3-Chlorophenyl)-Anthranilic Acid	2	5	2
+Formula	EX_tlf_a_m9(e)	N-(2-Methyl-3-Chloro-4-Metoxyphenyl)-Anthranilic Acid	2	5	2
+Formula	EX_tlms_glc(e)	Telmisartan Glucuronide	2	5	2
+Formula	EX_tolcp_ac_glc(e)	Tolcapone N-Acetyl Amino Glucuronide	2	5	2
+Formula	EX_tolcp_am_glc(e)	Tolcapone Amine Glucuronide	2	5	2
+Formula	EX_tolcp_glc(e)	Tolcapone 3-Beta-D-Glucuronide	2	5	2
+Formula	EX_tpno_1glc_4g(e)	Tempol 1-O-Glucuronide And 4-O-Glucoside	2	5	2
+Formula	EX_tpno_4glc(e)	Tempol 4-O-Glucuronide	2	5	2
+Formula	EX_tsacmgluc(e)	thiomethyl-sulphoxide-acetaminophen-glucuronide	2	5	2
+Formula	EX_xtsn(e)	xanthosine	2	5	2
+Formula	EX_34dhpha(e)	(3,4-dihydroxyphenyl)acetate	1	2.5	1
+Formula	EX_3slac(e)	3slac(e)	1	2.5	1
+Formula	EX_6slac(e)	6-Sialyllactose	1	2.5	1
+Formula	EX_Lcyst(e)	L-cysteate(1-)	1	2.5	1
+Formula	EX_MGlcn121(e)	mucin-type O-glycan No 121	1	2.5	1
+Formula	EX_MGlcn121_rl(e)	released mucin-type O-glycan No 121	1	2.5	1
+Formula	EX_MGlcn122(e)	mucin-type O-glycan No 122	1	2.5	1
+Formula	EX_MGlcn122_rl(e)	released mucin-type O-glycan No 122	1	2.5	1
+Formula	EX_MGlcn127(e)	mucin-type O-glycan No 127	1	2.5	1
+Formula	EX_MGlcn127_rl(e)	released mucin-type O-glycan No 127	1	2.5	1
+Formula	EX_MGlcn133(e)	mucin-type O-glycan No 133	1	2.5	1
+Formula	EX_MGlcn133_rl(e)	released mucin-type O-glycan No 133	1	2.5	1
+Formula	EX_MGlcn134(e)	mucin-type O-glycan No 134	1	2.5	1
+Formula	EX_MGlcn134_rl(e)	released mucin-type O-glycan No 134	1	2.5	1
+Formula	EX_MGlcn15(e)	mucin-type O-glycan No 15	1	2.5	1
+Formula	EX_MGlcn150(e)	mucin-type O-glycan No 150	1	2.5	1
+Formula	EX_MGlcn150_rl(e)	released mucin-type O-glycan No 150	1	2.5	1
+Formula	EX_MGlcn152(e)	mucin-type O-glycan No 152	1	2.5	1
+Formula	EX_MGlcn152_rl(e)	released mucin-type O-glycan No 152	1	2.5	1
+Formula	EX_MGlcn155(e)	mucin-type O-glycan No 155	1	2.5	1
+Formula	EX_MGlcn155_rl(e)	released mucin-type O-glycan No 155	1	2.5	1
+Formula	EX_MGlcn15_rl(e)	released mucin-type O-glycan No 15	1	2.5	1
+Formula	EX_MGlcn16(e)	mucin-type O-glycan No 16	1	2.5	1
+Formula	EX_MGlcn165(e)	mucin-type O-glycan No 165	1	2.5	1
+Formula	EX_MGlcn165_rl(e)	released mucin-type O-glycan No 165	1	2.5	1
+Formula	EX_MGlcn167(e)	mucin-type O-glycan No 167	1	2.5	1
+Formula	EX_MGlcn167_rl(e)	released mucin-type O-glycan No 167	1	2.5	1
+Formula	EX_MGlcn168(e)	mucin-type O-glycan No 168	1	2.5	1
+Formula	EX_MGlcn168_rl(e)	released mucin-type O-glycan No 168	1	2.5	1
+Formula	EX_MGlcn169(e)	mucin-type O-glycan No 169	1	2.5	1
+Formula	EX_MGlcn169_rl(e)	released mucin-type O-glycan No 169	1	2.5	1
+Formula	EX_MGlcn16_rl(e)	released mucin-type O-glycan No 16	1	2.5	1
+Formula	EX_MGlcn17(e)	mucin-type O-glycan No 17	1	2.5	1
+Formula	EX_MGlcn170(e)	mucin-type O-glycan No 170	1	2.5	1
+Formula	EX_MGlcn170_rl(e)	released mucin-type O-glycan No 170	1	2.5	1
+Formula	EX_MGlcn171(e)	mucin-type O-glycan No 171	1	2.5	1
+Formula	EX_MGlcn171_rl(e)	released mucin-type O-glycan No 171	1	2.5	1
+Formula	EX_MGlcn178(e)	mucin-type O-glycan No 178	1	2.5	1
+Formula	EX_MGlcn178_rl(e)	released mucin-type O-glycan No 178	1	2.5	1
+Formula	EX_MGlcn17_rl(e)	released mucin-type O-glycan No 17	1	2.5	1
+Formula	EX_MGlcn181(e)	mucin-type O-glycan No 181	1	2.5	1
+Formula	EX_MGlcn181_rl(e)	released mucin-type O-glycan No 181	1	2.5	1
+Formula	EX_MGlcn2(e)	mucin-type O-glycan No 2	1	2.5	1
+Formula	EX_MGlcn24(e)	mucin-type O-glycan No 24	1	2.5	1
+Formula	EX_MGlcn24_rl(e)	released mucin-type O-glycan No 24	1	2.5	1
+Formula	EX_MGlcn2_rl(e)	released mucin-type O-glycan No 2	1	2.5	1
+Formula	EX_MGlcn51(e)	mucin-type O-glycan No 51	1	2.5	1
+Formula	EX_MGlcn51_rl(e)	released mucin-type O-glycan No 51	1	2.5	1
+Formula	EX_MGlcn59(e)	mucin-type O-glycan No 59	1	2.5	1
+Formula	EX_MGlcn59_rl(e)	released mucin-type O-glycan No 59	1	2.5	1
+Formula	EX_MGlcn7(e)	mucin-type O-glycan No 7	1	2.5	1
+Formula	EX_MGlcn72(e)	mucin-type O-glycan No 72	1	2.5	1
+Formula	EX_MGlcn72_rl(e)	released mucin-type O-glycan No 72	1	2.5	1
+Formula	EX_MGlcn7_rl(e)	released mucin-type O-glycan No 7	1	2.5	1
+Formula	EX_MGlcn9(e)	mucin-type O-glycan No 9	1	2.5	1
+Formula	EX_MGlcn9_rl(e)	released mucin-type O-glycan No 9	1	2.5	1
+Formula	EX_Tn_antigen(e)	Tn antigen	1	2.5	1
+Formula	EX_abt(e)	L-arabinitol	1	2.5	1
+Formula	EX_agal1b3agal(e)	Beta-1,3-N,N-diacetylgalactosamine	1	2.5	1
+Formula	EX_agam1b3agal(e)	Beta-1,3-N-acetylglucosamine-N-acetylgalactosamine	1	2.5	1
+Formula	EX_agam1b6agal(e)	Beta-1,6-N-acetylglucosamine-N-acetylgalactosamine	1	2.5	1
+Formula	EX_amet(e)	S-Adenosyl-L-methionine	1	2.5	1
+Formula	EX_arabinoxyl(e)	Arabinoxylan	1	2.5	1
+Formula	EX_bz(e)	benzoate	1	2.5	1
+Formula	EX_chlphncl(e)	Chloramphenicol	1	2.5	1
+Formula	EX_core4_rl(e)	released Core 4	1	2.5	1
+Formula	EX_core5(e)	Core 5	1	2.5	1
+Formula	EX_core7(e)	Core 7	1	2.5	1
+Formula	EX_crn(e)	L-Carnitine	1	2.5	1
+Formula	EX_czp(e)	Clonazepam	1	2.5	1
+Formula	EX_dmso(e)	Dimethyl sulfoxide	1	2.5	1
+Formula	EX_dpcoa(e)	Dephospho-CoA	1	2.5	2
+Formula	EX_dsT_antigen(e)	disialyl-T antigen	1	2.5	1
+Formula	EX_dslac(e)	Disialyllactose	1	2.5	1
+Formula	EX_dslacnttr(e)	Disialyllacto-N-tetraose	1	2.5	1
+Formula	EX_ethrtl(e)	Erythritol	1	2.5	1
+Formula	EX_galmannan(e)	Carob galactomannan, Gal:Man ratio 22/78. 220 gal, 780 man assumed	1	2.5	1
+Formula	EX_galt(e)	galactitol	1	2.5	1
+Formula	EX_glcmannan(e)	Konjac glucomannan, MW 77,500 (PMID:17962981), Man:Glc ~ 2:1. -> 286 man, 143 glc_D	1	2.5	1
+Formula	EX_glyclt(e)	glycolate	1	2.5	1
+Formula	EX_gncore1(e)	GlcNAc-alpha-1,4-Core 1	1	2.5	1
+Formula	EX_gncore2_rl(e)	released GlcNAc-alpha-1,4-Core 2	1	2.5	1
+Formula	EX_h2(e)	Hydrogen	1	2.5	1
+Formula	EX_h2s(e)	Hydrogen sulfide	1	2.5	1
+Formula	EX_hexs(e)	hexanesulfonate	1	2.5	1
+Formula	EX_inost(e)	myo-inositol	1	2.5	1
+Formula	EX_lacndfucpt_ii(e)	Lacto-N-difucopentaose II	1	2.5	1
+Formula	EX_lacnfucpt_i(e)	lacnfucpt_i(e)	1	2.5	1
+Formula	EX_lacnfucpt_ii(e)	Lacto-N-fucopentaose II	1	2.5	1
+Formula	EX_lacnfucpt_iii(e)	Lacto-N-fucopentaose III	1	2.5	1
+Formula	EX_lacnfucpt_v(e)	Lacto-N-fucopentaose V	1	2.5	1
+Formula	EX_lacnhx(e)	lacnhx(e)	1	2.5	1
+Formula	EX_lacnnttr(e)	lacnnttr(e)	1	2.5	1
+Formula	EX_lntri_i(e)	Lacto-N-triose I	1	2.5	1
+Formula	EX_lntri_ii(e)	lntri_ii(e)	1	2.5	1
+Formula	EX_naclacn(e)	N-acetyllactosamine	1	2.5	1
+Formula	EX_nzp(e)	Nitrazepam, Benzalin, Neozepam	1	2.5	1
+Formula	EX_oxa(e)	oxalate(2-)	1	2.5	1
+Formula	EX_ppal(e)	Propanal	1	2.5	1
+Formula	EX_pront(e)	Prontosil	1	2.5	1
+Formula	EX_ptrc(e)	Putrescine	1	2.5	1
+Formula	EX_sT_antigen(e)	sialyl-T antigen	1	2.5	1
+Formula	EX_sTn_antigen(e)	sialyl-Tn antigen	1	2.5	1
+Formula	EX_sanilamide(e)	Sulfanilamide	1	2.5	1
+Formula	EX_skm(e)	Shikimate	1	2.5	2
+Formula	EX_sulfac(e)	sulfoacetate	1	2.5	1
+Formula	EX_thym(e)	Thymine	1	2.5	1
+Formula	EX_urea(e)	Urea	1	2.5	1
+Formula	EX_xylan(e)	Oat spelt xylan, MW 79200 (DOI: 10.1002/masy.200551405) = 528 xyl_D	1	2.5	1
+Formula	EX_xylottr(e)	Xylooligosaccharide, xylotetraose	1	2.5	1
+Formula	EX_xylt(e)	xylitol	1	2.5	1

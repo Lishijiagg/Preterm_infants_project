@@ -1,0 +1,351 @@
+rep	ID	code	pro	hmo_pro	rep_lab	strain	ratio	diff
+	NP_28	PRO_REU	42	42	rep0	Limosilactobacillus reuteri	1	0
+	NP_28	PRO_BB12	151	136	rep0	Bifidobacterium animalis subsp. lactis BB-12	0.900662251655629	-15
+	NP_28	PRO_LGG	263	265	rep0	Lacticaseibacillus rhamnosus GG	1.00760456273764	2
+	NP_28	PRO_FER	200	205	rep0	Limosilactobacillus fermentum	1.025	5
+	NP_28	PRO_CBU	161	168	rep0	Clostridium butyricum	1.04347826086957	7
+	NP_28	PRO_BINF	109	176	rep0	Bifidobacterium longum subsp. infantis	1.61467889908257	67
+	NP_28	PRO_BBIF	107	190	rep0	Bifidobacterium bifidum	1.77570093457944	83
+	NP_45	PRO_REU	41	39	rep0	Limosilactobacillus reuteri	0.951219512195122	-2
+	NP_45	PRO_BB12	150	144	rep0	Bifidobacterium animalis subsp. lactis BB-12	0.96	-6
+	NP_45	PRO_LGG	142	142	rep0	Lacticaseibacillus rhamnosus GG	1	0
+	NP_45	PRO_FER	185	191	rep0	Limosilactobacillus fermentum	1.03243243243243	6
+	NP_45	PRO_CBU	231	241	rep0	Clostridium butyricum	1.04329004329004	10
+	NP_45	PRO_BINF	104	147	rep0	Bifidobacterium longum subsp. infantis	1.41346153846154	43
+	NP_45	PRO_BBIF	126	169	rep0	Bifidobacterium bifidum	1.34126984126984	43
+	NP_40	PRO_REU	32	33	rep0	Limosilactobacillus reuteri	1.03125	1
+	NP_40	PRO_BB12	116	117	rep0	Bifidobacterium animalis subsp. lactis BB-12	1.00862068965517	1
+	NP_40	PRO_LGG	146	120	rep0	Lacticaseibacillus rhamnosus GG	0.821917808219178	-26
+	NP_40	PRO_FER	200	206	rep0	Limosilactobacillus fermentum	1.03	6
+	NP_40	PRO_CBU	120	139	rep0	Clostridium butyricum	1.15833333333333	19
+	NP_40	PRO_BINF	108	159	rep0	Bifidobacterium longum subsp. infantis	1.47222222222222	51
+	NP_40	PRO_BBIF	96	164	rep0	Bifidobacterium bifidum	1.70833333333333	68
+	NP_44	PRO_REU	31	27	rep0	Limosilactobacillus reuteri	0.870967741935484	-4
+	NP_44	PRO_BB12	137	133	rep0	Bifidobacterium animalis subsp. lactis BB-12	0.970802919708029	-4
+	NP_44	PRO_LGG	180	179	rep0	Lacticaseibacillus rhamnosus GG	0.994444444444444	-1
+	NP_44	PRO_FER	226	227	rep0	Limosilactobacillus fermentum	1.00442477876106	1
+	NP_44	PRO_CBU	182	174	rep0	Clostridium butyricum	0.956043956043956	-8
+	NP_44	PRO_BINF	113	173	rep0	Bifidobacterium longum subsp. infantis	1.53097345132743	60
+	NP_44	PRO_BBIF	110	160	rep0	Bifidobacterium bifidum	1.45454545454545	50
+	NP_38	PRO_REU	44	39	rep0	Limosilactobacillus reuteri	0.886363636363636	-5
+	NP_38	PRO_BB12	223	237	rep0	Bifidobacterium animalis subsp. lactis BB-12	1.0627802690583	14
+	NP_38	PRO_LGG	149	157	rep0	Lacticaseibacillus rhamnosus GG	1.05369127516779	8
+	NP_38	PRO_FER	203	208	rep0	Limosilactobacillus fermentum	1.02463054187192	5
+	NP_38	PRO_CBU	296	265	rep0	Clostridium butyricum	0.89527027027027	-31
+	NP_38	PRO_BINF	108	185	rep0	Bifidobacterium longum subsp. infantis	1.71296296296296	77
+	NP_38	PRO_BBIF	140	222	rep0	Bifidobacterium bifidum	1.58571428571429	82
+	SP_2	PRO_REU	35	35	rep0	Limosilactobacillus reuteri	1	0
+	SP_2	PRO_BB12	166	168	rep0	Bifidobacterium animalis subsp. lactis BB-12	1.01204819277108	2
+	SP_2	PRO_LGG	248	244	rep0	Lacticaseibacillus rhamnosus GG	0.983870967741935	-4
+	SP_2	PRO_FER	156	145	rep0	Limosilactobacillus fermentum	0.92948717948718	-11
+	SP_2	PRO_CBU	141	151	rep0	Clostridium butyricum	1.0709219858156	10
+	SP_2	PRO_BINF	88	127	rep0	Bifidobacterium longum subsp. infantis	1.44318181818182	39
+	SP_2	PRO_BBIF	121	192	rep0	Bifidobacterium bifidum	1.58677685950413	71
+	SP_21	PRO_REU	36	38	rep0	Limosilactobacillus reuteri	1.05555555555556	2
+	SP_21	PRO_BB12	194	184	rep0	Bifidobacterium animalis subsp. lactis BB-12	0.948453608247423	-10
+	SP_21	PRO_LGG	152	144	rep0	Lacticaseibacillus rhamnosus GG	0.947368421052632	-8
+	SP_21	PRO_FER	185	197	rep0	Limosilactobacillus fermentum	1.06486486486486	12
+	SP_21	PRO_CBU	161	160	rep0	Clostridium butyricum	0.993788819875776	-1
+	SP_21	PRO_BINF	74	136	rep0	Bifidobacterium longum subsp. infantis	1.83783783783784	62
+	SP_21	PRO_BBIF	101	260	rep0	Bifidobacterium bifidum	2.57425742574257	159
+	SP_10	PRO_REU	35	36	rep0	Limosilactobacillus reuteri	1.02857142857143	1
+	SP_10	PRO_BB12	123	120	rep0	Bifidobacterium animalis subsp. lactis BB-12	0.975609756097561	-3
+	SP_10	PRO_LGG	155	155	rep0	Lacticaseibacillus rhamnosus GG	1	0
+	SP_10	PRO_FER	263	242	rep0	Limosilactobacillus fermentum	0.920152091254753	-21
+	SP_10	PRO_CBU	111	112	rep0	Clostridium butyricum	1.00900900900901	1
+	SP_10	PRO_BINF	90	134	rep0	Bifidobacterium longum subsp. infantis	1.48888888888889	44
+	SP_10	PRO_BBIF	114	151	rep0	Bifidobacterium bifidum	1.32456140350877	37
+	SP_4	PRO_REU	36	36	rep0	Limosilactobacillus reuteri	1	0
+	SP_4	PRO_BB12	168	161	rep0	Bifidobacterium animalis subsp. lactis BB-12	0.958333333333333	-7
+	SP_4	PRO_LGG	127	123	rep0	Lacticaseibacillus rhamnosus GG	0.968503937007874	-4
+	SP_4	PRO_FER	183	201	rep0	Limosilactobacillus fermentum	1.09836065573771	18
+	SP_4	PRO_CBU	222	236	rep0	Clostridium butyricum	1.06306306306306	14
+	SP_4	PRO_BINF	108	118	rep0	Bifidobacterium longum subsp. infantis	1.09259259259259	10
+	SP_4	PRO_BBIF	128	200	rep0	Bifidobacterium bifidum	1.5625	72
+	SP_11	PRO_REU	80	73	rep0	Limosilactobacillus reuteri	0.9125	-7
+	SP_11	PRO_BB12	354	315	rep0	Bifidobacterium animalis subsp. lactis BB-12	0.889830508474576	-39
+	SP_11	PRO_LGG	202	201	rep0	Lacticaseibacillus rhamnosus GG	0.995049504950495	-1
+	SP_11	PRO_FER	177	180	rep0	Limosilactobacillus fermentum	1.01694915254237	3
+	SP_11	PRO_CBU	181	185	rep0	Clostridium butyricum	1.02209944751381	4
+	SP_11	PRO_BINF	135	230	rep0	Bifidobacterium longum subsp. infantis	1.7037037037037	95
+	SP_11	PRO_BBIF	127	216	rep0	Bifidobacterium bifidum	1.7007874015748	89
+_s1	NP_28	PRO_REU	33	34	rep1	Limosilactobacillus reuteri	1.03030303030303	1
+_s1	NP_28	PRO_BB12	133	136	rep1	Bifidobacterium animalis subsp. lactis BB-12	1.02255639097744	3
+_s1	NP_28	PRO_LGG	172	166	rep1	Lacticaseibacillus rhamnosus GG	0.965116279069767	-6
+_s1	NP_28	PRO_FER	251	245	rep1	Limosilactobacillus fermentum	0.97609561752988	-6
+_s1	NP_28	PRO_CBU	212	240	rep1	Clostridium butyricum	1.13207547169811	28
+_s1	NP_28	PRO_BINF	99	148	rep1	Bifidobacterium longum subsp. infantis	1.4949494949495	49
+_s1	NP_28	PRO_BBIF	119	198	rep1	Bifidobacterium bifidum	1.66386554621849	79
+_s1	NP_45	PRO_REU	44	58	rep1	Limosilactobacillus reuteri	1.31818181818182	14
+_s1	NP_45	PRO_BB12	150	161	rep1	Bifidobacterium animalis subsp. lactis BB-12	1.07333333333333	11
+_s1	NP_45	PRO_LGG	237	230	rep1	Lacticaseibacillus rhamnosus GG	0.970464135021097	-7
+_s1	NP_45	PRO_FER	199	190	rep1	Limosilactobacillus fermentum	0.954773869346734	-9
+_s1	NP_45	PRO_CBU	205	197	rep1	Clostridium butyricum	0.960975609756098	-8
+_s1	NP_45	PRO_BINF	116	210	rep1	Bifidobacterium longum subsp. infantis	1.81034482758621	94
+_s1	NP_45	PRO_BBIF	102	172	rep1	Bifidobacterium bifidum	1.68627450980392	70
+_s1	NP_40	PRO_REU	26	24	rep1	Limosilactobacillus reuteri	0.923076923076923	-2
+_s1	NP_40	PRO_BB12	102	105	rep1	Bifidobacterium animalis subsp. lactis BB-12	1.02941176470588	3
+_s1	NP_40	PRO_LGG	110	109	rep1	Lacticaseibacillus rhamnosus GG	0.990909090909091	-1
+_s1	NP_40	PRO_FER	106	112	rep1	Limosilactobacillus fermentum	1.05660377358491	6
+_s1	NP_40	PRO_CBU	145	150	rep1	Clostridium butyricum	1.03448275862069	5
+_s1	NP_40	PRO_BINF	99	158	rep1	Bifidobacterium longum subsp. infantis	1.5959595959596	59
+_s1	NP_40	PRO_BBIF	98	142	rep1	Bifidobacterium bifidum	1.44897959183673	44
+_s1	NP_44	PRO_REU	38	32	rep1	Limosilactobacillus reuteri	0.842105263157895	-6
+_s1	NP_44	PRO_BB12	216	191	rep1	Bifidobacterium animalis subsp. lactis BB-12	0.884259259259259	-25
+_s1	NP_44	PRO_LGG	140	151	rep1	Lacticaseibacillus rhamnosus GG	1.07857142857143	11
+_s1	NP_44	PRO_FER	166	163	rep1	Limosilactobacillus fermentum	0.981927710843373	-3
+_s1	NP_44	PRO_CBU	187	180	rep1	Clostridium butyricum	0.962566844919786	-7
+_s1	NP_44	PRO_BINF	114	204	rep1	Bifidobacterium longum subsp. infantis	1.78947368421053	90
+_s1	NP_44	PRO_BBIF	128	184	rep1	Bifidobacterium bifidum	1.4375	56
+_s1	NP_38	PRO_REU	42	43	rep1	Limosilactobacillus reuteri	1.02380952380952	1
+_s1	NP_38	PRO_BB12	165	158	rep1	Bifidobacterium animalis subsp. lactis BB-12	0.957575757575758	-7
+_s1	NP_38	PRO_LGG	128	123	rep1	Lacticaseibacillus rhamnosus GG	0.9609375	-5
+_s1	NP_38	PRO_FER	142	129	rep1	Limosilactobacillus fermentum	0.908450704225352	-13
+_s1	NP_38	PRO_CBU	282	258	rep1	Clostridium butyricum	0.914893617021277	-24
+_s1	NP_38	PRO_BINF	102	167	rep1	Bifidobacterium longum subsp. infantis	1.63725490196078	65
+_s1	NP_38	PRO_BBIF	111	140	rep1	Bifidobacterium bifidum	1.26126126126126	29
+_s1	SP_2	PRO_REU	38	38	rep1	Limosilactobacillus reuteri	1	0
+_s1	SP_2	PRO_BB12	160	172	rep1	Bifidobacterium animalis subsp. lactis BB-12	1.075	12
+_s1	SP_2	PRO_LGG	179	205	rep1	Lacticaseibacillus rhamnosus GG	1.14525139664804	26
+_s1	SP_2	PRO_FER	122	107	rep1	Limosilactobacillus fermentum	0.877049180327869	-15
+_s1	SP_2	PRO_CBU	227	219	rep1	Clostridium butyricum	0.964757709251101	-8
+_s1	SP_2	PRO_BINF	100	189	rep1	Bifidobacterium longum subsp. infantis	1.89	89
+_s1	SP_2	PRO_BBIF	109	136	rep1	Bifidobacterium bifidum	1.24770642201835	27
+_s1	SP_21	PRO_REU	41	40	rep1	Limosilactobacillus reuteri	0.975609756097561	-1
+_s1	SP_21	PRO_BB12	144	150	rep1	Bifidobacterium animalis subsp. lactis BB-12	1.04166666666667	6
+_s1	SP_21	PRO_LGG	211	212	rep1	Lacticaseibacillus rhamnosus GG	1.00473933649289	1
+_s1	SP_21	PRO_FER	242	223	rep1	Limosilactobacillus fermentum	0.921487603305785	-19
+_s1	SP_21	PRO_CBU	237	222	rep1	Clostridium butyricum	0.936708860759494	-15
+_s1	SP_21	PRO_BINF	95	135	rep1	Bifidobacterium longum subsp. infantis	1.42105263157895	40
+_s1	SP_21	PRO_BBIF	90	151	rep1	Bifidobacterium bifidum	1.67777777777778	61
+_s1	SP_10	PRO_REU	37	36	rep1	Limosilactobacillus reuteri	0.972972972972973	-1
+_s1	SP_10	PRO_BB12	235	231	rep1	Bifidobacterium animalis subsp. lactis BB-12	0.982978723404255	-4
+_s1	SP_10	PRO_LGG	285	274	rep1	Lacticaseibacillus rhamnosus GG	0.96140350877193	-11
+_s1	SP_10	PRO_FER	166	163	rep1	Limosilactobacillus fermentum	0.981927710843373	-3
+_s1	SP_10	PRO_CBU	133	149	rep1	Clostridium butyricum	1.1203007518797	16
+_s1	SP_10	PRO_BINF	107	151	rep1	Bifidobacterium longum subsp. infantis	1.41121495327103	44
+_s1	SP_10	PRO_BBIF	158	242	rep1	Bifidobacterium bifidum	1.53164556962025	84
+_s1	SP_4	PRO_REU	48	53	rep1	Limosilactobacillus reuteri	1.10416666666667	5
+_s1	SP_4	PRO_BB12	226	240	rep1	Bifidobacterium animalis subsp. lactis BB-12	1.06194690265487	14
+_s1	SP_4	PRO_LGG	191	186	rep1	Lacticaseibacillus rhamnosus GG	0.973821989528796	-5
+_s1	SP_4	PRO_FER	163	165	rep1	Limosilactobacillus fermentum	1.01226993865031	2
+_s1	SP_4	PRO_CBU	165	183	rep1	Clostridium butyricum	1.10909090909091	18
+_s1	SP_4	PRO_BINF	123	166	rep1	Bifidobacterium longum subsp. infantis	1.34959349593496	43
+_s1	SP_4	PRO_BBIF	119	152	rep1	Bifidobacterium bifidum	1.27731092436975	33
+_s1	SP_11	PRO_REU	65	44	rep1	Limosilactobacillus reuteri	0.676923076923077	-21
+_s1	SP_11	PRO_BB12	250	233	rep1	Bifidobacterium animalis subsp. lactis BB-12	0.932	-17
+_s1	SP_11	PRO_LGG	166	170	rep1	Lacticaseibacillus rhamnosus GG	1.02409638554217	4
+_s1	SP_11	PRO_FER	229	214	rep1	Limosilactobacillus fermentum	0.934497816593886	-15
+_s1	SP_11	PRO_CBU	197	199	rep1	Clostridium butyricum	1.01015228426396	2
+_s1	SP_11	PRO_BINF	99	165	rep1	Bifidobacterium longum subsp. infantis	1.66666666666667	66
+_s1	SP_11	PRO_BBIF	108	278	rep1	Bifidobacterium bifidum	2.57407407407407	170
+_s2	NP_28	PRO_REU	39	38	rep2	Limosilactobacillus reuteri	0.974358974358974	-1
+_s2	NP_28	PRO_BB12	184	192	rep2	Bifidobacterium animalis subsp. lactis BB-12	1.04347826086957	8
+_s2	NP_28	PRO_LGG	140	139	rep2	Lacticaseibacillus rhamnosus GG	0.992857142857143	-1
+_s2	NP_28	PRO_FER	126	123	rep2	Limosilactobacillus fermentum	0.976190476190476	-3
+_s2	NP_28	PRO_CBU	249	245	rep2	Clostridium butyricum	0.983935742971888	-4
+_s2	NP_28	PRO_BINF	103	174	rep2	Bifidobacterium longum subsp. infantis	1.68932038834951	71
+_s2	NP_28	PRO_BBIF	57	152	rep2	Bifidobacterium bifidum	2.66666666666667	95
+_s2	NP_45	PRO_REU	36	34	rep2	Limosilactobacillus reuteri	0.944444444444444	-2
+_s2	NP_45	PRO_BB12	167	149	rep2	Bifidobacterium animalis subsp. lactis BB-12	0.892215568862275	-18
+_s2	NP_45	PRO_LGG	160	171	rep2	Lacticaseibacillus rhamnosus GG	1.06875	11
+_s2	NP_45	PRO_FER	256	242	rep2	Limosilactobacillus fermentum	0.9453125	-14
+_s2	NP_45	PRO_CBU	162	163	rep2	Clostridium butyricum	1.00617283950617	1
+_s2	NP_45	PRO_BINF	109	148	rep2	Bifidobacterium longum subsp. infantis	1.35779816513761	39
+_s2	NP_45	PRO_BBIF	75	205	rep2	Bifidobacterium bifidum	2.73333333333333	130
+_s2	NP_40	PRO_REU	42	44	rep2	Limosilactobacillus reuteri	1.04761904761905	2
+_s2	NP_40	PRO_BB12	297	288	rep2	Bifidobacterium animalis subsp. lactis BB-12	0.96969696969697	-9
+_s2	NP_40	PRO_LGG	143	130	rep2	Lacticaseibacillus rhamnosus GG	0.909090909090909	-13
+_s2	NP_40	PRO_FER	258	262	rep2	Limosilactobacillus fermentum	1.01550387596899	4
+_s2	NP_40	PRO_CBU	240	248	rep2	Clostridium butyricum	1.03333333333333	8
+_s2	NP_40	PRO_BINF	111	233	rep2	Bifidobacterium longum subsp. infantis	2.0990990990991	122
+_s2	NP_40	PRO_BBIF	112	179	rep2	Bifidobacterium bifidum	1.59821428571429	67
+_s2	NP_44	PRO_REU	37	34	rep2	Limosilactobacillus reuteri	0.918918918918919	-3
+_s2	NP_44	PRO_BB12	102	100	rep2	Bifidobacterium animalis subsp. lactis BB-12	0.980392156862745	-2
+_s2	NP_44	PRO_LGG	178	151	rep2	Lacticaseibacillus rhamnosus GG	0.848314606741573	-27
+_s2	NP_44	PRO_FER	99	102	rep2	Limosilactobacillus fermentum	1.03030303030303	3
+_s2	NP_44	PRO_CBU	116	122	rep2	Clostridium butyricum	1.05172413793103	6
+_s2	NP_44	PRO_BINF	69	114	rep2	Bifidobacterium longum subsp. infantis	1.65217391304348	45
+_s2	NP_44	PRO_BBIF	57	97	rep2	Bifidobacterium bifidum	1.70175438596491	40
+_s2	NP_38	PRO_REU	49	47	rep2	Limosilactobacillus reuteri	0.959183673469388	-2
+_s2	NP_38	PRO_BB12	278	242	rep2	Bifidobacterium animalis subsp. lactis BB-12	0.870503597122302	-36
+_s2	NP_38	PRO_LGG	183	178	rep2	Lacticaseibacillus rhamnosus GG	0.972677595628415	-5
+_s2	NP_38	PRO_FER	245	225	rep2	Limosilactobacillus fermentum	0.918367346938776	-20
+_s2	NP_38	PRO_CBU	191	202	rep2	Clostridium butyricum	1.05759162303665	11
+_s2	NP_38	PRO_BINF	125	176	rep2	Bifidobacterium longum subsp. infantis	1.408	51
+_s2	NP_38	PRO_BBIF	122	138	rep2	Bifidobacterium bifidum	1.13114754098361	16
+_s2	SP_2	PRO_REU	30	30	rep2	Limosilactobacillus reuteri	1	0
+_s2	SP_2	PRO_BB12	209	196	rep2	Bifidobacterium animalis subsp. lactis BB-12	0.937799043062201	-13
+_s2	SP_2	PRO_LGG	133	134	rep2	Lacticaseibacillus rhamnosus GG	1.00751879699248	1
+_s2	SP_2	PRO_FER	193	200	rep2	Limosilactobacillus fermentum	1.03626943005181	7
+_s2	SP_2	PRO_CBU	195	216	rep2	Clostridium butyricum	1.10769230769231	21
+_s2	SP_2	PRO_BINF	109	160	rep2	Bifidobacterium longum subsp. infantis	1.46788990825688	51
+_s2	SP_2	PRO_BBIF	113	149	rep2	Bifidobacterium bifidum	1.31858407079646	36
+_s2	SP_21	PRO_REU	32	29	rep2	Limosilactobacillus reuteri	0.90625	-3
+_s2	SP_21	PRO_BB12	140	150	rep2	Bifidobacterium animalis subsp. lactis BB-12	1.07142857142857	10
+_s2	SP_21	PRO_LGG	117	121	rep2	Lacticaseibacillus rhamnosus GG	1.03418803418803	4
+_s2	SP_21	PRO_FER	115	97	rep2	Limosilactobacillus fermentum	0.843478260869565	-18
+_s2	SP_21	PRO_CBU	108	101	rep2	Clostridium butyricum	0.935185185185185	-7
+_s2	SP_21	PRO_BINF	71	113	rep2	Bifidobacterium longum subsp. infantis	1.59154929577465	42
+_s2	SP_21	PRO_BBIF	78	135	rep2	Bifidobacterium bifidum	1.73076923076923	57
+_s2	SP_10	PRO_REU	28	32	rep2	Limosilactobacillus reuteri	1.14285714285714	4
+_s2	SP_10	PRO_BB12	120	125	rep2	Bifidobacterium animalis subsp. lactis BB-12	1.04166666666667	5
+_s2	SP_10	PRO_LGG	144	142	rep2	Lacticaseibacillus rhamnosus GG	0.986111111111111	-2
+_s2	SP_10	PRO_FER	114	113	rep2	Limosilactobacillus fermentum	0.991228070175439	-1
+_s2	SP_10	PRO_CBU	183	184	rep2	Clostridium butyricum	1.00546448087432	1
+_s2	SP_10	PRO_BINF	86	109	rep2	Bifidobacterium longum subsp. infantis	1.26744186046512	23
+_s2	SP_10	PRO_BBIF	66	104	rep2	Bifidobacterium bifidum	1.57575757575758	38
+_s2	SP_4	PRO_REU	59	48	rep2	Limosilactobacillus reuteri	0.813559322033898	-11
+_s2	SP_4	PRO_BB12	215	194	rep2	Bifidobacterium animalis subsp. lactis BB-12	0.902325581395349	-21
+_s2	SP_4	PRO_LGG	191	203	rep2	Lacticaseibacillus rhamnosus GG	1.06282722513089	12
+_s2	SP_4	PRO_FER	182	166	rep2	Limosilactobacillus fermentum	0.912087912087912	-16
+_s2	SP_4	PRO_CBU	256	245	rep2	Clostridium butyricum	0.95703125	-11
+_s2	SP_4	PRO_BINF	87	110	rep2	Bifidobacterium longum subsp. infantis	1.26436781609195	23
+_s2	SP_4	PRO_BBIF	129	163	rep2	Bifidobacterium bifidum	1.26356589147287	34
+_s2	SP_11	PRO_REU	63	45	rep2	Limosilactobacillus reuteri	0.714285714285714	-18
+_s2	SP_11	PRO_BB12	247	252	rep2	Bifidobacterium animalis subsp. lactis BB-12	1.02024291497976	5
+_s2	SP_11	PRO_LGG	239	229	rep2	Lacticaseibacillus rhamnosus GG	0.9581589958159	-10
+_s2	SP_11	PRO_FER	196	192	rep2	Limosilactobacillus fermentum	0.979591836734694	-4
+_s2	SP_11	PRO_CBU	236	242	rep2	Clostridium butyricum	1.02542372881356	6
+_s2	SP_11	PRO_BINF	117	180	rep2	Bifidobacterium longum subsp. infantis	1.53846153846154	63
+_s2	SP_11	PRO_BBIF	168	280	rep2	Bifidobacterium bifidum	1.66666666666667	112
+_s3	NP_28	PRO_REU	38	44	rep3	Limosilactobacillus reuteri	1.15789473684211	6
+_s3	NP_28	PRO_BB12	133	141	rep3	Bifidobacterium animalis subsp. lactis BB-12	1.06015037593985	8
+_s3	NP_28	PRO_LGG	224	192	rep3	Lacticaseibacillus rhamnosus GG	0.857142857142857	-32
+_s3	NP_28	PRO_FER	173	169	rep3	Limosilactobacillus fermentum	0.976878612716763	-4
+_s3	NP_28	PRO_CBU	158	147	rep3	Clostridium butyricum	0.930379746835443	-11
+_s3	NP_28	PRO_BINF	103	210	rep3	Bifidobacterium longum subsp. infantis	2.03883495145631	107
+_s3	NP_28	PRO_BBIF	112	172	rep3	Bifidobacterium bifidum	1.53571428571429	60
+_s3	NP_45	PRO_REU	32	33	rep3	Limosilactobacillus reuteri	1.03125	1
+_s3	NP_45	PRO_BB12	137	143	rep3	Bifidobacterium animalis subsp. lactis BB-12	1.04379562043796	6
+_s3	NP_45	PRO_LGG	198	198	rep3	Lacticaseibacillus rhamnosus GG	1	0
+_s3	NP_45	PRO_FER	165	151	rep3	Limosilactobacillus fermentum	0.915151515151515	-14
+_s3	NP_45	PRO_CBU	170	155	rep3	Clostridium butyricum	0.911764705882353	-15
+_s3	NP_45	PRO_BINF	97	124	rep3	Bifidobacterium longum subsp. infantis	1.27835051546392	27
+_s3	NP_45	PRO_BBIF	100	146	rep3	Bifidobacterium bifidum	1.46	46
+_s3	NP_40	PRO_REU	32	35	rep3	Limosilactobacillus reuteri	1.09375	3
+_s3	NP_40	PRO_BB12	120	114	rep3	Bifidobacterium animalis subsp. lactis BB-12	0.95	-6
+_s3	NP_40	PRO_LGG	146	145	rep3	Lacticaseibacillus rhamnosus GG	0.993150684931507	-1
+_s3	NP_40	PRO_FER	144	159	rep3	Limosilactobacillus fermentum	1.10416666666667	15
+_s3	NP_40	PRO_CBU	196	185	rep3	Clostridium butyricum	0.943877551020408	-11
+_s3	NP_40	PRO_BINF	52	139	rep3	Bifidobacterium longum subsp. infantis	2.67307692307692	87
+_s3	NP_40	PRO_BBIF	62	117	rep3	Bifidobacterium bifidum	1.88709677419355	55
+_s3	NP_44	PRO_REU	31	33	rep3	Limosilactobacillus reuteri	1.06451612903226	2
+_s3	NP_44	PRO_BB12	168	171	rep3	Bifidobacterium animalis subsp. lactis BB-12	1.01785714285714	3
+_s3	NP_44	PRO_LGG	137	138	rep3	Lacticaseibacillus rhamnosus GG	1.00729927007299	1
+_s3	NP_44	PRO_FER	165	169	rep3	Limosilactobacillus fermentum	1.02424242424242	4
+_s3	NP_44	PRO_CBU	118	101	rep3	Clostridium butyricum	0.855932203389831	-17
+_s3	NP_44	PRO_BINF	78	117	rep3	Bifidobacterium longum subsp. infantis	1.5	39
+_s3	NP_44	PRO_BBIF	83	118	rep3	Bifidobacterium bifidum	1.42168674698795	35
+_s3	NP_38	PRO_REU	46	50	rep3	Limosilactobacillus reuteri	1.08695652173913	4
+_s3	NP_38	PRO_BB12	219	233	rep3	Bifidobacterium animalis subsp. lactis BB-12	1.06392694063927	14
+_s3	NP_38	PRO_LGG	208	213	rep3	Lacticaseibacillus rhamnosus GG	1.02403846153846	5
+_s3	NP_38	PRO_FER	194	197	rep3	Limosilactobacillus fermentum	1.01546391752577	3
+_s3	NP_38	PRO_CBU	211	194	rep3	Clostridium butyricum	0.919431279620853	-17
+_s3	NP_38	PRO_BINF	98	133	rep3	Bifidobacterium longum subsp. infantis	1.35714285714286	35
+_s3	NP_38	PRO_BBIF	128	172	rep3	Bifidobacterium bifidum	1.34375	44
+_s3	SP_2	PRO_REU	34	33	rep3	Limosilactobacillus reuteri	0.970588235294118	-1
+_s3	SP_2	PRO_BB12	160	146	rep3	Bifidobacterium animalis subsp. lactis BB-12	0.9125	-14
+_s3	SP_2	PRO_LGG	180	174	rep3	Lacticaseibacillus rhamnosus GG	0.966666666666667	-6
+_s3	SP_2	PRO_FER	166	167	rep3	Limosilactobacillus fermentum	1.00602409638554	1
+_s3	SP_2	PRO_CBU	289	277	rep3	Clostridium butyricum	0.958477508650519	-12
+_s3	SP_2	PRO_BINF	128	181	rep3	Bifidobacterium longum subsp. infantis	1.4140625	53
+_s3	SP_2	PRO_BBIF	152	223	rep3	Bifidobacterium bifidum	1.46710526315789	71
+_s3	SP_21	PRO_REU	39	35	rep3	Limosilactobacillus reuteri	0.897435897435897	-4
+_s3	SP_21	PRO_BB12	109	106	rep3	Bifidobacterium animalis subsp. lactis BB-12	0.972477064220184	-3
+_s3	SP_21	PRO_LGG	164	164	rep3	Lacticaseibacillus rhamnosus GG	1	0
+_s3	SP_21	PRO_FER	165	163	rep3	Limosilactobacillus fermentum	0.987878787878788	-2
+_s3	SP_21	PRO_CBU	127	113	rep3	Clostridium butyricum	0.889763779527559	-14
+_s3	SP_21	PRO_BINF	44	81	rep3	Bifidobacterium longum subsp. infantis	1.84090909090909	37
+_s3	SP_21	PRO_BBIF	87	142	rep3	Bifidobacterium bifidum	1.63218390804598	55
+_s3	SP_10	PRO_REU	42	45	rep3	Limosilactobacillus reuteri	1.07142857142857	3
+_s3	SP_10	PRO_BB12	394	373	rep3	Bifidobacterium animalis subsp. lactis BB-12	0.946700507614213	-21
+_s3	SP_10	PRO_LGG	272	272	rep3	Lacticaseibacillus rhamnosus GG	1	0
+_s3	SP_10	PRO_FER	351	331	rep3	Limosilactobacillus fermentum	0.943019943019943	-20
+_s3	SP_10	PRO_CBU	264	259	rep3	Clostridium butyricum	0.981060606060606	-5
+_s3	SP_10	PRO_BINF	123	204	rep3	Bifidobacterium longum subsp. infantis	1.65853658536585	81
+_s3	SP_10	PRO_BBIF	163	238	rep3	Bifidobacterium bifidum	1.4601226993865	75
+_s3	SP_4	PRO_REU	58	58	rep3	Limosilactobacillus reuteri	1	0
+_s3	SP_4	PRO_BB12	186	166	rep3	Bifidobacterium animalis subsp. lactis BB-12	0.89247311827957	-20
+_s3	SP_4	PRO_LGG	191	166	rep3	Lacticaseibacillus rhamnosus GG	0.869109947643979	-25
+_s3	SP_4	PRO_FER	133	140	rep3	Limosilactobacillus fermentum	1.05263157894737	7
+_s3	SP_4	PRO_CBU	167	148	rep3	Clostridium butyricum	0.88622754491018	-19
+_s3	SP_4	PRO_BINF	112	171	rep3	Bifidobacterium longum subsp. infantis	1.52678571428571	59
+_s3	SP_4	PRO_BBIF	138	209	rep3	Bifidobacterium bifidum	1.51449275362319	71
+_s3	SP_11	PRO_REU	71	44	rep3	Limosilactobacillus reuteri	0.619718309859155	-27
+_s3	SP_11	PRO_BB12	235	234	rep3	Bifidobacterium animalis subsp. lactis BB-12	0.995744680851064	-1
+_s3	SP_11	PRO_LGG	298	290	rep3	Lacticaseibacillus rhamnosus GG	0.973154362416107	-8
+_s3	SP_11	PRO_FER	288	275	rep3	Limosilactobacillus fermentum	0.954861111111111	-13
+_s3	SP_11	PRO_CBU	183	184	rep3	Clostridium butyricum	1.00546448087432	1
+_s3	SP_11	PRO_BINF	124	211	rep3	Bifidobacterium longum subsp. infantis	1.70161290322581	87
+_s3	SP_11	PRO_BBIF	101	157	rep3	Bifidobacterium bifidum	1.55445544554455	56
+_s4	NP_28	PRO_REU	33	30	rep4	Limosilactobacillus reuteri	0.909090909090909	-3
+_s4	NP_28	PRO_BB12	133	139	rep4	Bifidobacterium animalis subsp. lactis BB-12	1.04511278195489	6
+_s4	NP_28	PRO_LGG	126	129	rep4	Lacticaseibacillus rhamnosus GG	1.02380952380952	3
+_s4	NP_28	PRO_FER	196	186	rep4	Limosilactobacillus fermentum	0.948979591836735	-10
+_s4	NP_28	PRO_CBU	200	196	rep4	Clostridium butyricum	0.98	-4
+_s4	NP_28	PRO_BINF	54	108	rep4	Bifidobacterium longum subsp. infantis	2	54
+_s4	NP_28	PRO_BBIF	63	112	rep4	Bifidobacterium bifidum	1.77777777777778	49
+_s4	NP_45	PRO_REU	34	34	rep4	Limosilactobacillus reuteri	1	0
+_s4	NP_45	PRO_BB12	194	194	rep4	Bifidobacterium animalis subsp. lactis BB-12	1	0
+_s4	NP_45	PRO_LGG	157	159	rep4	Lacticaseibacillus rhamnosus GG	1.01273885350318	2
+_s4	NP_45	PRO_FER	185	165	rep4	Limosilactobacillus fermentum	0.891891891891892	-20
+_s4	NP_45	PRO_CBU	241	262	rep4	Clostridium butyricum	1.08713692946058	21
+_s4	NP_45	PRO_BINF	78	145	rep4	Bifidobacterium longum subsp. infantis	1.85897435897436	67
+_s4	NP_45	PRO_BBIF	99	237	rep4	Bifidobacterium bifidum	2.39393939393939	138
+_s4	NP_40	PRO_REU	29	27	rep4	Limosilactobacillus reuteri	0.931034482758621	-2
+_s4	NP_40	PRO_BB12	161	152	rep4	Bifidobacterium animalis subsp. lactis BB-12	0.944099378881988	-9
+_s4	NP_40	PRO_LGG	272	290	rep4	Lacticaseibacillus rhamnosus GG	1.06617647058824	18
+_s4	NP_40	PRO_FER	293	295	rep4	Limosilactobacillus fermentum	1.00682593856655	2
+_s4	NP_40	PRO_CBU	234	241	rep4	Clostridium butyricum	1.02991452991453	7
+_s4	NP_40	PRO_BINF	119	144	rep4	Bifidobacterium longum subsp. infantis	1.21008403361345	25
+_s4	NP_40	PRO_BBIF	116	188	rep4	Bifidobacterium bifidum	1.62068965517241	72
+_s4	NP_44	PRO_REU	42	37	rep4	Limosilactobacillus reuteri	0.880952380952381	-5
+_s4	NP_44	PRO_BB12	121	111	rep4	Bifidobacterium animalis subsp. lactis BB-12	0.917355371900826	-10
+_s4	NP_44	PRO_LGG	188	180	rep4	Lacticaseibacillus rhamnosus GG	0.957446808510638	-8
+_s4	NP_44	PRO_FER	118	117	rep4	Limosilactobacillus fermentum	0.991525423728814	-1
+_s4	NP_44	PRO_CBU	146	149	rep4	Clostridium butyricum	1.02054794520548	3
+_s4	NP_44	PRO_BINF	93	154	rep4	Bifidobacterium longum subsp. infantis	1.65591397849462	61
+_s4	NP_44	PRO_BBIF	64	106	rep4	Bifidobacterium bifidum	1.65625	42
+_s4	NP_38	PRO_REU	47	51	rep4	Limosilactobacillus reuteri	1.08510638297872	4
+_s4	NP_38	PRO_BB12	195	190	rep4	Bifidobacterium animalis subsp. lactis BB-12	0.974358974358974	-5
+_s4	NP_38	PRO_LGG	194	201	rep4	Lacticaseibacillus rhamnosus GG	1.0360824742268	7
+_s4	NP_38	PRO_FER	221	240	rep4	Limosilactobacillus fermentum	1.08597285067873	19
+_s4	NP_38	PRO_CBU	300	323	rep4	Clostridium butyricum	1.07666666666667	23
+_s4	NP_38	PRO_BINF	95	157	rep4	Bifidobacterium longum subsp. infantis	1.65263157894737	62
+_s4	NP_38	PRO_BBIF	79	238	rep4	Bifidobacterium bifidum	3.0126582278481	159
+_s4	SP_2	PRO_REU	28	25	rep4	Limosilactobacillus reuteri	0.892857142857143	-3
+_s4	SP_2	PRO_BB12	129	121	rep4	Bifidobacterium animalis subsp. lactis BB-12	0.937984496124031	-8
+_s4	SP_2	PRO_LGG	195	200	rep4	Lacticaseibacillus rhamnosus GG	1.02564102564103	5
+_s4	SP_2	PRO_FER	99	97	rep4	Limosilactobacillus fermentum	0.97979797979798	-2
+_s4	SP_2	PRO_CBU	160	164	rep4	Clostridium butyricum	1.025	4
+_s4	SP_2	PRO_BINF	76	105	rep4	Bifidobacterium longum subsp. infantis	1.38157894736842	29
+_s4	SP_2	PRO_BBIF	128	172	rep4	Bifidobacterium bifidum	1.34375	44
+_s4	SP_21	PRO_REU	39	37	rep4	Limosilactobacillus reuteri	0.948717948717949	-2
+_s4	SP_21	PRO_BB12	208	183	rep4	Bifidobacterium animalis subsp. lactis BB-12	0.879807692307692	-25
+_s4	SP_21	PRO_LGG	115	112	rep4	Lacticaseibacillus rhamnosus GG	0.973913043478261	-3
+_s4	SP_21	PRO_FER	93	81	rep4	Limosilactobacillus fermentum	0.870967741935484	-12
+_s4	SP_21	PRO_CBU	210	209	rep4	Clostridium butyricum	0.995238095238095	-1
+_s4	SP_21	PRO_BINF	93	133	rep4	Bifidobacterium longum subsp. infantis	1.43010752688172	40
+_s4	SP_21	PRO_BBIF	52	155	rep4	Bifidobacterium bifidum	2.98076923076923	103
+_s4	SP_10	PRO_REU	38	38	rep4	Limosilactobacillus reuteri	1	0
+_s4	SP_10	PRO_BB12	156	163	rep4	Bifidobacterium animalis subsp. lactis BB-12	1.04487179487179	7
+_s4	SP_10	PRO_LGG	136	132	rep4	Lacticaseibacillus rhamnosus GG	0.970588235294118	-4
+_s4	SP_10	PRO_FER	246	261	rep4	Limosilactobacillus fermentum	1.0609756097561	15
+_s4	SP_10	PRO_CBU	184	187	rep4	Clostridium butyricum	1.01630434782609	3
+_s4	SP_10	PRO_BINF	127	154	rep4	Bifidobacterium longum subsp. infantis	1.21259842519685	27
+_s4	SP_10	PRO_BBIF	130	179	rep4	Bifidobacterium bifidum	1.37692307692308	49
+_s4	SP_4	PRO_REU	46	47	rep4	Limosilactobacillus reuteri	1.02173913043478	1
+_s4	SP_4	PRO_BB12	194	175	rep4	Bifidobacterium animalis subsp. lactis BB-12	0.902061855670103	-19
+_s4	SP_4	PRO_LGG	194	199	rep4	Lacticaseibacillus rhamnosus GG	1.02577319587629	5
+_s4	SP_4	PRO_FER	176	181	rep4	Limosilactobacillus fermentum	1.02840909090909	5
+_s4	SP_4	PRO_CBU	150	158	rep4	Clostridium butyricum	1.05333333333333	8
+_s4	SP_4	PRO_BINF	86	116	rep4	Bifidobacterium longum subsp. infantis	1.34883720930233	30
+_s4	SP_4	PRO_BBIF	134	237	rep4	Bifidobacterium bifidum	1.76865671641791	103
+_s4	SP_11	PRO_REU	41	40	rep4	Limosilactobacillus reuteri	0.975609756097561	-1
+_s4	SP_11	PRO_BB12	193	185	rep4	Bifidobacterium animalis subsp. lactis BB-12	0.958549222797927	-8
+_s4	SP_11	PRO_LGG	233	206	rep4	Lacticaseibacillus rhamnosus GG	0.88412017167382	-27
+_s4	SP_11	PRO_FER	188	187	rep4	Limosilactobacillus fermentum	0.99468085106383	-1
+_s4	SP_11	PRO_CBU	234	229	rep4	Clostridium butyricum	0.978632478632479	-5
+_s4	SP_11	PRO_BINF	81	134	rep4	Bifidobacterium longum subsp. infantis	1.65432098765432	53
+_s4	SP_11	PRO_BBIF	109	161	rep4	Bifidobacterium bifidum	1.47706422018349	52

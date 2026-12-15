@@ -1,0 +1,63 @@
+Medium	Taxon	Origin	Subjects with net secretion	Median net flux
+Breast	Bifidobacterium bifidum 156B	Resident microbe	1	1520000
+Breast	B.infantis	Added Probiotics	40	1100000
+Breast	Bifidobacterium bifidum BGN4	Resident microbe	1	721000
+Breast	B.bifidum	Added Probiotics	32	647000
+Breast	Blautia gnavus ERR1022310	Resident microbe	1	646000
+Breast	Corynebacterium tuberculostearicum SK141	Resident microbe	1	558000
+Breast	Staphylococcus sp. HMSC070D05	Resident microbe	40	350000
+Breast	Pelomonas saccharophila DSM 654	Resident microbe	1	344000
+Breast	Enterococcus faecalis ATCC 19433	Resident microbe	4	328000
+Breast	Collinsella aerofaciens ATCC 25986	Resident microbe	2	277000
+Breast	Blautia gnavus ERR1203926	Resident microbe	1	275000
+Breast	Bifidobacterium breve DSM 20213	Resident microbe	3	260000
+Breast	Bifidobacterium pseudocatenulatum DSM 20438	Resident microbe	1	234000
+Breast	Streptococcus thermophilus LMD 9	Resident microbe	2	227000
+Breast	L.fermentum	Added Probiotics	2	211000
+Breast	C.butyricum	Added Probiotics	4	122000
+Breast	B.lactis	Added Probiotics	24	104000
+Breast	Corynebacterium durum F0235	Resident microbe	4	95600
+Breast	Escherichia coli UTI89 UPEC	Resident microbe	6	82700
+Breast	Bifidobacterium bifidum ERR1022335	Resident microbe	1	76000
+Breast	Escherichia coli 541 1	Resident microbe	1	63500
+Breast	L.reuteri	Added Probiotics	17	61000
+Breast	Ruminococcus gnavus ATCC 29149	Resident microbe	3	29400
+Breast	Prevotella copri CB7 DSM 18205	Resident microbe	1	18700
+Breast	Dialister invisus DSM 15470	Resident microbe	2	16300
+Breast	Subdoligranulum sp. AF14 43	Resident microbe	2	13500
+Breast	Micrococcus luteus NCTC 2665	Resident microbe	2	11600
+Breast	Haemophilus sp. CCUG 60358	Resident microbe	7	7810
+Breast	Citrobacter freundii ATCC 8090	Resident microbe	1	5790
+Breast	Streptococcus thermophilus CNRZ1066	Resident microbe	1	5450
+Breast	Lactobacillus acidophilus NCFM	Resident microbe	1	2420
+Breast	Veillonella caviae DSM 20738	Resident microbe	5	2280
+Breast	Corynebacterium kroppenstedtii DSM 44385	Resident microbe	4	358
+Formula	Bifidobacterium bifidum 156B	Resident microbe	1	1140000
+Formula	Pelomonas saccharophila DSM 654	Resident microbe	1	293000
+Formula	B.lactis	Added Probiotics	39	268000
+Formula	Staphylococcus sp. HMSC070D05	Resident microbe	40	235000
+Formula	Escherichia coli 1357	Resident microbe	1	176000
+Formula	B.infantis	Added Probiotics	38	159000
+Formula	Streptococcus thermophilus LMD 9	Resident microbe	2	136000
+Formula	C.butyricum	Added Probiotics	2	110000
+Formula	Collinsella aerofaciens ATCC 25986	Resident microbe	2	104000
+Formula	B.bifidum	Added Probiotics	8	87600
+Formula	Bifidobacterium breve DSM 20213	Resident microbe	1	82300
+Formula	Bifidobacterium bifidum ERR1022335	Resident microbe	1	51500
+Formula	Bifidobacterium pseudocatenulatum DSM 20438	Resident microbe	1	40900
+Formula	Ruminococcus gnavus ATCC 29149	Resident microbe	3	31000
+Formula	Dialister invisus DSM 15470	Resident microbe	2	23100
+Formula	Escherichia coli 541 1	Resident microbe	1	22600
+Formula	Citrobacter freundii ATCC 8090	Resident microbe	8	16100
+Formula	Enterobacter cloacae GGT036	Resident microbe	1	14200
+Formula	Subdoligranulum sp. AF14 43	Resident microbe	2	9300
+Formula	Bilophila wadsworthia 3 1 6	Resident microbe	1	6410
+Formula	Micrococcus luteus NCTC 2665	Resident microbe	1	5210
+Formula	L.reuteri	Added Probiotics	10	5160
+Formula	Pseudomonas yamanorum LMG 27247	Resident microbe	1	5150
+Formula	Streptococcus thermophilus CNRZ1066	Resident microbe	3	3870
+Formula	Corynebacterium durum F0235	Resident microbe	2	3840
+Formula	Veillonella caviae DSM 20738	Resident microbe	2	1950
+Formula	Haemophilus sp. CCUG 60358	Resident microbe	9	1570
+Formula	Ralstonia sp. 5 7 47FAA	Resident microbe	1	212
+Formula	Corynebacterium kroppenstedtii DSM 44385	Resident microbe	3	50.7

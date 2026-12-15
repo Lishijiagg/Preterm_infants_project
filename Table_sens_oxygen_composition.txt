@@ -1,0 +1,21 @@
+Medium	Measure	Oxygen level, mmol per L	Infants	Median under the anoxic condition	Median at this oxygen level	Infants in which the measure rose	Infants in which the measure fell	Paired test, p	Paired test, adjusted p
+breast	Terminal community size, individuals	0.01	51	10000	10000	8	3	0.08129	0.3134
+breast	Terminal community size, individuals	0.1	51	10000	10000	4	6	1	1
+breast	Fraction of the community held by Enterobacteriaceae	0.01	51	6.982e-05	6.557e-05	17	27	0.01231	0.09845
+breast	Fraction of the community held by Enterobacteriaceae	0.1	51	6.982e-05	6.357e-05	13	28	0.007168	0.09845
+breast	Fraction of the community held by Bifidobacterium	0.01	51	0	0	8	10	0.6474	0.7968
+breast	Fraction of the community held by Bifidobacterium	0.1	51	0	0	6	11	0.06483	0.3134
+breast	Fraction of the community held by Clostridium	0.01	51	0	0	12	9	0.3135	0.5015
+breast	Fraction of the community held by Clostridium	0.1	51	0	0	12	9	0.6265	0.7968
+breast	Reconstructions present at the end of the simulation	0.01	51	11	11	0	0		
+breast	Reconstructions present at the end of the simulation	0.1	51	11	11	0	0		
+formula	Terminal community size, individuals	0.01	51	10000	10000	3	1	0.7127	0.8145
+formula	Terminal community size, individuals	0.1	51	10000	10000	2	1	0.7893	0.8419
+formula	Fraction of the community held by Enterobacteriaceae	0.01	51	5.733e-05	5.733e-05	20	22	0.169	0.4507
+formula	Fraction of the community held by Enterobacteriaceae	0.1	51	5.733e-05	5.732e-05	20	23	0.1983	0.4533
+formula	Fraction of the community held by Bifidobacterium	0.01	51	0	0	7	12	0.2862	0.5015
+formula	Fraction of the community held by Bifidobacterium	0.1	51	0	0	6	12	0.09794	0.3134
+formula	Fraction of the community held by Clostridium	0.01	51	0	0	10	11	0.578	0.7968
+formula	Fraction of the community held by Clostridium	0.1	51	0	0	11	8	0.3048	0.5015
+formula	Reconstructions present at the end of the simulation	0.01	51	11	11	0	0		
+formula	Reconstructions present at the end of the simulation	0.1	51	11	11	0	0		

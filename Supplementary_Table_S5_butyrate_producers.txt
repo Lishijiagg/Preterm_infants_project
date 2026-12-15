@@ -1,0 +1,52 @@
+ID	Group	Measured relative abundance (%)	Scaled inoculum	Genera detected
+SP_11	S-Preterm	10.9428	64	Eubacterium; Faecalibacterium; Roseburia; Subdoligranulum
+SP_1	S-Preterm	6.3305	31	Faecalibacterium; Roseburia; Subdoligranulum
+SP_2	S-Preterm	0	0	none
+SP_3	S-Preterm	0	0	none
+SP_4	S-Preterm	0	0	none
+SP_5	S-Preterm	0	0	none
+SP_6	S-Preterm	0	0	none
+SP_7	S-Preterm	0	0	none
+SP_9	S-Preterm	0	0	none
+SP_10	S-Preterm	0	0	none
+SP_12	S-Preterm	0	0	none
+SP_14	S-Preterm	0	0	none
+SP_15	S-Preterm	0	0	none
+SP_16	S-Preterm	0	0	none
+SP_17	S-Preterm	0	0	none
+SP_19	S-Preterm	0	0	none
+SP_21	S-Preterm	0	0	none
+SP_22	S-Preterm	0	0	none
+SP_23	S-Preterm	0	0	none
+SP_24	S-Preterm	0	0	none
+NP_25	N-Preterm	0	0	none
+NP_26	N-Preterm	0	0	none
+NP_27	N-Preterm	0	0	none
+NP_28	N-Preterm	0	0	none
+NP_29	N-Preterm	0	0	none
+NP_30	N-Preterm	0	0	none
+NP_31	N-Preterm	0	0	none
+NP_33	N-Preterm	0	0	none
+NP_34	N-Preterm	0	0	none
+NP_35	N-Preterm	0	0	none
+NP_36	N-Preterm	0	0	none
+NP_37	N-Preterm	0	0	none
+NP_38	N-Preterm	0	0	none
+NP_39	N-Preterm	0	0	none
+NP_40	N-Preterm	0	0	none
+NP_42	N-Preterm	0	0	none
+NP_43	N-Preterm	0	0	none
+NP_44	N-Preterm	0	0	none
+NP_45	N-Preterm	0	0	none
+NP_46	N-Preterm	0	0	none
+HC_5	Term	1.1225	4	Eubacterium; Faecalibacterium; Subdoligranulum
+HC_3	Term	0.2011	0	none
+HC_6	Term	0.1221	0	none
+HC_2	Term	0.0756	0	none
+HC_12	Term	0.0296	0	none
+HC_1	Term	0.0208	0	none
+HC_7	Term	0.0103	0	none
+HC_4	Term	0	0	none
+HC_9	Term	0	0	none
+HC_10	Term	0	0	none
+HC_11	Term	0	0	none

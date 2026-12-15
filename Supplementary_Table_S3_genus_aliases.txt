@@ -1,0 +1,11 @@
+SILVA genus name	AGORA2 genus name(s) searched	ASVs affected in this dataset
+Escherichia-Shigella	Escherichia; Shigella	8
+Clostridium_sensu_stricto_1	Clostridium	12
+[Ruminococcus]_gnavus_group	Ruminococcus	2
+[Ruminococcus]_torques_group	Ruminococcus	2
+[Eubacterium]_coprostanoligenes_group	Eubacterium	1
+[Eubacterium]_eligens_group	Eubacterium	2
+[Eubacterium]_hallii_group	Eubacterium	1
+[Eubacterium]_ventriosum_group	Eubacterium	2
+[Eubacterium]_xylanophilum_group	Eubacterium	0
+Lachnoclostridium	Clostridium; Lachnoclostridium	5

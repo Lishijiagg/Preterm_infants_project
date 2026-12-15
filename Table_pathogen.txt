@@ -1,0 +1,21 @@
+Pair	Pathogen	Taxon group	Sepsis infant (%)	Matched control (%)	Difference
+1	Staphylococcus aureus	Staphylococcus	3.61	0.5	3.11
+2	Staphylococcus aureus + Citrobacter freundii	Staphylococcus	1.2	0.438	0.76
+3	Klebsiella pneumoniae	Enterobacteriaceae	87.1	99.4	-12.4
+4	Klebsiella pneumoniae	Enterobacteriaceae	35.8	97	-61.1
+5	Enterobacter aerogenes	Enterobacteriaceae	93.8	41.8	52
+6	Staphylococcus aureus	Staphylococcus	1.21	0.256	0.957
+7	Escherichia coli	Enterobacteriaceae	97	29.2	67.8
+8	Enterobacter cloacae	Enterobacteriaceae	66.4	0.49	65.9
+9	Staphylococcus aureus	Staphylococcus	0.501	9.08	-8.58
+10	Enterococcus faecalis	Enterococcus	0.247	0	0.247
+11	Enterococcus faecalis	Enterococcus	4.97	18.3	-13.3
+12	Escherichia coli	Enterobacteriaceae	98.2	96.5	1.75
+13	Staphylococcus aureus	Staphylococcus	0.921	0.128	0.793
+14	Staphylococcus aureus	Staphylococcus	1.06	1.47	-0.406
+15	Klebsiella oxytoca	Enterobacteriaceae	97.1	99.8	-2.76
+16	Escherichia coli	Enterobacteriaceae	78.7	0.528	78.2
+17	Escherichia coli	Enterobacteriaceae	90.2	99.1	-8.94
+18	Staphylococcus aureus	Staphylococcus	98.2	6.35	91.9
+19	Staphylococcus aureus	Staphylococcus	0.356	0.327	0.0297
+20	Staphylococcus aureus	Staphylococcus	7.15	1.33	5.82

@@ -1,0 +1,75 @@
+reaction	breast	formula	block	label	fold
+EX_h2o(e)	10928.223153	10928.223153	Shared	Water	1
+EX_lcts(e)	14	14	Shared	Lactose	1
+EX_ocdcea(e)	11.7914725	8.633756	Shared	octadecenoate	0.732203378331247
+EX_hdca(e)	8.0956135	6.871141	Shared	Hexadecanoate	0.848748646412035
+EX_lnlc(e)	3.430105	5.9583985	Shared	lnlc	1.73708924362374
+EX_k(e)	2.93491	4.0858555	Shared	potassium	1.39215699970357
+EX_ddca(e)	2.8899735	3.838246	Shared	laurate	1.32812498107682
+EX_ttdca(e)	3.176638	1.3854495	Shared	tetradecanoate	0.436137041740356
+EX_glu_L(e)	2.586892	2.586892	Shared	L-glutamate	1
+EX_ca2(e)	1.796497	2.357902	Shared	calcium	1.31249982605036
+EX_ocdca(e)	2.3256485	0.952484	Shared	octadecanoate	0.409556302252899
+EX_na1(e)	1.6637835	1.761653	Shared	Sodium	1.05882345870121
+EX_leu_L(e)	1.6295285	1.6295285	Shared	L-leucine	1
+EX_val_L(e)	1.2100255	1.2100255	Shared	L-valine	1
+EX_lys_L(e)	1.039434	1.039434	Shared	L-lysinium	1
+EX_gal(e)	1	1	Shared	D-Galactose	1
+EX_ile_L(e)	0.9605645	0.9605645	Shared	L-isoleucine	1
+EX_ser_L(e)	0.9206165	0.9206165	Shared	L-serine	1
+EX_thr_L(e)	0.8688775	0.8688775	Shared	L-threonine	1
+EX_dca(e)	0.827705	0.525527	Shared	Dicarboxylic Acid	0.634920654097776
+EX_pro_D[e]	0.8012645	0.8012645	Shared	D-Proline	1
+EX_pro_L(e)	0.8012645	0.8012645	Shared	L-proline	1
+EX_gly(e)	0.779308	0.779308	Shared	Glycine	1
+EX_asp_D[e]	0.6983625	0.6983625	Shared	D-Aspartate	1
+EX_asp_L(e)	0.6983625	0.6983625	Shared	L-aspartate	1
+EX_tyr_L(e)	0.6581545	0.6581545	Shared	L-tyrosine	1
+EX_phe_L(e)	0.6265545	0.6265545	Shared	L-phenylalanine	1
+EX_pi(e)	0.328196	0.5626215	Shared	hydrogenphosphate	1.71428506136577
+EX_arg_L(e)	0.552198	0.552198	Shared	L-argininium	1
+EX_mg2(e)	0.2777205	0.4628675	Shared	magnesium	1.66666666666667
+EX_ala_D[e]	0.45458	0.45458	Shared	D-Alanine	1
+EX_ala_L(e)	0.45458	0.45458	Shared	L-alanine	1
+EX_chol[e]	0.3455865	0.172793	Shared	Choline	0.499999276592112
+EX_his_L(e)	0.3335385	0.3335385	Shared	L-histidine	1
+EX_met_L(e)	0.316665	0.316665	Shared	L-methionine	1
+EX_trp_L(e)	0.187293	0.187293	Shared	L-tryptophan	1
+EX_chsterol(e)	0.0814685	0.0232765	Shared	Cholesterol	0.285711655425103
+EX_ascb_L(e)	0.064243	0.075807	Shared	Vitamin C	1.18000404713354
+EX_fe2(e)	0.0006045	0.0199435	Shared	Fe2+	32.9917287014061
+EX_fe3(e)	0.0006045	0.0199435	Shared	Fe3+	32.9917287014061
+EX_zn2(e)	0.0058505	0.0182395	Shared	Zinc	3.11759678659944
+EX_nac(e)	0.001631	0.006385	Shared	Nicotinate	3.91477621091355
+EX_ncam(e)	0.0016305	0.006384	Shared	Nicotinamide	3.91536338546458
+EX_avite1(e)	0.000418	0.0051715	Shared	Vitamin E	12.372009569378
+EX_pnto_R(e)	0.002299	0.002299	Shared	(R)-Pantothenate	1
+EX_cu2(e)	0.001841	0.0018765	Shared	Cu2+	1.01928299837045
+EX_mn2(e)	0.001065	0.001065	Shared	Mn2+	1
+EX_thm(e)	0.0001185	0.0005595	Shared	Thiamin	4.72151898734177
+EX_ribflv(e)	0.000215	0.00055	Shared	Riboflavin	2.55813953488372
+EX_retinol(e)	0.0004715	0.0004715	Shared	Vitamin A	1
+EX_pydx(e)	4.95e-05	0.0002245	Shared	Pyridoxal	4.53535353535354
+EX_pydam(e)	4.9e-05	0.0002215	Shared	Pyridoxamine	4.52040816326531
+EX_pydxn(e)	4.9e-05	0.0002215	Shared	Pyridoxine	4.52040816326531
+EX_fol(e)	6.5e-06	6.4e-05	Shared	Folate	9.84615384615385
+EX_phyQ(e)	1.5e-06	2.65e-05	Shared	Vitamin K1	17.6666666666667
+EX_5mthf(e)	6e-06	1.25e-05	Shared	5-Methyltetrahydrofolate	2.08333333333333
+EX_thf(e)	6.5e-06	1.25e-05	Shared	Tetrahydrofolate	1.92307692307692
+EX_vitd3(e)	5e-07	5e-07	Shared	Vitamin D3	1
+EX_2fuclac(e)	2.5	0	Breast only	2-Fucosyllactose	NA
+EX_3fuclac(e)	2.1	0	Breast only	3-Fucosyllactose	NA
+EX_hdcea(e)	1.145421	0	Breast only	Palmitoyl	NA
+EX_lacnttr(e)	0.506	0	Breast only	Lacto-N-tetraose	NA
+EX_CE2510(e)	0.2907855	0	Breast only	CE2510	NA
+EX_arachd(e)	0.1927775	0	Breast only	Arachidonic Acid	NA
+EX_lacnfucpt_i(e)	0.189	0	Breast only	Lacto-N-fucopentaose I	NA
+EX_fuc_L(e)	0.182	0	Breast only	L-fucose	NA
+EX_3slac(e)	0.144	0	Breast only	3-Sialyllactose	NA
+EX_dfuclac(e)	0.133	0	Breast only	Difucosyllactose	NA
+EX_lacdfucttr(e)	0.133	0	Breast only	Lactodifucotetraose	NA
+EX_lacnnttr(e)	0.121	0	Breast only	Lacto-N-neotetraose	NA
+EX_6slac(e)	0.119	0	Breast only	6-Sialyllactose	NA
+EX_caro(e)	2.95e-05	0	Breast only	Carotenoid	NA
+EX_octa(e)	0	0.7855955	Formula only	Octanoate	NA
+EX_adpcbl(e)	0	5e-07	Formula only	Adenosylcobalamin	NA

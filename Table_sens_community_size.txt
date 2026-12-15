@@ -1,0 +1,15 @@
+Medium	Fermentation product	Infants	Median terminal concentration at 500 individuals, mmol per L	Median terminal concentration at 5,000 individuals, mmol per L	Median fold change	Infants with the product detected at 500 individuals	Infants with the product detected at 5,000 individuals	Infants in which the product appeared only at 5,000 individuals	Infants in which the product appeared only at 500 individuals	Paired test, p	Paired test, adjusted p
+breast	Acetate	51	1.664	2.572	1.165	51	51	0	0	0.03375	0.2362
+breast	Propionate	51	0.04234	0.02749	1.224	51	51	0	0	0.6226	0.7925
+breast	Butyrate	51	0	0	1.137	16	16	1	1	0.5383	0.7536
+breast	Formate	51	0.8499	1.024	0.9571	51	51	0	0	0.4229	0.7536
+breast	Succinate	51	0.1288	0.1965	1.084	51	51	0	0	0.1301	0.3035
+breast	D-lactate	51	0.006014	0.001706	0.3791	42	44	5	3	0.009549	0.1337
+breast	L-lactate	51	0.03101	0.0307	0.7392	51	46	0	5	0.05646	0.2635
+formula	Acetate	51	1.382	1.31	0.8951	51	51	0	0	0.1231	0.3035
+formula	Propionate	51	0.02229	0.01667	0.8126	49	51	2	0	0.8623	0.9216
+formula	Butyrate	51	0	0	0.3187	18	18	1	1	0.7795	0.9094
+formula	Formate	51	0.4691	0.3845	0.6987	51	51	0	0	0.9216	0.9216
+formula	Succinate	51	0.06059	0.05655	1.051	51	51	0	0	0.4733	0.7536
+formula	D-lactate	51	0.000142	7.569e-05	0.2868	34	35	8	7	0.09615	0.3035
+formula	L-lactate	51	0.01031	0.00234	0.7507	47	41	0	6	0.485	0.7536

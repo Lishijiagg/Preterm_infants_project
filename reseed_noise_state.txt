@@ -1,0 +1,15 @@
+medium	sub	always_absent	present_1	present_2	present_3	present_4	always_present	n_switching
+breast	(R)-Lactate	0	1	1	0	2	6	4
+breast	Butyrate	6	1	1	0	0	2	2
+breast	Succinate	0	0	0	0	1	9	1
+breast	Acetate	0	0	0	0	0	10	0
+breast	Formate	0	0	0	0	0	10	0
+breast	Propionate	0	0	0	0	0	10	0
+breast	(S)-Lactate	0	0	0	0	0	10	0
+formula	(R)-Lactate	2	0	0	1	4	3	5
+formula	Butyrate	6	1	0	0	0	3	1
+formula	Succinate	0	0	0	0	1	9	1
+formula	(S)-Lactate	0	0	0	1	0	9	1
+formula	Acetate	0	0	0	0	0	10	0
+formula	Formate	0	0	0	0	0	10	0
+formula	Propionate	0	0	0	0	0	10	0

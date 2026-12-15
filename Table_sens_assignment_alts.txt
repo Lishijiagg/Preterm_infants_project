@@ -1,0 +1,7 @@
+Sequence variant	Genus	Alternative reconstruction	Reconstruction used	Library of the alternative	2'-FL exchange reaction present	3'-FL exchange reaction present	DFL exchange reaction present	LDFT exchange reaction present	LNT exchange reaction present	LNnT exchange reaction present	6'-SL exchange reaction present	3'-SL exchange reaction present	HMO exchange reactions carried by the alternative, of the eight quantified
+ASV010	Bifidobacterium	Bifidobacterium breve DSM 20213	ASV010_Bifidobacterium_breve_DSM_20213.mat										
+ASV020	Bifidobacterium	Bifidobacterium bifidum 156B	ASV020_Bifidobacterium_bifidum_156B.mat										
+ASV023	Bifidobacterium	Bifidobacterium pseudocatenulatum DSM 20438	ASV023_Bifidobacterium_pseudocatenulatum_DSM_20438.mat										
+ASV034	Bifidobacterium	Bifidobacterium bifidum BGN4	ASV034_Bifidobacterium_bifidum_BGN4.mat										
+ASV166	Bifidobacterium	Bifidobacterium animalis lactis BB 12	ASV166_Bifidobacterium_animalis_lactis_BB_12.mat										
+ASV200	Bifidobacterium	Bifidobacterium bifidum ERR1022335	ASV200_Bifidobacterium_bifidum_ERR1022335.mat										

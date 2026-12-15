@@ -74,7 +74,11 @@ and substrate depletion into `results/extracted/`. These are in the repository, 
 re-run without repeating the simulations.
 
 **Analysis.** `scripts/analysis/major_script_revised.R` carries the whole downstream analysis in nine parts, from
-the extracted output through the figures and the main supplementary tables. `scripts/sensitivity/` and
+the extracted output through the figures and the main supplementary tables. `predict_supplements.R` predicts the
+supplementation profiles and rewrites the two supplement metabolite objects, so it runs before the simulations of
+the supplemented arm. The remaining scripts in that directory each cover one question of their own:
+`synergy_supplement_strain.R`, `dose_response.R`, `butyrate_attribution.R`, `butyrate_pathway_check.R`,
+`decrease_mechanism.R`, `nitrogen_source_test.R` and `recount_figure2.R`. `scripts/sensitivity/` and
 `scripts/tables/` produce the sensitivity analyses and assemble their tables.
 
 The three stages are sequential and the first one cannot be reproduced from the repository alone. Starting at the
